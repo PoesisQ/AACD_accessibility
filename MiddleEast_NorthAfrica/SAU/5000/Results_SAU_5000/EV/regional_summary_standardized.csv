@@ -1,0 +1,2 @@
+﻿task_id,country_name,country_code,station_type,region_level_label,region_code,region_name,region_name_english,sample_count,mean_drive_min,median_drive_min,min_drive_min,max_drive_min,std_drive_min,p90_drive_min,source_region_summary_table
+route_sau_ev_full_2026-06-04T22-42-51Z,Saudi Arabia,SAU,EV,origin_region,UNSPECIFIED,UNSPECIFIED,UNSPECIFIED,4338,160.834194,66.208334,0.933333,1560.016667,211.392825,482.361667,MiddleEast_NorthAfrica/SAU/5000/Results_SAU_5000/EV/regional_summary_standardized.csv

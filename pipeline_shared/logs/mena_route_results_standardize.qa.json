@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "task_id": "mena_route_results_standardize_2026-06-06T13-04-59Z",
+  "stage": "results_standardization",
+  "country_code": "MENA",
+  "region_group": "MiddleEast_NorthAfrica",
+  "station_type": "MULTI",
+  "created_at_utc": "2026-06-06T13:05:14Z",
+  "input_files": [
+    "pipeline_shared/logs/mena_google_route_scheduler_manifest.completed_standard.csv"
+  ],
+  "output_files": [
+    "MiddleEast_NorthAfrica/Results/point_times_standardized_merged.csv",
+    "MiddleEast_NorthAfrica/Results/overall_summary_standardized_merged.csv",
+    "MiddleEast_NorthAfrica/Results/regional_summary_standardized_merged.csv",
+    "MiddleEast_NorthAfrica/Results/stations_standardized_merged.csv",
+    "MiddleEast_NorthAfrica/Results/route_task_success_failure_summary.csv",
+    "MiddleEast_NorthAfrica/Results/results_delivery_manifest.csv",
+    "MiddleEast_NorthAfrica/Results/results_country_directory_inventory.csv"
+  ],
+  "input_row_count": 52,
+  "output_row_count": 52,
+  "required_columns_present": true,
+  "missing_required_columns": [],
+  "invalid_coordinate_count": 0,
+  "duplicate_count": 0,
+  "warning_count": 14,
+  "error_count": 0,
+  "notes": [
+    "Each completed route task was standardized into country-level Results_<ISO3>/<TYPE> folders.",
+    "Each country/type result bundle was also copied into MiddleEast_NorthAfrica/Results/Results_<ISO3>/<TYPE> for delivery packaging.",
+    "Merged delivery tables were also written to MiddleEast_NorthAfrica/Results.",
+    "The deduplicated station-location table used for the task is copied into both country Results_<ISO3>/<TYPE> and regional delivery Results/Results_<ISO3>/<TYPE> folders.",
+    "Visualization PNGs are copied from RouteCal/TimeAnalysis when present; use --require-visuals to fail fast on any missing required plot.",
+    "Regional summaries are grouped by origin_region_code/origin_region_name and use UNSPECIFIED when source region values are blank."
+  ],
+  "updated_at_utc": "2026-06-06T13:05:14Z"
+}

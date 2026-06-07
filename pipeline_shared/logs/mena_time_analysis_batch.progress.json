@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "task_id": "mena_time_analysis_batch_2026-06-07T07-17-11Z",
+  "stage": "time_analysis_batch",
+  "country_code": "MENA",
+  "region_group": "MiddleEast_NorthAfrica",
+  "station_type": "MULTI",
+  "status": "failed",
+  "started_at_utc": "2026-06-07T07:17:11Z",
+  "input_files": [
+    "pipeline_shared/logs/mena_google_route_scheduler_manifest.csv"
+  ],
+  "output_files": [
+    "pipeline_shared/logs/mena_time_analysis_batch_manifest.csv",
+    "pipeline_shared/logs/mena_time_analysis_batch.qa.json"
+  ],
+  "total_items": 54,
+  "processed_items": 54,
+  "success_count": 52,
+  "failure_count": 2,
+  "skipped_count": 0,
+  "last_processed_id": "YEM_PTR",
+  "last_origin_index": null,
+  "last_station_id": "",
+  "elapsed_sec": 360.67,
+  "rate_per_min": 8.983,
+  "estimated_remaining_sec": 0,
+  "checkpoint_files": [
+    "pipeline_shared/logs/mena_time_analysis_batch_manifest.csv"
+  ],
+  "errors_tail": [
+    {
+      "task": "ESH_EV",
+      "error": "Missing ADM1 boundary GeoJSON under MiddleEast_NorthAfrica/ESH/MapData/DistrictEdge"
+    },
+    {
+      "task": "ESH_PTR",
+      "error": "Missing ADM1 boundary GeoJSON under MiddleEast_NorthAfrica/ESH/MapData/DistrictEdge"
+    }
+  ],
+  "message": "Completed Stage 4 analysis batch with 52 successes and 2 failures.",
+  "updated_at_utc": "2026-06-07T07:23:11Z"
+}

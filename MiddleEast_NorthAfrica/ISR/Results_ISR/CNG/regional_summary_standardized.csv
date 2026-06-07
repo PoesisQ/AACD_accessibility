@@ -1,0 +1,2 @@
+﻿task_id,country_name,country_code,station_type,region_level_label,region_code,region_name,region_name_english,sample_count,mean_drive_min,median_drive_min,min_drive_min,max_drive_min,std_drive_min,p90_drive_min,source_region_summary_table
+route_isr_cng_full_2026-06-04T22-12-32Z,Israel,ISR,CNG,origin_region,UNSPECIFIED,UNSPECIFIED,UNSPECIFIED,940,82.985089,76.208333,6.3,488.166667,57.400131,130.75,MiddleEast_NorthAfrica/ISR/Results_ISR/CNG/regional_summary_standardized.csv

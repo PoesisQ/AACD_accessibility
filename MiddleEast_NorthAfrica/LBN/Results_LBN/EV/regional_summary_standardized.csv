@@ -1,0 +1,2 @@
+﻿task_id,country_name,country_code,station_type,region_level_label,region_code,region_name,region_name_english,sample_count,mean_drive_min,median_drive_min,min_drive_min,max_drive_min,std_drive_min,p90_drive_min,source_region_summary_table
+route_lbn_ev_full_2026-06-04T22-28-42Z,Lebanon,LBN,EV,origin_region,UNSPECIFIED,UNSPECIFIED,UNSPECIFIED,999,60.269636,49.566667,1.283333,418.2,49.555408,118.416667,MiddleEast_NorthAfrica/LBN/Results_LBN/EV/regional_summary_standardized.csv

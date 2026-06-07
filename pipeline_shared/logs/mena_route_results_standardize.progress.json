@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "task_id": "mena_route_results_standardize_2026-06-06T13-04-59Z",
+  "stage": "results_standardization",
+  "country_code": "MENA",
+  "region_group": "MiddleEast_NorthAfrica",
+  "station_type": "MULTI",
+  "status": "completed",
+  "started_at_utc": "2026-06-06T13:04:59Z",
+  "input_files": [
+    "pipeline_shared/logs/mena_google_route_scheduler_manifest.completed_standard.csv"
+  ],
+  "output_files": [
+    "MiddleEast_NorthAfrica/Results/route_task_success_failure_summary.csv",
+    "MiddleEast_NorthAfrica/Results/point_times_standardized_merged.csv",
+    "MiddleEast_NorthAfrica/Results/overall_summary_standardized_merged.csv",
+    "MiddleEast_NorthAfrica/Results/regional_summary_standardized_merged.csv",
+    "MiddleEast_NorthAfrica/Results/stations_standardized_merged.csv",
+    "MiddleEast_NorthAfrica/Results/results_delivery_manifest.csv",
+    "MiddleEast_NorthAfrica/Results/results_country_directory_inventory.csv"
+  ],
+  "total_items": 52,
+  "processed_items": 52,
+  "success_count": 52,
+  "failure_count": 0,
+  "skipped_count": 0,
+  "last_processed_id": "LBN_PTR",
+  "last_origin_index": null,
+  "last_station_id": "",
+  "elapsed_sec": 14.31,
+  "rate_per_min": 217.983,
+  "estimated_remaining_sec": 0,
+  "checkpoint_files": [
+    "MiddleEast_NorthAfrica/Results"
+  ],
+  "errors_tail": [],
+  "message": "Completed standardization for 52 route tasks.",
+  "updated_at_utc": "2026-06-06T13:05:14Z"
+}

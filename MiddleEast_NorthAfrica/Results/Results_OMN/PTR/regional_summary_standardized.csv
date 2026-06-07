@@ -1,0 +1,2 @@
+﻿task_id,country_name,country_code,station_type,region_level_label,region_code,region_name,region_name_english,sample_count,mean_drive_min,median_drive_min,min_drive_min,max_drive_min,std_drive_min,p90_drive_min,source_region_summary_table
+route_omn_ptr_full_2026-06-04T21-04-52Z,Oman,OMN,PTR,origin_region,UNSPECIFIED,UNSPECIFIED,UNSPECIFIED,948,31.646695,11.641667,0.25,782.65,68.470808,67.561667,MiddleEast_NorthAfrica/OMN/Results_OMN/PTR/regional_summary_standardized.csv

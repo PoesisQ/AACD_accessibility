@@ -1,0 +1,2 @@
+﻿task_id,country_name,country_code,station_type,region_level_label,region_code,region_name,region_name_english,sample_count,mean_drive_min,median_drive_min,min_drive_min,max_drive_min,std_drive_min,p90_drive_min,source_region_summary_table
+route_tur_ev_full_2026-06-04T23-01-02Z,Turkey,TUR,EV,origin_region,UNSPECIFIED,UNSPECIFIED,UNSPECIFIED,995,46.411374,36.15,1.033333,636.25,42.515681,96.746667,MiddleEast_NorthAfrica/TUR/Results_TUR/EV/regional_summary_standardized.csv

@@ -1,0 +1,2 @@
+﻿task_id,country_name,country_code,station_type,station_id,station_name,station_lon,station_lat,station_address,region_level_1,region_level_2,region_level_3,source_station_table,source_name,source_record_id,coordinate_source,geocode_status,geocode_confidence,geocode_query_text,geocode_formatted_address,geocode_place_id,notes
+mena_geocode_merge_2026-06-04T05-28-26Z,Qatar,QAT,CNG,osm_way_1027128315,Woqod,51.434921,25.924868,شارع خليفة,,,,OSM/gcc-states-260519.osm.pbf,OSM,1027128315,direct_osm,,,,,,Imported from OSM standardized extractor output.

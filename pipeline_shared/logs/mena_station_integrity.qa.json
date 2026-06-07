@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "task_id": "mena_station_integrity_2026-06-06T13-45-13Z",
+  "stage": "station_integrity_validation",
+  "country_code": "MENA",
+  "region_group": "MiddleEast_NorthAfrica",
+  "station_type": "PTR|EV|CNG|HYD",
+  "created_at_utc": "2026-06-06T13:45:13Z",
+  "input_files": [
+    "S:\\AAACDEIM\\Pipeline_shared\\logs\\mena_osm_station_counts.csv"
+  ],
+  "output_files": [
+    "S:\\AAACDEIM\\Pipeline_shared\\logs\\mena_station_integrity_summary.csv",
+    "S:\\AAACDEIM\\Pipeline_shared\\logs\\mena_station_integrity_issues.csv"
+  ],
+  "input_row_count": 84,
+  "output_row_count": 84,
+  "required_columns_present": true,
+  "missing_required_columns": [],
+  "invalid_coordinate_count": 0,
+  "duplicate_count": 0,
+  "warning_count": 0,
+  "error_count": 0,
+  "notes": [
+    "This validator compares the canonical OSM counts manifest against actual per-country OSM standardized files.",
+    "It also checks whether OSM remains traceable in the final merged standardized table when OSM source rows exist."
+  ],
+  "updated_at_utc": "2026-06-06T13:45:13Z"
+}

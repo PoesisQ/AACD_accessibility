@@ -1,0 +1,2 @@
+﻿task_id,country_name,country_code,station_type,region_level_label,region_code,region_name,region_name_english,sample_count,mean_drive_min,median_drive_min,min_drive_min,max_drive_min,std_drive_min,p90_drive_min,source_region_summary_table
+route_tur_cng_full_2026-06-04T22-57-00Z,Turkey,TUR,CNG,origin_region,UNSPECIFIED,UNSPECIFIED,UNSPECIFIED,995,310.373099,286.183333,8.083333,875.916667,150.254018,536.29,MiddleEast_NorthAfrica/TUR/Results_TUR/CNG/regional_summary_standardized.csv

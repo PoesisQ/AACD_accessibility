@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "task_id": "mena_station_data_audit_2026-06-06T13-47-29.245910+00-00",
+  "stage": "data_integrity_audit",
+  "country_code": "MENA",
+  "region_group": "MiddleEast_NorthAfrica",
+  "station_type": "MULTI",
+  "created_at_utc": "2026-06-06T13:47:29.245910Z",
+  "input_files": [
+    "pipeline_shared/logs/mena_google_route_scheduler_manifest.csv",
+    "pipeline_shared/logs/mena_time_analysis_batch_manifest.csv"
+  ],
+  "output_files": [
+    "pipeline_shared/logs/mena_station_data_audit_summary.csv",
+    "pipeline_shared/logs/mena_station_data_audit_issues.csv"
+  ],
+  "input_row_count": 84,
+  "output_row_count": 85,
+  "required_columns_present": true,
+  "missing_required_columns": [],
+  "invalid_coordinate_count": 0,
+  "duplicate_count": 0,
+  "warning_count": 85,
+  "error_count": 0,
+  "notes": [
+    "Audit checks station standardized tables, coordinate validity, duplicate station IDs, ADM0 containment, route presence, analysis completion, and Results completeness.",
+    "Western Sahara currently has no ADM0/ADM1 geoBoundaries files, so containment and visualization checks remain expected gaps until a fallback boundary is added.",
+    "Palestine currently has no non-empty standardized station tables and therefore no route task or final Results bundle."
+  ]
+}

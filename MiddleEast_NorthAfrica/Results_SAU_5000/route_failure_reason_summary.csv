@@ -1,0 +1,3 @@
+﻿query_status,provider_status,error_message,failure_rows,task_key,country_code,station_type,candidate_rows,final_success_rate
+ROUTE_ERROR: ZERO_RESULTS,OK,ZERO_RESULTS,1360,SAU_5000_EV,SAU,EV,10000,0.8676
+ROUTE_ERROR: ZERO_RESULTS,OK,ZERO_RESULTS,1335,SAU_5000_PTR,SAU,PTR,10000,0.8676

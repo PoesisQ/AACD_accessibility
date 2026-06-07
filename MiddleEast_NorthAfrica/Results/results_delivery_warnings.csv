@@ -1,0 +1,3 @@
+﻿task_key,country_code,station_type,warning_type,detail
+ESH_EV,ESH,EV,missing_visual_outputs,distribution_pdf_curve.png | region_map_mean_drive_time.png
+ESH_PTR,ESH,PTR,missing_visual_outputs,distribution_pdf_curve.png | region_map_mean_drive_time.png

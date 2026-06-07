@@ -1,0 +1,2 @@
+﻿task_id,country_name,country_code,station_type,region_level_label,region_code,region_name,region_name_english,sample_count,mean_drive_min,median_drive_min,min_drive_min,max_drive_min,std_drive_min,p90_drive_min,source_region_summary_table
+route_tur_ptr_full_2026-06-04T23-04-04Z,Turkey,TUR,PTR,origin_region,UNSPECIFIED,UNSPECIFIED,UNSPECIFIED,995,16.630871,10.4,0.066667,511.316667,23.928696,35.823333,MiddleEast_NorthAfrica/TUR/Results_TUR/PTR/regional_summary_standardized.csv

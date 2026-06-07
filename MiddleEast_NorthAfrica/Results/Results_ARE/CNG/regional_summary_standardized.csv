@@ -1,0 +1,2 @@
+﻿task_id,country_name,country_code,station_type,region_level_label,region_code,region_name,region_name_english,sample_count,mean_drive_min,median_drive_min,min_drive_min,max_drive_min,std_drive_min,p90_drive_min,source_region_summary_table
+route_are_cng_full_2026-06-04T21-00-49Z,United Arab Emirates,ARE,CNG,origin_region,UNSPECIFIED,UNSPECIFIED,UNSPECIFIED,985,45.049306,28.75,2.15,507.2,51.649766,97.226667,MiddleEast_NorthAfrica/ARE/Results_ARE/CNG/regional_summary_standardized.csv

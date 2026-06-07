@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "task_id": "mena_time_analysis_batch_2026-06-06T13-05-27Z",
+  "stage": "visualization_batch",
+  "country_code": "MENA",
+  "region_group": "MiddleEast_NorthAfrica",
+  "station_type": "MULTI",
+  "created_at_utc": "2026-06-06T13:05:46Z",
+  "input_files": [
+    "pipeline_shared/logs/mena_google_route_scheduler_manifest.completed_sau5000.csv"
+  ],
+  "output_files": [
+    "pipeline_shared/logs/mena_time_analysis_batch_sau5000_manifest.csv"
+  ],
+  "input_row_count": 2,
+  "output_row_count": 2,
+  "required_columns_present": true,
+  "missing_required_columns": [],
+  "invalid_coordinate_count": 0,
+  "duplicate_count": 0,
+  "warning_count": 0,
+  "error_count": 0,
+  "notes": [
+    "Each completed route task was analyzed into RouteCal/TimeAnalysis using the available ADM1 boundary GeoJSON.",
+    "GeoBoundaries ADM1 files are auto-detected from MapData/DistrictEdge and use shapeID/shapeName fields when present.",
+    "Tasks without valid ADM1 boundaries are recorded as failed in the batch manifest so they can be retried after boundary data is added."
+  ],
+  "plot_files_created": [
+    "MiddleEast_NorthAfrica/SAU/EV/RouteCal/TimeAnalysis/distribution_pdf_curve.png",
+    "MiddleEast_NorthAfrica/SAU/PTR/RouteCal/TimeAnalysis/distribution_pdf_curve.png"
+  ],
+  "map_files_created": [
+    "MiddleEast_NorthAfrica/SAU/EV/RouteCal/TimeAnalysis/region_map_mean_drive_time.png",
+    "MiddleEast_NorthAfrica/SAU/PTR/RouteCal/TimeAnalysis/region_map_mean_drive_time.png"
+  ],
+  "non_empty_output_files": [
+    "pipeline_shared/logs/mena_time_analysis_batch_sau5000_manifest.csv"
+  ],
+  "missing_region_count": 0,
+  "updated_at_utc": "2026-06-06T13:05:46Z"
+}

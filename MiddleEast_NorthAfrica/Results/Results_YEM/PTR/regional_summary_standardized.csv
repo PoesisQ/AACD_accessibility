@@ -1,0 +1,2 @@
+﻿task_id,country_name,country_code,station_type,region_level_label,region_code,region_name,region_name_english,sample_count,mean_drive_min,median_drive_min,min_drive_min,max_drive_min,std_drive_min,p90_drive_min,source_region_summary_table
+route_yem_ptr_full_2026-06-04T23-12-09Z,Yemen,YEM,PTR,origin_region,UNSPECIFIED,UNSPECIFIED,UNSPECIFIED,908,38.494493,19.2,0.0,843.016667,70.070463,86.54,MiddleEast_NorthAfrica/YEM/Results_YEM/PTR/regional_summary_standardized.csv

@@ -1,0 +1,85 @@
+﻿country_code,station_type,station_table_exists,station_rows,missing_required_columns,duplicate_station_id_rows,invalid_lonlat_rows,blank_name_rows,blank_address_rows,outside_adm0_rows,source_name_count,route_task_present,route_status,route_candidate_rows,route_success_rows,route_failure_rows,analysis_status,results_dir_exists,missing_result_files,overall_summary_exists,regional_summary_exists,point_times_exists,audit_pass
+DZA,PTR,True,5196,,0,0,0,3987,3046,1,True,completed,2000,1660,340,completed,True,,True,True,True,False
+DZA,EV,True,90,,0,0,0,35,25,3,True,completed,2000,1666,334,completed,True,,True,True,True,False
+DZA,CNG,True,2,,0,0,0,2,0,1,True,completed,2000,1666,334,completed,True,,True,True,True,True
+DZA,HYD,True,0,,0,0,0,0,,0,False,,,,,,False,point_times_standardized.csv | overall_summary_standardized.csv | regional_summary_standardized.csv | distribution_pdf_curve.png | region_map_mean_drive_time.png,False,False,False,True
+LBY,PTR,True,1275,,0,0,0,865,6,2,True,completed,2000,1354,646,completed,True,,True,True,True,False
+LBY,EV,True,31,,0,0,0,23,0,2,True,completed,2000,1270,730,completed,True,,True,True,True,True
+LBY,CNG,True,1,,0,0,0,0,0,1,True,completed,1000,683,317,completed,True,,True,True,True,True
+LBY,HYD,True,0,,0,0,0,0,,0,False,,,,,,False,point_times_standardized.csv | overall_summary_standardized.csv | regional_summary_standardized.csv | distribution_pdf_curve.png | region_map_mean_drive_time.png,False,False,False,True
+MAR,PTR,True,247,,0,0,0,188,0,1,True,completed,2000,1916,84,completed,True,,True,True,True,True
+MAR,EV,True,249,,0,0,0,2,0,4,True,completed,2000,1916,84,completed,True,,True,True,True,True
+MAR,CNG,True,0,,0,0,0,0,,0,False,,,,,,False,point_times_standardized.csv | overall_summary_standardized.csv | regional_summary_standardized.csv | distribution_pdf_curve.png | region_map_mean_drive_time.png,False,False,False,True
+MAR,HYD,True,0,,0,0,0,0,,0,False,,,,,,False,point_times_standardized.csv | overall_summary_standardized.csv | regional_summary_standardized.csv | distribution_pdf_curve.png | region_map_mean_drive_time.png,False,False,False,True
+TUN,PTR,True,16,,0,0,0,8,0,1,True,completed,2000,1936,64,completed,True,,True,True,True,True
+TUN,EV,True,122,,0,0,3,3,0,2,True,completed,2000,1831,169,completed,True,,True,True,True,True
+TUN,CNG,True,0,,0,0,0,0,,0,False,,,,,,False,point_times_standardized.csv | overall_summary_standardized.csv | regional_summary_standardized.csv | distribution_pdf_curve.png | region_map_mean_drive_time.png,False,False,False,True
+TUN,HYD,True,0,,0,0,0,0,,0,False,,,,,,False,point_times_standardized.csv | overall_summary_standardized.csv | regional_summary_standardized.csv | distribution_pdf_curve.png | region_map_mean_drive_time.png,False,False,False,True
+ESH,PTR,True,104,,0,0,0,90,,1,True,completed,2000,799,1201,failed,True,distribution_pdf_curve.png | region_map_mean_drive_time.png,True,True,True,False
+ESH,EV,True,1,,0,0,0,0,,1,True,completed,1000,406,594,failed,True,distribution_pdf_curve.png | region_map_mean_drive_time.png,True,True,True,False
+ESH,CNG,True,0,,0,0,0,0,,0,False,,,,,,False,point_times_standardized.csv | overall_summary_standardized.csv | regional_summary_standardized.csv | distribution_pdf_curve.png | region_map_mean_drive_time.png,False,False,False,True
+ESH,HYD,True,0,,0,0,0,0,,0,False,,,,,,False,point_times_standardized.csv | overall_summary_standardized.csv | regional_summary_standardized.csv | distribution_pdf_curve.png | region_map_mean_drive_time.png,False,False,False,True
+BHR,PTR,True,85,,0,0,0,48,14,2,True,completed,2000,1968,32,completed,True,,True,True,True,False
+BHR,EV,True,6,,0,0,0,2,2,3,True,completed,2000,1968,32,completed,True,,True,True,True,False
+BHR,CNG,True,0,,0,0,0,0,,0,False,,,,,,False,point_times_standardized.csv | overall_summary_standardized.csv | regional_summary_standardized.csv | distribution_pdf_curve.png | region_map_mean_drive_time.png,False,False,False,True
+BHR,HYD,True,0,,0,0,0,0,,0,False,,,,,,False,point_times_standardized.csv | overall_summary_standardized.csv | regional_summary_standardized.csv | distribution_pdf_curve.png | region_map_mean_drive_time.png,False,False,False,True
+EGY,PTR,True,765,,0,0,0,702,7,1,True,completed,2000,1902,98,completed,True,,True,True,True,False
+EGY,EV,True,64,,0,0,0,10,1,3,True,completed,2000,1777,223,completed,True,,True,True,True,False
+EGY,CNG,True,6,,0,0,0,4,0,1,True,completed,2000,1904,96,completed,True,,True,True,True,True
+EGY,HYD,True,0,,0,0,0,0,,0,False,,,,,,False,point_times_standardized.csv | overall_summary_standardized.csv | regional_summary_standardized.csv | distribution_pdf_curve.png | region_map_mean_drive_time.png,False,False,False,True
+IRN,PTR,True,5631,,0,0,0,4965,27,1,True,completed,2000,1939,61,completed,True,,True,True,True,False
+IRN,EV,True,50,,0,0,0,34,0,3,True,completed,2000,1809,191,completed,True,,True,True,True,True
+IRN,CNG,True,927,,0,0,0,741,4,1,True,completed,2000,1940,60,completed,True,,True,True,True,False
+IRN,HYD,True,0,,0,0,0,0,,0,False,,,,,,False,point_times_standardized.csv | overall_summary_standardized.csv | regional_summary_standardized.csv | distribution_pdf_curve.png | region_map_mean_drive_time.png,False,False,False,True
+IRQ,PTR,True,2499,,0,0,0,1836,4,1,True,completed,2000,1934,66,completed,True,,True,True,True,False
+IRQ,EV,True,33,,0,0,0,27,0,2,True,completed,2000,1950,50,completed,True,,True,True,True,True
+IRQ,CNG,True,3,,0,0,0,1,0,1,True,completed,2000,1950,50,completed,True,,True,True,True,True
+IRQ,HYD,True,0,,0,0,0,0,,0,False,,,,,,False,point_times_standardized.csv | overall_summary_standardized.csv | regional_summary_standardized.csv | distribution_pdf_curve.png | region_map_mean_drive_time.png,False,False,False,True
+ISR,PTR,True,1989,,0,0,0,640,28,3,True,completed,2000,1880,120,completed,True,,True,True,True,False
+ISR,EV,True,2464,,0,0,1,163,134,4,True,completed,2000,1878,122,completed,True,,True,True,True,False
+ISR,CNG,True,1,,0,0,0,1,0,1,True,completed,1000,940,60,completed,True,,True,True,True,True
+ISR,HYD,True,0,,0,0,0,0,,0,False,,,,,,False,point_times_standardized.csv | overall_summary_standardized.csv | regional_summary_standardized.csv | distribution_pdf_curve.png | region_map_mean_drive_time.png,False,False,False,True
+JOR,PTR,True,498,,0,0,0,268,3,2,True,completed,2000,1900,100,completed,True,,True,True,True,False
+JOR,EV,True,97,,0,0,0,14,1,3,True,completed,2000,1900,100,completed,True,,True,True,True,False
+JOR,CNG,True,0,,0,0,0,0,,0,False,,,,,,False,point_times_standardized.csv | overall_summary_standardized.csv | regional_summary_standardized.csv | distribution_pdf_curve.png | region_map_mean_drive_time.png,False,False,False,True
+JOR,HYD,True,0,,0,0,0,0,,0,False,,,,,,False,point_times_standardized.csv | overall_summary_standardized.csv | regional_summary_standardized.csv | distribution_pdf_curve.png | region_map_mean_drive_time.png,False,False,False,True
+KWT,PTR,True,206,,0,0,0,150,22,2,True,completed,2000,1897,103,completed,True,,True,True,True,False
+KWT,EV,True,21,,0,0,0,4,1,3,True,completed,2000,1906,94,completed,True,,True,True,True,False
+KWT,CNG,True,0,,0,0,0,0,,0,False,,,,,,False,point_times_standardized.csv | overall_summary_standardized.csv | regional_summary_standardized.csv | distribution_pdf_curve.png | region_map_mean_drive_time.png,False,False,False,True
+KWT,HYD,True,0,,0,0,0,0,,0,False,,,,,,False,point_times_standardized.csv | overall_summary_standardized.csv | regional_summary_standardized.csv | distribution_pdf_curve.png | region_map_mean_drive_time.png,False,False,False,True
+LBN,PTR,True,1101,,0,0,0,1017,6,1,True,completed,2000,1998,2,completed,True,,True,True,True,False
+LBN,EV,True,28,,0,0,0,3,2,3,True,completed,2000,1998,2,completed,True,,True,True,True,False
+LBN,CNG,True,0,,0,0,0,0,,0,False,,,,,,False,point_times_standardized.csv | overall_summary_standardized.csv | regional_summary_standardized.csv | distribution_pdf_curve.png | region_map_mean_drive_time.png,False,False,False,True
+LBN,HYD,True,0,,0,0,0,0,,0,False,,,,,,False,point_times_standardized.csv | overall_summary_standardized.csv | regional_summary_standardized.csv | distribution_pdf_curve.png | region_map_mean_drive_time.png,False,False,False,True
+OMN,PTR,True,606,,0,0,0,570,19,1,True,completed,2000,1896,104,completed,True,,True,True,True,False
+OMN,EV,True,23,,0,0,0,10,0,2,True,completed,2000,1896,104,completed,True,,True,True,True,True
+OMN,CNG,True,0,,0,0,0,0,,0,False,,,,,,False,point_times_standardized.csv | overall_summary_standardized.csv | regional_summary_standardized.csv | distribution_pdf_curve.png | region_map_mean_drive_time.png,False,False,False,True
+OMN,HYD,True,0,,0,0,0,0,,0,False,,,,,,False,point_times_standardized.csv | overall_summary_standardized.csv | regional_summary_standardized.csv | distribution_pdf_curve.png | region_map_mean_drive_time.png,False,False,False,True
+PSE,PTR,True,675,,0,0,0,591,281,1,True,completed,2000,1829,171,completed,True,,True,True,True,False
+PSE,EV,True,49,,0,0,0,44,39,1,True,completed,2000,1885,115,completed,True,,True,True,True,False
+PSE,CNG,True,0,,0,0,0,0,,0,False,,,,,,False,point_times_standardized.csv | overall_summary_standardized.csv | regional_summary_standardized.csv | distribution_pdf_curve.png | region_map_mean_drive_time.png,False,False,False,True
+PSE,HYD,True,0,,0,0,0,0,,0,False,,,,,,False,point_times_standardized.csv | overall_summary_standardized.csv | regional_summary_standardized.csv | distribution_pdf_curve.png | region_map_mean_drive_time.png,False,False,False,True
+QAT,PTR,True,311,,0,0,0,241,8,2,True,completed,2000,1980,20,completed,True,,True,True,True,False
+QAT,EV,True,23,,0,0,0,5,2,3,True,completed,2000,1980,20,completed,True,,True,True,True,False
+QAT,CNG,True,1,,0,0,0,0,0,1,True,completed,1000,990,10,completed,True,,True,True,True,True
+QAT,HYD,True,0,,0,0,0,0,,0,False,,,,,,False,point_times_standardized.csv | overall_summary_standardized.csv | regional_summary_standardized.csv | distribution_pdf_curve.png | region_map_mean_drive_time.png,False,False,False,True
+SAU,PTR,True,4519,,0,0,0,4298,6,2,True,completed,2000,1640,360,completed,True,,True,True,True,False
+SAU,EV,True,188,,0,0,0,111,0,4,True,completed,2000,1630,370,completed,True,,True,True,True,True
+SAU,CNG,True,0,,0,0,0,0,,0,False,,,,,,False,point_times_standardized.csv | overall_summary_standardized.csv | regional_summary_standardized.csv | distribution_pdf_curve.png | region_map_mean_drive_time.png,False,False,False,True
+SAU,HYD,True,0,,0,0,0,0,,0,False,,,,,,False,point_times_standardized.csv | overall_summary_standardized.csv | regional_summary_standardized.csv | distribution_pdf_curve.png | region_map_mean_drive_time.png,False,False,False,True
+SYR,PTR,True,730,,0,0,0,680,7,1,True,completed,2000,1950,50,completed,True,,True,True,True,False
+SYR,EV,True,8,,0,0,0,7,0,2,True,completed,2000,1950,50,completed,True,,True,True,True,True
+SYR,CNG,True,0,,0,0,0,0,,0,False,,,,,,False,point_times_standardized.csv | overall_summary_standardized.csv | regional_summary_standardized.csv | distribution_pdf_curve.png | region_map_mean_drive_time.png,False,False,False,True
+SYR,HYD,True,0,,0,0,0,0,,0,False,,,,,,False,point_times_standardized.csv | overall_summary_standardized.csv | regional_summary_standardized.csv | distribution_pdf_curve.png | region_map_mean_drive_time.png,False,False,False,True
+TUR,PTR,True,12008,,0,0,0,10390,22,1,True,completed,2000,1990,10,completed,True,,True,True,True,False
+TUR,EV,True,997,,0,0,0,540,0,3,True,completed,2000,1990,10,completed,True,,True,True,True,True
+TUR,CNG,True,4,,0,0,0,2,1,1,True,completed,2000,1990,10,completed,True,,True,True,True,False
+TUR,HYD,True,0,,0,0,0,0,,0,False,,,,,,False,point_times_standardized.csv | overall_summary_standardized.csv | regional_summary_standardized.csv | distribution_pdf_curve.png | region_map_mean_drive_time.png,False,False,False,True
+ARE,PTR,True,1283,,0,0,0,629,164,2,True,completed,2000,1969,31,completed,True,,True,True,True,False
+ARE,EV,True,406,,0,0,0,72,47,4,True,completed,2000,1970,30,completed,True,,True,True,True,False
+ARE,CNG,True,37,,0,0,0,2,2,2,True,completed,2000,1970,30,completed,True,,True,True,True,False
+ARE,HYD,True,0,,0,0,0,0,,0,False,,,,,,False,point_times_standardized.csv | overall_summary_standardized.csv | regional_summary_standardized.csv | distribution_pdf_curve.png | region_map_mean_drive_time.png,False,False,False,True
+YEM,PTR,True,1170,,0,0,0,1036,4,1,True,completed,2000,1810,190,completed,True,,True,True,True,False
+YEM,EV,True,20,,0,0,0,19,0,2,True,completed,2000,1634,366,completed,True,,True,True,True,True
+YEM,CNG,True,1,,0,0,0,0,0,1,True,completed,1000,884,116,completed,True,,True,True,True,True
+YEM,HYD,True,0,,0,0,0,0,,0,False,,,,,,False,point_times_standardized.csv | overall_summary_standardized.csv | regional_summary_standardized.csv | distribution_pdf_curve.png | region_map_mean_drive_time.png,False,False,False,True

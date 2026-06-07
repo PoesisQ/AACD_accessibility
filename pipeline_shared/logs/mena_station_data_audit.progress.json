@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "task_id": "mena_station_data_audit_2026-06-06T13-47-25.500839+00-00",
+  "stage": "data_integrity_audit",
+  "country_code": "MENA",
+  "region_group": "MiddleEast_NorthAfrica",
+  "station_type": "MULTI",
+  "status": "completed",
+  "started_at_utc": "2026-06-06T13:47:25.501287Z",
+  "updated_at_utc": "2026-06-06T13:47:29.245910Z",
+  "input_files": [
+    "pipeline_shared/logs/mena_google_route_scheduler_manifest.csv",
+    "pipeline_shared/logs/mena_time_analysis_batch_manifest.csv"
+  ],
+  "output_files": [
+    "pipeline_shared/logs/mena_station_data_audit_summary.csv",
+    "pipeline_shared/logs/mena_station_data_audit_issues.csv",
+    "pipeline_shared/logs/mena_station_data_audit.qa.json"
+  ],
+  "total_items": 84,
+  "processed_items": 84,
+  "success_count": 84,
+  "failure_count": 0,
+  "skipped_count": 0,
+  "last_processed_id": "YEM_HYD",
+  "last_origin_index": null,
+  "last_station_id": "",
+  "elapsed_sec": 3.75,
+  "rate_per_min": 1344.0,
+  "estimated_remaining_sec": null,
+  "checkpoint_files": [],
+  "errors_tail": [],
+  "message": "Completed MENA station data audit with 85 issues."
+}

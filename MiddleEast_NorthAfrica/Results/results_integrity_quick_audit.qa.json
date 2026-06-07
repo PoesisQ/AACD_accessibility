@@ -1,0 +1,666 @@
+{
+  "schema_version": "1.0",
+  "stage": "results_integrity_quick_audit",
+  "manifest_rows": 52,
+  "task_counts_by_country": {
+    "ARE": 3,
+    "BHR": 2,
+    "DZA": 3,
+    "EGY": 3,
+    "ESH": 2,
+    "IRN": 3,
+    "IRQ": 3,
+    "ISR": 3,
+    "JOR": 2,
+    "KWT": 2,
+    "LBN": 2,
+    "LBY": 3,
+    "MAR": 2,
+    "OMN": 2,
+    "PSE": 2,
+    "QAT": 3,
+    "SAU": 2,
+    "SYR": 2,
+    "TUN": 2,
+    "TUR": 3,
+    "YEM": 3
+  },
+  "task_counts_by_type": {
+    "CNG": 10,
+    "EV": 21,
+    "PTR": 21
+  },
+  "merged_checks": [
+    {
+      "file": "stations_standardized_merged.csv",
+      "rows": 46867,
+      "columns": 22
+    },
+    {
+      "file": "point_times_standardized_merged.csv",
+      "rows": 52000,
+      "columns": 24
+    },
+    {
+      "file": "overall_summary_standardized_merged.csv",
+      "rows": 52,
+      "columns": 25
+    },
+    {
+      "file": "regional_summary_standardized_merged.csv",
+      "rows": 52,
+      "columns": 16
+    }
+  ],
+  "issue_count": 2,
+  "issue_counts": {
+    "missing_required_delivery_files": 2
+  },
+  "known_expected_gaps": [
+    "ESH_EV and ESH_PTR missing required visual outputs because ESH ADM1 boundary is absent.",
+    "ESH station-count maps are absent because ESH ADM1 boundary is absent.",
+    "HYD mean drive-time maps are absent because no completed HYD route task exists."
+  ],
+  "station_count_map_status": [
+    {
+      "country_code": "ARE",
+      "station_type": "PTR",
+      "station_count_map_present": true,
+      "bytes": 371160
+    },
+    {
+      "country_code": "ARE",
+      "station_type": "HYD",
+      "station_count_map_present": true,
+      "bytes": 376307
+    },
+    {
+      "country_code": "ARE",
+      "station_type": "EV",
+      "station_count_map_present": true,
+      "bytes": 377619
+    },
+    {
+      "country_code": "ARE",
+      "station_type": "CNG",
+      "station_count_map_present": true,
+      "bytes": 371055
+    },
+    {
+      "country_code": "BHR",
+      "station_type": "PTR",
+      "station_count_map_present": true,
+      "bytes": 283455
+    },
+    {
+      "country_code": "BHR",
+      "station_type": "HYD",
+      "station_count_map_present": true,
+      "bytes": 292947
+    },
+    {
+      "country_code": "BHR",
+      "station_type": "EV",
+      "station_count_map_present": true,
+      "bytes": 297874
+    },
+    {
+      "country_code": "BHR",
+      "station_type": "CNG",
+      "station_count_map_present": true,
+      "bytes": 290052
+    },
+    {
+      "country_code": "DZA",
+      "station_type": "PTR",
+      "station_count_map_present": true,
+      "bytes": 367570
+    },
+    {
+      "country_code": "DZA",
+      "station_type": "HYD",
+      "station_count_map_present": true,
+      "bytes": 362373
+    },
+    {
+      "country_code": "DZA",
+      "station_type": "EV",
+      "station_count_map_present": true,
+      "bytes": 374487
+    },
+    {
+      "country_code": "DZA",
+      "station_type": "CNG",
+      "station_count_map_present": true,
+      "bytes": 361924
+    },
+    {
+      "country_code": "EGY",
+      "station_type": "PTR",
+      "station_count_map_present": true,
+      "bytes": 345558
+    },
+    {
+      "country_code": "EGY",
+      "station_type": "HYD",
+      "station_count_map_present": true,
+      "bytes": 344880
+    },
+    {
+      "country_code": "EGY",
+      "station_type": "EV",
+      "station_count_map_present": true,
+      "bytes": 364871
+    },
+    {
+      "country_code": "EGY",
+      "station_type": "CNG",
+      "station_count_map_present": true,
+      "bytes": 356854
+    },
+    {
+      "country_code": "ESH",
+      "station_type": "PTR",
+      "station_count_map_present": false,
+      "bytes": 0
+    },
+    {
+      "country_code": "ESH",
+      "station_type": "HYD",
+      "station_count_map_present": false,
+      "bytes": 0
+    },
+    {
+      "country_code": "ESH",
+      "station_type": "EV",
+      "station_count_map_present": false,
+      "bytes": 0
+    },
+    {
+      "country_code": "ESH",
+      "station_type": "CNG",
+      "station_count_map_present": false,
+      "bytes": 0
+    },
+    {
+      "country_code": "IRN",
+      "station_type": "PTR",
+      "station_count_map_present": true,
+      "bytes": 456524
+    },
+    {
+      "country_code": "IRN",
+      "station_type": "HYD",
+      "station_count_map_present": true,
+      "bytes": 451283
+    },
+    {
+      "country_code": "IRN",
+      "station_type": "EV",
+      "station_count_map_present": true,
+      "bytes": 464411
+    },
+    {
+      "country_code": "IRN",
+      "station_type": "CNG",
+      "station_count_map_present": true,
+      "bytes": 457190
+    },
+    {
+      "country_code": "IRQ",
+      "station_type": "PTR",
+      "station_count_map_present": true,
+      "bytes": 316552
+    },
+    {
+      "country_code": "IRQ",
+      "station_type": "HYD",
+      "station_count_map_present": true,
+      "bytes": 314873
+    },
+    {
+      "country_code": "IRQ",
+      "station_type": "EV",
+      "station_count_map_present": true,
+      "bytes": 337879
+    },
+    {
+      "country_code": "IRQ",
+      "station_type": "CNG",
+      "station_count_map_present": true,
+      "bytes": 316693
+    },
+    {
+      "country_code": "ISR",
+      "station_type": "PTR",
+      "station_count_map_present": true,
+      "bytes": 198624
+    },
+    {
+      "country_code": "ISR",
+      "station_type": "HYD",
+      "station_count_map_present": true,
+      "bytes": 206216
+    },
+    {
+      "country_code": "ISR",
+      "station_type": "EV",
+      "station_count_map_present": true,
+      "bytes": 204699
+    },
+    {
+      "country_code": "ISR",
+      "station_type": "CNG",
+      "station_count_map_present": true,
+      "bytes": 203169
+    },
+    {
+      "country_code": "JOR",
+      "station_type": "PTR",
+      "station_count_map_present": true,
+      "bytes": 261525
+    },
+    {
+      "country_code": "JOR",
+      "station_type": "HYD",
+      "station_count_map_present": true,
+      "bytes": 264609
+    },
+    {
+      "country_code": "JOR",
+      "station_type": "EV",
+      "station_count_map_present": true,
+      "bytes": 265272
+    },
+    {
+      "country_code": "JOR",
+      "station_type": "CNG",
+      "station_count_map_present": true,
+      "bytes": 263204
+    },
+    {
+      "country_code": "KWT",
+      "station_type": "PTR",
+      "station_count_map_present": true,
+      "bytes": 286015
+    },
+    {
+      "country_code": "KWT",
+      "station_type": "HYD",
+      "station_count_map_present": true,
+      "bytes": 293292
+    },
+    {
+      "country_code": "KWT",
+      "station_type": "EV",
+      "station_count_map_present": true,
+      "bytes": 307296
+    },
+    {
+      "country_code": "KWT",
+      "station_type": "CNG",
+      "station_count_map_present": true,
+      "bytes": 292300
+    },
+    {
+      "country_code": "LBN",
+      "station_type": "PTR",
+      "station_count_map_present": true,
+      "bytes": 277678
+    },
+    {
+      "country_code": "LBN",
+      "station_type": "HYD",
+      "station_count_map_present": true,
+      "bytes": 280108
+    },
+    {
+      "country_code": "LBN",
+      "station_type": "EV",
+      "station_count_map_present": true,
+      "bytes": 279956
+    },
+    {
+      "country_code": "LBN",
+      "station_type": "CNG",
+      "station_count_map_present": true,
+      "bytes": 279358
+    },
+    {
+      "country_code": "LBY",
+      "station_type": "PTR",
+      "station_count_map_present": true,
+      "bytes": 315709
+    },
+    {
+      "country_code": "LBY",
+      "station_type": "HYD",
+      "station_count_map_present": true,
+      "bytes": 318119
+    },
+    {
+      "country_code": "LBY",
+      "station_type": "EV",
+      "station_count_map_present": true,
+      "bytes": 337215
+    },
+    {
+      "country_code": "LBY",
+      "station_type": "CNG",
+      "station_count_map_present": true,
+      "bytes": 316983
+    },
+    {
+      "country_code": "MAR",
+      "station_type": "PTR",
+      "station_count_map_present": true,
+      "bytes": 245953
+    },
+    {
+      "country_code": "MAR",
+      "station_type": "HYD",
+      "station_count_map_present": true,
+      "bytes": 250723
+    },
+    {
+      "country_code": "MAR",
+      "station_type": "EV",
+      "station_count_map_present": true,
+      "bytes": 249540
+    },
+    {
+      "country_code": "MAR",
+      "station_type": "CNG",
+      "station_count_map_present": true,
+      "bytes": 249379
+    },
+    {
+      "country_code": "OMN",
+      "station_type": "PTR",
+      "station_count_map_present": true,
+      "bytes": 233681
+    },
+    {
+      "country_code": "OMN",
+      "station_type": "HYD",
+      "station_count_map_present": true,
+      "bytes": 237623
+    },
+    {
+      "country_code": "OMN",
+      "station_type": "EV",
+      "station_count_map_present": true,
+      "bytes": 237947
+    },
+    {
+      "country_code": "OMN",
+      "station_type": "CNG",
+      "station_count_map_present": true,
+      "bytes": 237344
+    },
+    {
+      "country_code": "PSE",
+      "station_type": "PTR",
+      "station_count_map_present": true,
+      "bytes": 221322
+    },
+    {
+      "country_code": "PSE",
+      "station_type": "HYD",
+      "station_count_map_present": true,
+      "bytes": 227247
+    },
+    {
+      "country_code": "PSE",
+      "station_type": "EV",
+      "station_count_map_present": true,
+      "bytes": 223141
+    },
+    {
+      "country_code": "PSE",
+      "station_type": "CNG",
+      "station_count_map_present": true,
+      "bytes": 225851
+    },
+    {
+      "country_code": "QAT",
+      "station_type": "PTR",
+      "station_count_map_present": true,
+      "bytes": 280583
+    },
+    {
+      "country_code": "QAT",
+      "station_type": "HYD",
+      "station_count_map_present": true,
+      "bytes": 289072
+    },
+    {
+      "country_code": "QAT",
+      "station_type": "EV",
+      "station_count_map_present": true,
+      "bytes": 304722
+    },
+    {
+      "country_code": "QAT",
+      "station_type": "CNG",
+      "station_count_map_present": true,
+      "bytes": 284438
+    },
+    {
+      "country_code": "SAU",
+      "station_type": "PTR",
+      "station_count_map_present": true,
+      "bytes": 347903
+    },
+    {
+      "country_code": "SAU",
+      "station_type": "HYD",
+      "station_count_map_present": true,
+      "bytes": 347363
+    },
+    {
+      "country_code": "SAU",
+      "station_type": "EV",
+      "station_count_map_present": true,
+      "bytes": 354311
+    },
+    {
+      "country_code": "SAU",
+      "station_type": "CNG",
+      "station_count_map_present": true,
+      "bytes": 347135
+    },
+    {
+      "country_code": "SYR",
+      "station_type": "PTR",
+      "station_count_map_present": true,
+      "bytes": 330733
+    },
+    {
+      "country_code": "SYR",
+      "station_type": "HYD",
+      "station_count_map_present": true,
+      "bytes": 331680
+    },
+    {
+      "country_code": "SYR",
+      "station_type": "EV",
+      "station_count_map_present": true,
+      "bytes": 340705
+    },
+    {
+      "country_code": "SYR",
+      "station_type": "CNG",
+      "station_count_map_present": true,
+      "bytes": 330444
+    },
+    {
+      "country_code": "TUN",
+      "station_type": "PTR",
+      "station_count_map_present": true,
+      "bytes": 298721
+    },
+    {
+      "country_code": "TUN",
+      "station_type": "HYD",
+      "station_count_map_present": true,
+      "bytes": 306043
+    },
+    {
+      "country_code": "TUN",
+      "station_type": "EV",
+      "station_count_map_present": true,
+      "bytes": 313477
+    },
+    {
+      "country_code": "TUN",
+      "station_type": "CNG",
+      "station_count_map_present": true,
+      "bytes": 300931
+    },
+    {
+      "country_code": "TUR",
+      "station_type": "PTR",
+      "station_count_map_present": true,
+      "bytes": 564255
+    },
+    {
+      "country_code": "TUR",
+      "station_type": "HYD",
+      "station_count_map_present": true,
+      "bytes": 550966
+    },
+    {
+      "country_code": "TUR",
+      "station_type": "EV",
+      "station_count_map_present": true,
+      "bytes": 582425
+    },
+    {
+      "country_code": "TUR",
+      "station_type": "CNG",
+      "station_count_map_present": true,
+      "bytes": 556466
+    },
+    {
+      "country_code": "YEM",
+      "station_type": "PTR",
+      "station_count_map_present": true,
+      "bytes": 307428
+    },
+    {
+      "country_code": "YEM",
+      "station_type": "HYD",
+      "station_count_map_present": true,
+      "bytes": 309720
+    },
+    {
+      "country_code": "YEM",
+      "station_type": "EV",
+      "station_count_map_present": true,
+      "bytes": 325413
+    },
+    {
+      "country_code": "YEM",
+      "station_type": "CNG",
+      "station_count_map_present": true,
+      "bytes": 308978
+    }
+  ],
+  "regional_map_status": [
+    {
+      "file": "regional_admin_station_count_ptr.png",
+      "present": true,
+      "bytes": 676846
+    },
+    {
+      "file": "regional_country_station_count_ptr.png",
+      "present": true,
+      "bytes": 375094
+    },
+    {
+      "file": "regional_country_station_density_ptr.png",
+      "present": true,
+      "bytes": 381789
+    },
+    {
+      "file": "regional_admin_station_count_hyd.png",
+      "present": true,
+      "bytes": 659311
+    },
+    {
+      "file": "regional_country_station_count_hyd.png",
+      "present": true,
+      "bytes": 377428
+    },
+    {
+      "file": "regional_country_station_density_hyd.png",
+      "present": true,
+      "bytes": 382182
+    },
+    {
+      "file": "regional_admin_station_count_ev.png",
+      "present": true,
+      "bytes": 693062
+    },
+    {
+      "file": "regional_country_station_count_ev.png",
+      "present": true,
+      "bytes": 379658
+    },
+    {
+      "file": "regional_country_station_density_ev.png",
+      "present": true,
+      "bytes": 384897
+    },
+    {
+      "file": "regional_admin_station_count_cng.png",
+      "present": true,
+      "bytes": 662056
+    },
+    {
+      "file": "regional_country_station_count_cng.png",
+      "present": true,
+      "bytes": 375613
+    },
+    {
+      "file": "regional_country_station_density_cng.png",
+      "present": true,
+      "bytes": 382504
+    },
+    {
+      "file": "regional_admin_mean_drive_time_ptr.png",
+      "present": true,
+      "bytes": 1252487
+    },
+    {
+      "file": "regional_country_mean_drive_time_ptr.png",
+      "present": true,
+      "bytes": 982478
+    },
+    {
+      "file": "regional_admin_mean_drive_time_ev.png",
+      "present": true,
+      "bytes": 1336252
+    },
+    {
+      "file": "regional_country_mean_drive_time_ev.png",
+      "present": true,
+      "bytes": 1085188
+    },
+    {
+      "file": "regional_admin_mean_drive_time_cng.png",
+      "present": true,
+      "bytes": 1063527
+    },
+    {
+      "file": "regional_country_mean_drive_time_cng.png",
+      "present": true,
+      "bytes": 798796
+    }
+  ],
+  "output_files": [
+    "MiddleEast_NorthAfrica/Results/results_integrity_quick_audit.csv",
+    "MiddleEast_NorthAfrica/Results/results_integrity_quick_audit_issues.csv"
+  ]
+}

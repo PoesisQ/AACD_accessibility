@@ -1,0 +1,17 @@
+[Unit]
+Description=AAACDEIM MENA Google route scheduler
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/root/AAACDEIM
+ExecStart=/bin/bash -c 'while true; do /root/AAACDEIM/.venv/bin/python /root/AAACDEIM/pipeline_shared/mena_google_route_scheduler.py --max-workers 4 --poll-sec 60; rc=$?; if [ "$rc" -eq 0 ]; then sleep 60; else sleep 30; fi; done'
+Restart=always
+RestartSec=10
+Environment=PYTHONUNBUFFERED=1
+Environment=GOOGLE_DISTANCE_KEY_RESERVE_COUNT=3
+EnvironmentFile=-/root/AAACDEIM/pipeline_shared/google_distance_keys.env
+
+[Install]
+WantedBy=multi-user.target
