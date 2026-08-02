@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "region_group": "Southeast_Asia",
+  "station_source_mappings": {
+    "Geofabrik / OpenStreetMap": {
+      "url": "https://download.geofabrik.de/asia.html",
+      "source_name_tokens": ["osm_geofabrik"]
+    },
+    "Open Charge Map": {
+      "url": "https://openchargemap.io/",
+      "source_name_tokens": ["openchargemap"]
+    },
+    "Foursquare Places API": {
+      "url": "https://places-api.foursquare.com/places/search",
+      "source_name_tokens": ["fsq_places_api"]
+    },
+    "Foursquare Open Source Places": {
+      "url": "https://docs.foursquare.com/data-products/docs/access-fsq-os-places",
+      "source_name_tokens": ["fsq_os_iceberg"]
+    },
+    "Overture Maps Places": {
+      "url": "https://overturemaps.org/download/",
+      "source_name_tokens": ["overture_places"]
+    },
+    "Brunei Shell Marketing": {
+      "url": "https://www.bsm.com.bn/business/shell-station/",
+      "source_name_tokens": ["brn_bsm_shell"]
+    },
+    "Cambodia DataEF EV 2025": {
+      "url": "https://data.mef.gov.kh/datasets/pd_67b6d073cb47dc00012464a6",
+      "source_name_tokens": ["khm_dataef_ev_2025"]
+    },
+    "Cambodia DataEF EV 2024": {
+      "url": "https://data.mef.gov.kh/datasets/pd_66bb335849eb6c00013c1318",
+      "source_name_tokens": ["khm_dataef_ev_2024"]
+    },
+    "TotalEnergies Cambodia 2021 station list": {
+      "url": "https://kh.totalenergies.com/en/service-station/station-locator",
+      "source_name_tokens": ["khm_totalenergies_2021"]
+    },
+    "Indonesia Peta SPKLU": {
+      "url": "https://petaspklu.id/",
+      "source_name_tokens": ["idn_petaspklu"]
+    },
+    "Lao State Fuel": {
+      "url": "https://www.laostatefuel.com/en/branch.html",
+      "source_name_tokens": ["lao_state_fuel"]
+    },
+    "Malaysia MEVnet": {
+      "url": "https://gisdev.planmalaysia.gov.my/server/rest/services/Hosted/MEVnet_EVCB/FeatureServer/0",
+      "source_name_tokens": ["mys_mevnet"]
+    },
+    "Myanmar Max Energy": {
+      "url": "https://www.maxenergy.com.mm/stations/",
+      "source_name_tokens": ["mmr_max_energy"]
+    },
+    "Singapore LTA DataMall": {
+      "url": "https://datamall.lta.gov.sg/content/datamall/en/dynamic-data.html",
+      "source_name_tokens": ["sgp_lta_ev_batch"]
+    },
+    "Shell Singapore": {
+      "url": "https://www.shell.com.sg/shell-service-station/shell-station-locator.html",
+      "source_name_tokens": ["sgp_shell"]
+    },
+    "Caltex Singapore": {
+      "url": "https://www.caltex.com/sg/find-us.html",
+      "source_name_tokens": ["sgp_caltex"]
+    },
+    "SPC Singapore": {
+      "url": "https://www.spc.com.sg/our-business/spc-service-station/station-locator/",
+      "source_name_tokens": ["sgp_spc"]
+    },
+    "Timor-Leste ANP 2017 register": {
+      "url": "https://www.anp.tl/list-of-licensed-fuel-filling-station-ffs/",
+      "source_name_tokens": ["tls_anp_licensed_2017"]
+    },
+    "Timor-Leste ANP current grants": {
+      "url": "https://www.anp.tl/category/downstream/license-granted-downstream/fuel-filling-station-license-granted-downstream/",
+      "source_name_tokens": ["tls_anp_current_grants"]
+    },
+    "Vietnam Gas South": {
+      "url": "https://pgs.com.vn/en/where-to-buy-cng-in-vietnam",
+      "source_name_tokens": ["vnm_gas_south"]
+    },
+    "Vietnam Petrolimex": {
+      "url": "https://www.petrolimex.com.vn/stations.aspx",
+      "source_name_tokens": ["vnm_petrolimex"]
+    },
+    "PETRONAS Mesra station locator": {
+      "url": "https://www.mymesra.com.my/sites/default/files/uploads/content/station-map/stations.json",
+      "source_name_tokens": ["mys_petronas_locator"]
+    },
+    "BHPetrol station locator": {
+      "url": "https://www.bhpetrol.com.my/stations/",
+      "source_name_tokens": ["mys_bhpetrol_locator"]
+    },
+    "Shell Malaysia station locator": {
+      "url": "https://shellretaillocator.geoapp.me/?locale=en_MY",
+      "source_name_tokens": ["mys_shell_geoapp"]
+    },
+    "Caltex Philippines station locator": {
+      "url": "https://www.caltex.com/ph/find-us.html",
+      "source_name_tokens": ["phl_caltex_locator"]
+    },
+    "Shell Philippines station locator": {
+      "url": "https://shellretaillocator.geoapp.me/?locale=en_PH",
+      "source_name_tokens": ["phl_shell_geoapp"]
+    },
+    "Phoenix Philippines station locator": {
+      "url": "https://www.phoenixfuels.ph/station-locator/",
+      "source_name_tokens": ["phl_phoenix_locator"]
+    },
+    "PEA VOLTA station list": {
+      "url": "https://www.pea.co.th/sites/default/files/images/volta/PEA_VOLTA_May_2024.xlsx",
+      "source_name_tokens": ["tha_pea_volta_xlsx"]
+    },
+    "EV ONE public charging network": {
+      "url": "https://www.ev1.vn/tin-tuc/he-thong-tram-sac-cong-cong-ev-one",
+      "source_name_tokens": ["vnm_evone_public_list"]
+    },
+    "SANDISOLAR Mayangone charging station": {
+      "url": "https://presoffministry.gov.mm/en/news/22562",
+      "source_name_tokens": ["mmr_mayangone_solar_ev_news"]
+    },
+    "AGAPE Love Bawgathiri charging station": {
+      "url": "https://www.moi.gov.mm/news/68845",
+      "source_name_tokens": ["mmr_bawgathiri_ev_news"]
+    },
+    "Pertamina Brightspace SPBU": {
+      "url": "https://brightspace.pertamina.com/list/spbu",
+      "source_name_tokens": ["idn_pertamina_brightspace"]
+    }
+  },
+  "non_station_coordinate_enrichers": [
+    "google_places_text_search"
+  ]
+}

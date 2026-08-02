@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "region_group": "Non_EU_European_countries",
+  "station_source_mappings": {
+    "Geofabrik / OpenStreetMap": {
+      "url": "https://download.geofabrik.de/europe.html",
+      "source_name_tokens": ["osm_geofabrik"]
+    },
+    "Open Charge Map": {
+      "url": "https://openchargemap.io/",
+      "source_name_tokens": ["openchargemap"]
+    },
+    "Foursquare Open Source Places": {
+      "url": "https://docs.foursquare.com/data-products/docs/access-fsq-os-places",
+      "source_name_tokens": ["fsq_os_iceberg"]
+    },
+    "Overture Maps Places": {
+      "url": "https://stac.overturemaps.org/catalog.json",
+      "source_name_tokens": ["overture_places"]
+    },
+    "NOBIL national charging database v3": {
+      "url": "https://info.nobil.no/api",
+      "source_name_tokens": ["nobil_v3"]
+    },
+    "Clean Hydrogen Partnership H2-Stations map": {
+      "url": "https://map.h2-stations.eu/",
+      "source_name_tokens": ["clean_hydrogen_h2_stations_map"]
+    },
+    "Andorra IAPE fuel-price map": {
+      "url": "https://sig.govern.ad/IPE/PreusCarburants",
+      "source_name_tokens": ["and_iape_fuel_prices"]
+    },
+    "Armenia public station spreadsheets": {
+      "url": "https://docs.google.com/spreadsheets/d/1E5JXEk5Y9i7kKJc6nHMj4FD4qiWpixnaMNlnO-WYbJ4/edit",
+      "source_name_tokens": ["arm_public_sheets"]
+    },
+    "Switzerland BFE charging-station feed": {
+      "url": "https://data.geo.admin.ch/ch.bfe.ladestellen-elektromobilitaet/data/oicp/ch.bfe.ladestellen-elektromobilitaet.json",
+      "source_name_tokens": ["che_bfe_ev"]
+    },
+    "North Macedonia EVN charger map": {
+      "url": "https://emobility.evn.mk/charging-stations/ChargerMap.aspx?lang=en",
+      "source_name_tokens": ["mkd_evn_charger_map"]
+    },
+    "San Marino sustainable-mobility e-way page": {
+      "url": "https://www.visitsanmarino.com/pub1/VisitSM/en/contenuto/Vivi/mobilit%C3%A0-sostenibile.html",
+      "source_name_tokens": ["smr_visit_eway"]
+    },
+    "United Kingdom Fuel Finder": {
+      "url": "https://www.gov.uk/guidance/access-the-latest-fuel-prices-and-forecourt-data-via-api-or-email",
+      "source_name_tokens": ["uk_fuel_finder"]
+    },
+    "GRIDSERVE Open Data API": {
+      "url": "https://www.gridserve.com/open-data/",
+      "source_name_tokens": ["gridserve_open_data"]
+    }
+  },
+  "non_station_coordinate_enrichers": [
+    "google_places_text_search",
+    "google_geocode"
+  ]
+}

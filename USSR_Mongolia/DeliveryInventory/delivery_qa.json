@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "task_id": "ussr_mongolia_results_delivery_2026-08-02T07-57-58Z",
+  "stage": "delivery_folder_preparation",
+  "country_code": "MULTI",
+  "region_group": "USSR_Mongolia",
+  "station_type": "MULTI",
+  "status": "completed",
+  "created_at_utc": "2026-08-02T07:58:43Z",
+  "updated_at_utc": "2026-08-02T07:58:43Z",
+  "input_files": [
+    "pipeline_shared/route_automation/multi_region_20260730/postprocessing_final_20260802/ussr_mongolia_route_completed_manifest.csv",
+    "USSR_Mongolia/Results"
+  ],
+  "output_files": [
+    "USSR_Mongolia/Delivery/route_results_final_20260802",
+    "USSR_Mongolia/Delivery/route_results_final_20260802/DeliveryInventory/delivery_manifest.csv"
+  ],
+  "input_row_count": 25,
+  "output_row_count": 25,
+  "required_columns_present": true,
+  "missing_required_columns": [],
+  "invalid_coordinate_count": 0,
+  "duplicate_count": 0,
+  "warning_count": 0,
+  "error_count": 0,
+  "delivery_mode": "folder",
+  "delivery_dir": "USSR_Mongolia/Delivery/route_results_final_20260802",
+  "delivery_payload_file_count": 323,
+  "delivery_total_file_count": 325,
+  "inventory_sha256": "048537aaec677346c40708b0f11b995e5cfcd16dfc392321a4163079f204f8de",
+  "per_file_hash_mismatch_count": 0,
+  "forbidden_file_count": 0,
+  "secret_scan_hit_count": 0,
+  "source_table_delivery_path": "Sources/位置信息及来源.md",
+  "source_table_sha256": "675e787c500950b8055f2a700db4ec8ca9a37ea6521d8a7c0bb4cbfc64265144",
+  "source_table_matches_current": true,
+  "source_inventory_package_checked": true,
+  "source_inventory_package_matches": true,
+  "compressed_archive_created": false,
+  "replaced_delivery_backup": "",
+  "excluded_extra_results_directories": [],
+  "task_count": 25,
+  "exec_plan_path": ".agent/plans/active/2026-07-30_multi-region-route-recompute-server.md",
+  "notes": [
+    "The delivery is a browseable folder; no compressed archive was created.",
+    "Only manifest-derived Results_<ISO3>/<TYPE> task folders were copied; extra legacy result directories are listed but not deleted.",
+    "The packaged regional source table was package-aware validated against accepted merged station provenance and the global master."
+  ]
+}

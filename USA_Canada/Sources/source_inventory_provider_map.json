@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "region_group": "USA_Canada",
+  "scope_note": "Canada only; USA remains explicitly out of scope.",
+  "station_source_mappings": {
+    "Geofabrik / OpenStreetMap": {
+      "url": "https://download.geofabrik.de/north-america/canada.html",
+      "source_name_tokens": ["osm_geofabrik"]
+    },
+    "Open Charge Map": {
+      "url": "https://openchargemap.io/",
+      "source_name_tokens": ["openchargemap"]
+    },
+    "Foursquare Open Source Places": {
+      "url": "https://docs.foursquare.com/data-products/docs/access-fsq-os-places",
+      "source_name_tokens": ["fsq_os_iceberg"]
+    },
+    "Overture Maps Places": {
+      "url": "https://stac.overturemaps.org/catalog.json",
+      "source_name_tokens": ["overture_places"]
+    },
+    "NLR Alternative Fuel Stations": {
+      "url": "https://developer.nlr.gov/docs/transportation/alt-fuel-stations-v1/",
+      "source_name_tokens": ["nlr_afdc"]
+    },
+    "NRCan ZEVIP project locations": {
+      "url": "https://open.canada.ca/data/en/dataset/706a6d1a-df8e-40e3-8e0c-94211025c528",
+      "source_name_tokens": ["can_nrcan_zevip"]
+    },
+    "Québec Régie de l'énergie fuel stations": {
+      "url": "https://regieessencequebec.ca/",
+      "source_name_tokens": ["can_quebec_regie_essence"]
+    },
+    "Manitoba petroleum-storage permits": {
+      "url": "https://www.gov.mb.ca/sd/environment_and_biodiversity/petroleum_storage/index.html",
+      "source_name_tokens": ["can_manitoba_petroleum_permits"]
+    },
+    "Calgary business licences": {
+      "url": "https://data.calgary.ca/Business-and-Economic-Activity/Calgary-Business-Licenses/vdjc-pybd",
+      "source_name_tokens": ["can_calgary_business_licences"]
+    },
+    "Northwest Territories fuel-service providers": {
+      "url": "https://www.inf.gov.nt.ca/en/services/fuel-services/providers",
+      "source_name_tokens": ["can_nwt_community_fuel_providers"]
+    },
+    "Nova Scotia fuel-tax service-station list": {
+      "url": "https://www.novascotia.ca/sites/default/files/documents/1-163/provincial-fuel-tax-exemption-personindividual-who-has-status-under-indian-act-available-following-service-stations-en.pdf",
+      "source_name_tokens": ["can_ns_indian_act_fuel_tax_stations"]
+    },
+    "Vancouver open-data EV charging stations": {
+      "url": "https://opendata.vancouver.ca/explore/dataset/electric-vehicle-charging-stations/",
+      "source_name_tokens": ["can_vancouver_ev_charging"]
+    }
+  },
+  "non_station_coordinate_enrichers": [
+    "google_places_text_search",
+    "google_geocode"
+  ]
+}

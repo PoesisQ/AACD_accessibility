@@ -1,0 +1,37 @@
+﻿region_group,country_code,station_type,station_table,station_table_mtime_utc,downstream_file_count,latest_downstream_file,latest_downstream_mtime_utc,staleness_status,reason
+USSR_Mongolia,BLR,CNG,USSR_Mongolia/BLR/CNG/Stations/stations_blr_cng_standardized.csv,2026-07-29T19:00:01Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+USSR_Mongolia,BLR,EV,USSR_Mongolia/BLR/EV/Stations/stations_blr_ev_standardized.csv,2026-07-29T19:00:01Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+USSR_Mongolia,BLR,HYD,USSR_Mongolia/BLR/HYD/Stations/stations_blr_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+USSR_Mongolia,BLR,PTR,USSR_Mongolia/BLR/PTR/Stations/stations_blr_ptr_standardized.csv,2026-07-29T19:00:01Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+USSR_Mongolia,KAZ,CNG,USSR_Mongolia/KAZ/CNG/Stations/stations_kaz_cng_standardized.csv,2026-07-29T19:00:02Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+USSR_Mongolia,KAZ,EV,USSR_Mongolia/KAZ/EV/Stations/stations_kaz_ev_standardized.csv,2026-07-29T19:00:02Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+USSR_Mongolia,KAZ,HYD,USSR_Mongolia/KAZ/HYD/Stations/stations_kaz_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+USSR_Mongolia,KAZ,PTR,USSR_Mongolia/KAZ/PTR/Stations/stations_kaz_ptr_standardized.csv,2026-07-29T19:00:02Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+USSR_Mongolia,KGZ,CNG,USSR_Mongolia/KGZ/CNG/Stations/stations_kgz_cng_standardized.csv,2026-07-29T19:00:02Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+USSR_Mongolia,KGZ,EV,USSR_Mongolia/KGZ/EV/Stations/stations_kgz_ev_standardized.csv,2026-07-29T19:00:02Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+USSR_Mongolia,KGZ,HYD,USSR_Mongolia/KGZ/HYD/Stations/stations_kgz_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+USSR_Mongolia,KGZ,PTR,USSR_Mongolia/KGZ/PTR/Stations/stations_kgz_ptr_standardized.csv,2026-07-29T19:00:02Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+USSR_Mongolia,MDA,CNG,USSR_Mongolia/MDA/CNG/Stations/stations_mda_cng_standardized.csv,2026-07-29T19:00:03Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+USSR_Mongolia,MDA,EV,USSR_Mongolia/MDA/EV/Stations/stations_mda_ev_standardized.csv,2026-07-29T19:00:03Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+USSR_Mongolia,MDA,HYD,USSR_Mongolia/MDA/HYD/Stations/stations_mda_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+USSR_Mongolia,MDA,PTR,USSR_Mongolia/MDA/PTR/Stations/stations_mda_ptr_standardized.csv,2026-07-29T19:00:03Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+USSR_Mongolia,MNG,CNG,USSR_Mongolia/MNG/CNG/Stations/stations_mng_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+USSR_Mongolia,MNG,EV,USSR_Mongolia/MNG/EV/Stations/stations_mng_ev_standardized.csv,2026-07-29T19:00:03Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+USSR_Mongolia,MNG,HYD,USSR_Mongolia/MNG/HYD/Stations/stations_mng_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+USSR_Mongolia,MNG,PTR,USSR_Mongolia/MNG/PTR/Stations/stations_mng_ptr_standardized.csv,2026-07-29T19:00:03Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+USSR_Mongolia,RUS,CNG,USSR_Mongolia/RUS/CNG/Stations/stations_rus_cng_standardized.csv,2026-07-29T19:00:17Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+USSR_Mongolia,RUS,EV,USSR_Mongolia/RUS/EV/Stations/stations_rus_ev_standardized.csv,2026-07-29T19:00:17Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+USSR_Mongolia,RUS,HYD,USSR_Mongolia/RUS/HYD/Stations/stations_rus_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+USSR_Mongolia,RUS,PTR,USSR_Mongolia/RUS/PTR/Stations/stations_rus_ptr_standardized.csv,2026-07-29T19:00:15Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+USSR_Mongolia,TJK,CNG,USSR_Mongolia/TJK/CNG/Stations/stations_tjk_cng_standardized.csv,2026-07-29T19:00:18Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+USSR_Mongolia,TJK,EV,USSR_Mongolia/TJK/EV/Stations/stations_tjk_ev_standardized.csv,2026-07-29T19:00:18Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+USSR_Mongolia,TJK,HYD,USSR_Mongolia/TJK/HYD/Stations/stations_tjk_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+USSR_Mongolia,TJK,PTR,USSR_Mongolia/TJK/PTR/Stations/stations_tjk_ptr_standardized.csv,2026-07-29T19:12:17Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+USSR_Mongolia,TKM,CNG,USSR_Mongolia/TKM/CNG/Stations/stations_tkm_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+USSR_Mongolia,TKM,EV,USSR_Mongolia/TKM/EV/Stations/stations_tkm_ev_standardized.csv,2026-07-29T19:00:18Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+USSR_Mongolia,TKM,HYD,USSR_Mongolia/TKM/HYD/Stations/stations_tkm_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+USSR_Mongolia,TKM,PTR,USSR_Mongolia/TKM/PTR/Stations/stations_tkm_ptr_standardized.csv,2026-07-29T19:00:18Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+USSR_Mongolia,UZB,CNG,USSR_Mongolia/UZB/CNG/Stations/stations_uzb_cng_standardized.csv,2026-07-29T19:00:18Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+USSR_Mongolia,UZB,EV,USSR_Mongolia/UZB/EV/Stations/stations_uzb_ev_standardized.csv,2026-07-29T19:00:18Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+USSR_Mongolia,UZB,HYD,USSR_Mongolia/UZB/HYD/Stations/stations_uzb_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+USSR_Mongolia,UZB,PTR,USSR_Mongolia/UZB/PTR/Stations/stations_uzb_ptr_standardized.csv,2026-07-29T19:00:18Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."

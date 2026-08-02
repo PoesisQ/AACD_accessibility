@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "region_group": "South_Asia",
+  "station_source_mappings": {
+    "Geofabrik / OpenStreetMap": {
+      "url": "https://download.geofabrik.de/asia.html",
+      "source_name_tokens": ["osm_geofabrik"]
+    },
+    "Open Charge Map": {
+      "url": "https://openchargemap.io/",
+      "source_name_tokens": ["openchargemap"]
+    },
+    "Foursquare Places API": {
+      "url": "https://places-api.foursquare.com/places/search",
+      "source_name_tokens": ["fsq_places_api"]
+    },
+    "Foursquare Open Source Places": {
+      "url": "https://docs.foursquare.com/data-products/docs/access-fsq-os-places",
+      "source_name_tokens": ["fsq_os_iceberg"]
+    },
+    "Overture Maps Places": {
+      "url": "https://overturemaps.org/download/",
+      "source_name_tokens": ["overture_places"]
+    },
+    "Sri Lanka PUCSL EV map": {
+      "url": "https://www.google.com/maps/d/viewer?mid=1xulPSXvPbBt1BxiCEMM2nwCXtw2HvF4",
+      "source_name_tokens": ["lka_pucsl_ev_kml"]
+    },
+    "Ceypetco district dealer lists": {
+      "url": "https://ceypetco.gov.lk/",
+      "source_name_tokens": ["lka_ceypetco_districts"]
+    },
+    "Bhutan STCB fuel locations": {
+      "url": "https://www.stcb.bt/index.php/index.php",
+      "source_name_tokens": ["btn_stcb_fuel_locations"]
+    },
+    "Nepal Oil Corporation dealer lists": {
+      "url": "https://noc.org.np/distribution",
+      "source_name_tokens": ["npl_noc_dealer_pdfs"]
+    },
+    "Jamuna Oil existing filling stations": {
+      "url": "https://jamunaoil.gov.bd/pages/static-pages/6922e104933eb65569e299fa",
+      "source_name_tokens": ["bgd_jamuna_existing_filling_stations"]
+    },
+    "Padma Oil dealer filling stations": {
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-pocl/2024/12/09db3dd319ab47fe9a603c709b61b940.pdf",
+      "source_name_tokens": ["bgd_padma_dealer_filling_station_pdf"]
+    },
+    "Crack Platoon public charging stations": {
+      "url": "https://crackplatooncsl.com/ev-charging-station/",
+      "source_name_tokens": ["bgd_crack_platoon_ev"]
+    },
+    "India e-AMRIT charging-station endpoint": {
+      "url": "https://e-amrit.niti.gov.in/getChargingStation",
+      "source_name_tokens": ["ind_e_amrit_ev"]
+    },
+    "Afghanistan Ministry of Mines Sheberghan CNG": {
+      "url": "https://momp.gov.af/cng",
+      "source_name_tokens": ["afg_momp_sheberghan_cng"]
+    },
+    "UNDP Vaadhoo community solar charging station": {
+      "url": "https://www.undp.org/maldives/news/vaadhoo-island-pioneers-first-community-built-solar-charging-station-electric-vehicles-maldives",
+      "source_name_tokens": ["mdv_undp_vaadhoo_solar_ev"]
+    },
+    "RPGCL operated CNG filling stations": {
+      "url": "https://rpgcl.org.bd/site/page/908cd270-3050-4d06-8163-6dfe387c8199/",
+      "source_name_tokens": ["bgd_rpgcl_operated_cng_pdf"]
+    }
+  },
+  "non_station_coordinate_enrichers": [
+    "google_places_text_search"
+  ]
+}

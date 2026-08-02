@@ -1,0 +1,57 @@
+﻿region_group,country_code,station_type,station_table,station_table_mtime_utc,downstream_file_count,latest_downstream_file,latest_downstream_mtime_utc,staleness_status,reason
+Southwest_Pacific,AUS,CNG,Southwest_Pacific/AUS/CNG/Stations/stations_aus_cng_standardized.csv,2026-07-29T18:56:53Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southwest_Pacific,AUS,EV,Southwest_Pacific/AUS/EV/Stations/stations_aus_ev_standardized.csv,2026-07-29T18:56:53Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southwest_Pacific,AUS,HYD,Southwest_Pacific/AUS/HYD/Stations/stations_aus_hyd_standardized.csv,2026-07-29T18:56:53Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southwest_Pacific,AUS,PTR,Southwest_Pacific/AUS/PTR/Stations/stations_aus_ptr_standardized.csv,2026-07-29T18:56:51Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southwest_Pacific,FJI,CNG,Southwest_Pacific/FJI/CNG/Stations/stations_fji_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,FJI,EV,Southwest_Pacific/FJI/EV/Stations/stations_fji_ev_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,FJI,HYD,Southwest_Pacific/FJI/HYD/Stations/stations_fji_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,FJI,PTR,Southwest_Pacific/FJI/PTR/Stations/stations_fji_ptr_standardized.csv,2026-07-29T18:56:53Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southwest_Pacific,FSM,CNG,Southwest_Pacific/FSM/CNG/Stations/stations_fsm_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,FSM,EV,Southwest_Pacific/FSM/EV/Stations/stations_fsm_ev_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,FSM,HYD,Southwest_Pacific/FSM/HYD/Stations/stations_fsm_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,FSM,PTR,Southwest_Pacific/FSM/PTR/Stations/stations_fsm_ptr_standardized.csv,2026-07-29T18:56:54Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southwest_Pacific,KIR,CNG,Southwest_Pacific/KIR/CNG/Stations/stations_kir_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,KIR,EV,Southwest_Pacific/KIR/EV/Stations/stations_kir_ev_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,KIR,HYD,Southwest_Pacific/KIR/HYD/Stations/stations_kir_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,KIR,PTR,Southwest_Pacific/KIR/PTR/Stations/stations_kir_ptr_standardized.csv,2026-07-29T18:56:54Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southwest_Pacific,MHL,CNG,Southwest_Pacific/MHL/CNG/Stations/stations_mhl_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,MHL,EV,Southwest_Pacific/MHL/EV/Stations/stations_mhl_ev_standardized.csv,2026-07-29T18:56:54Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southwest_Pacific,MHL,HYD,Southwest_Pacific/MHL/HYD/Stations/stations_mhl_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,MHL,PTR,Southwest_Pacific/MHL/PTR/Stations/stations_mhl_ptr_standardized.csv,2026-07-29T18:56:54Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southwest_Pacific,NRU,CNG,Southwest_Pacific/NRU/CNG/Stations/stations_nru_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,NRU,EV,Southwest_Pacific/NRU/EV/Stations/stations_nru_ev_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,NRU,HYD,Southwest_Pacific/NRU/HYD/Stations/stations_nru_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,NRU,PTR,Southwest_Pacific/NRU/PTR/Stations/stations_nru_ptr_standardized.csv,2026-07-29T18:56:54Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southwest_Pacific,NZL,CNG,Southwest_Pacific/NZL/CNG/Stations/stations_nzl_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,NZL,EV,Southwest_Pacific/NZL/EV/Stations/stations_nzl_ev_standardized.csv,2026-07-29T18:56:57Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southwest_Pacific,NZL,HYD,Southwest_Pacific/NZL/HYD/Stations/stations_nzl_hyd_standardized.csv,2026-07-29T18:56:57Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southwest_Pacific,NZL,PTR,Southwest_Pacific/NZL/PTR/Stations/stations_nzl_ptr_standardized.csv,2026-07-29T18:56:55Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southwest_Pacific,PLW,CNG,Southwest_Pacific/PLW/CNG/Stations/stations_plw_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,PLW,EV,Southwest_Pacific/PLW/EV/Stations/stations_plw_ev_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,PLW,HYD,Southwest_Pacific/PLW/HYD/Stations/stations_plw_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,PLW,PTR,Southwest_Pacific/PLW/PTR/Stations/stations_plw_ptr_standardized.csv,2026-07-29T18:56:57Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southwest_Pacific,PNG,CNG,Southwest_Pacific/PNG/CNG/Stations/stations_png_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,PNG,EV,Southwest_Pacific/PNG/EV/Stations/stations_png_ev_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,PNG,HYD,Southwest_Pacific/PNG/HYD/Stations/stations_png_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,PNG,PTR,Southwest_Pacific/PNG/PTR/Stations/stations_png_ptr_standardized.csv,2026-07-29T18:56:58Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southwest_Pacific,SLB,CNG,Southwest_Pacific/SLB/CNG/Stations/stations_slb_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,SLB,EV,Southwest_Pacific/SLB/EV/Stations/stations_slb_ev_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,SLB,HYD,Southwest_Pacific/SLB/HYD/Stations/stations_slb_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,SLB,PTR,Southwest_Pacific/SLB/PTR/Stations/stations_slb_ptr_standardized.csv,2026-07-29T18:56:58Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southwest_Pacific,TON,CNG,Southwest_Pacific/TON/CNG/Stations/stations_ton_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,TON,EV,Southwest_Pacific/TON/EV/Stations/stations_ton_ev_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,TON,HYD,Southwest_Pacific/TON/HYD/Stations/stations_ton_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,TON,PTR,Southwest_Pacific/TON/PTR/Stations/stations_ton_ptr_standardized.csv,2026-07-29T18:56:58Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southwest_Pacific,TUV,CNG,Southwest_Pacific/TUV/CNG/Stations/stations_tuv_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,TUV,EV,Southwest_Pacific/TUV/EV/Stations/stations_tuv_ev_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,TUV,HYD,Southwest_Pacific/TUV/HYD/Stations/stations_tuv_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,TUV,PTR,Southwest_Pacific/TUV/PTR/Stations/stations_tuv_ptr_standardized.csv,2026-07-29T18:56:58Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southwest_Pacific,VUT,CNG,Southwest_Pacific/VUT/CNG/Stations/stations_vut_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,VUT,EV,Southwest_Pacific/VUT/EV/Stations/stations_vut_ev_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,VUT,HYD,Southwest_Pacific/VUT/HYD/Stations/stations_vut_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,VUT,PTR,Southwest_Pacific/VUT/PTR/Stations/stations_vut_ptr_standardized.csv,2026-07-29T18:56:58Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southwest_Pacific,WSM,CNG,Southwest_Pacific/WSM/CNG/Stations/stations_wsm_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,WSM,EV,Southwest_Pacific/WSM/EV/Stations/stations_wsm_ev_standardized.csv,2026-07-29T18:56:58Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southwest_Pacific,WSM,HYD,Southwest_Pacific/WSM/HYD/Stations/stations_wsm_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southwest_Pacific,WSM,PTR,Southwest_Pacific/WSM/PTR/Stations/stations_wsm_ptr_standardized.csv,2026-07-29T18:56:58Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."

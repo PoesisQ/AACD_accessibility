@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "task_id": "eu_results_delivery_2026-08-02T08-05-57Z",
+  "stage": "delivery_folder_preparation",
+  "country_code": "MULTI",
+  "region_group": "EU",
+  "station_type": "MULTI",
+  "status": "completed",
+  "created_at_utc": "2026-08-02T08:19:26Z",
+  "updated_at_utc": "2026-08-02T08:19:26Z",
+  "input_files": [
+    "pipeline_shared/route_automation/multi_region_20260730/postprocessing_final_20260802/eu_route_completed_manifest.csv",
+    "EU/Results"
+  ],
+  "output_files": [
+    "EU/Delivery/route_results_final_20260802",
+    "EU/Delivery/route_results_final_20260802/DeliveryInventory/delivery_manifest.csv"
+  ],
+  "input_row_count": 97,
+  "output_row_count": 97,
+  "required_columns_present": true,
+  "missing_required_columns": [],
+  "invalid_coordinate_count": 0,
+  "duplicate_count": 0,
+  "warning_count": 0,
+  "error_count": 0,
+  "delivery_mode": "folder",
+  "delivery_dir": "EU/Delivery/route_results_final_20260802",
+  "delivery_payload_file_count": 1069,
+  "delivery_total_file_count": 1071,
+  "inventory_sha256": "45be7ffbcc6e589d2318b6c95091e9bfad14bcc7e5e370057b3b0a8c49eceac5",
+  "per_file_hash_mismatch_count": 0,
+  "forbidden_file_count": 0,
+  "secret_scan_hit_count": 0,
+  "source_table_delivery_path": "Sources/位置信息及来源.md",
+  "source_table_sha256": "023638a8ea513f39f5cebc3153242891dcfea91cc37f7aa1a3c3455682afc992",
+  "source_table_matches_current": true,
+  "source_inventory_package_checked": true,
+  "source_inventory_package_matches": true,
+  "compressed_archive_created": false,
+  "replaced_delivery_backup": "",
+  "excluded_extra_results_directories": [],
+  "task_count": 97,
+  "exec_plan_path": ".agent/plans/active/2026-07-30_multi-region-route-recompute-server.md",
+  "notes": [
+    "The delivery is a browseable folder; no compressed archive was created.",
+    "Only manifest-derived Results_<ISO3>/<TYPE> task folders were copied; extra legacy result directories are listed but not deleted.",
+    "The packaged regional source table was package-aware validated against accepted merged station provenance and the global master."
+  ]
+}

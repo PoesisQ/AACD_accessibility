@@ -1,0 +1,43 @@
+[project]
+name = "aa-acdeim"
+version = "0.1.0"
+description = "Reproducible accessibility-analysis pipeline and crawler utilities for station datasets."
+requires-python = ">=3.9,<3.10"
+dependencies = [
+    "beautifulsoup4>=4.12,<5",
+    "boto3>=1.34,<1.35",
+    "charset-normalizer>=3.3,<4",
+    "duckdb>=1.2,<2",
+    "fastavro>=1.9,<2",
+    "filetype>=1.2,<2",
+    "geopandas>=1.0.1",
+    "httpx>=0.27,<1",
+    "lxml>=5,<6",
+    "matplotlib>=3.9.4",
+    "npttf2utf>=0.3.3",
+    "numpy>=2.0.2",
+    "openpyxl>=3.1.5",
+    "osmium>=4.3.1",
+    "overturemaps>=0.18.0",
+    "pandas>=2.3.3",
+    "pdfplumber>=0.11.8",
+    "polars>=1.36.1",
+    "pyarrow>=21.0.0",
+    "pydantic>=2.8,<3",
+    "pymupdf>=1.26.5",
+    "pyproj>=3.6.1",
+    "pyshp>=3.0.8",
+    "python-dotenv>=1.2.1",
+    "pyyaml>=6,<7",
+    "rapidfuzz>=3.13.0",
+    "rich>=15.0.0",
+    "scipy>=1.13.1",
+    "shapely>=2.0.7",
+    "tenacity>=9.1.2",
+    "typer>=0.12,<1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8,<9",
+]

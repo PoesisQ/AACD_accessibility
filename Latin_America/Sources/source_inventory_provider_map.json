@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "region_group": "Latin_America",
+  "station_source_mappings": {
+    "Overture Maps": {
+      "url": "https://stac.overturemaps.org/catalog.json",
+      "source_name_tokens": ["overture_places"]
+    },
+    "Open Charge Map": {
+      "url": "https://openchargemap.io/",
+      "source_name_tokens": ["openchargemap"]
+    },
+    "Foursquare Open Source Places": {
+      "url": "https://docs.foursquare.com/data-products/docs/access-fsq-os-places",
+      "source_name_tokens": ["fsq_os_iceberg"]
+    },
+    "ANP API": {
+      "url": "https://revendedoresapi.anp.gov.br/v1/combustivel",
+      "source_name_tokens": ["br_anp_api"]
+    },
+    "ANP CSV": {
+      "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/arquivos-dados-cadastrais-dos-revendedores-varejistas-de-combustiveis-automotivos/dados-cadastrais-revendedores-varejistas-combustiveis-automoveis.csv",
+      "source_name_tokens": ["br_anp_csv"]
+    },
+    "EcoCarga": {
+      "url": "https://energia.gob.cl/electromovilidad/ecocarga",
+      "source_name_tokens": ["cl_ecocarga_xlsx"]
+    },
+    "datos.gov.co": {
+      "url": "https://www.datos.gov.co/Minas-y-Energ-a/Estaciones-de-Gas-Natural-Vehicular-y-Carga-El-ctr/qqm3-dw2u",
+      "source_name_tokens": ["co_epm_socrata"]
+    },
+    "MIC 地图": {
+      "url": "https://gis.mic.gov.py/",
+      "source_name_tokens": ["py_mic_geojson"]
+    },
+    "NPMC": {
+      "url": "https://www.np.co.tt/service-stations/",
+      "source_name_tokens": ["tt_npmc_static"]
+    },
+    "UTE 公共充电网络": {
+      "url": "https://portal.ute.com.uy/movilidad-sostenible-carga?tab=3",
+      "source_name_tokens": ["uy_ute_map"]
+    }
+  },
+  "non_station_coordinate_enrichers": ["google_geocode"]
+}

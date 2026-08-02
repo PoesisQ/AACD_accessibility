@@ -22,9 +22,12 @@ from matplotlib.patches import Polygon as MplPolygon, Rectangle
 import numpy as np
 import pandas as pd
 from pyproj import Transformer
-from shapely.geometry import Point, shape
+from shapely.geometry import MultiPolygon, Point, shape
 from shapely.ops import transform as shapely_transform, unary_union
 from shapely.prepared import prep
+from shapely import points as shapely_points
+from shapely import distance as shapely_distance
+from shapely.strtree import STRtree
 
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -53,8 +56,38 @@ MISSING_COLOR = "#D9D9D9"
 EDGE_COLOR = "#777777"
 TEXT_COLOR = "#1E1E1E"
 SUBTEXT_COLOR = "#666666"
+_PROJECTED_FEATURE_CACHE: Dict[
+    Tuple[int, int, str],
+    Tuple[List[dict], Transformer, str],
+] = {}
+_COUNTRY_FEATURE_CACHE: Dict[Tuple[int, int], List[dict]] = {}
 COLOR_CLIP_QUANTILE = 0.95
-TIME_NORM_POSITIONS = (0.0, 0.12, 0.28, 0.50, 0.74, 1.0)
+TIME_LOW_CLIP_QUANTILE = 0.02
+TIME_HIGH_CLIP_QUANTILE = 0.97
+TIME_NORM_POSITIONS = (0.0, 0.24, 0.50, 0.76, 1.0)
+CARTOGRAPHIC_SIMPLIFY_TOLERANCE_DEGREES = 0.001
+
+
+def cartographic_simplify_tolerance(boundary_path: Path) -> float:
+    size_mib = boundary_path.stat().st_size / (1024 * 1024)
+    if size_mib >= 500:
+        return 0.02
+    if size_mib >= 100:
+        return 0.01
+    if size_mib >= 20:
+        return 0.003
+    return CARTOGRAPHIC_SIMPLIFY_TOLERANCE_DEGREES
+
+
+def generalize_cartographic_geometry(raw_geometry, tolerance: float):
+    simplified = raw_geometry.simplify(tolerance, preserve_topology=True)
+    if simplified.is_empty or simplified.geom_type != "MultiPolygon":
+        return raw_geometry if simplified.is_empty else simplified
+    minimum_area = tolerance * tolerance
+    polygons = [polygon for polygon in simplified.geoms if polygon.area >= minimum_area]
+    if not polygons:
+        polygons = [max(simplified.geoms, key=lambda polygon: polygon.area)]
+    return MultiPolygon(polygons)
 
 
 def repo_rel(path: Path) -> str:
@@ -104,17 +137,29 @@ def load_boundary_features(boundary_path: Path, country_code: str) -> List[dict]
     first_props = raw_features[0].get("properties", {})
     code_field = choose_property_field(first_props, ["shapeID", "shapeISO", "code", "region_code", "id"], "region code")
     name_field = choose_property_field(first_props, ["shapeName", "name", "NAME_1", "region_name"], "region name")
+    simplify_tolerance = cartographic_simplify_tolerance(boundary_path)
     features: List[dict] = []
     for index, feature in enumerate(raw_features):
         props = feature.get("properties", {})
         region_code = str(props.get(code_field) or f"{country_code}_{index}")
         region_name = str(props.get(name_field) or region_code)
-        geom = shape(feature["geometry"])
+        raw_geom = shape(feature["geometry"])
+        geom = generalize_cartographic_geometry(raw_geom, simplify_tolerance)
+        region_aliases = {region_code, region_name}
+        for alias_field in ("shapeISO", "iso_3166_2", "HASC_1", "postal", "abbrev", "code", "NAME_1"):
+            alias_value = str(props.get(alias_field) or "").strip()
+            if not alias_value:
+                continue
+            region_aliases.add(alias_value)
+            if alias_field in {"shapeISO", "iso_3166_2", "HASC_1"} and "-" in alias_value:
+                region_aliases.add(alias_value.rsplit("-", 1)[-1])
         features.append(
             {
                 "country_code": country_code,
                 "region_code": region_code,
                 "region_name": region_name,
+                "region_aliases": sorted(region_aliases),
+                "cartographic_simplify_tolerance_degrees": simplify_tolerance,
                 "geometry": geom,
                 "prepared": prep(geom),
                 "bounds": geom.bounds,
@@ -148,16 +193,31 @@ def project_features(features: Sequence[dict], target_crs: Optional[str] = None)
         max(feature["bounds"][3] for feature in features),
     )
     if target_crs is None:
-        target_crs = f"EPSG:{choose_local_utm_epsg(lonlat_bounds)}"
+        longitude_span = lonlat_bounds[2] - lonlat_bounds[0]
+        target_crs = (
+            "EPSG:8857"
+            if longitude_span > 12.0
+            else f"EPSG:{choose_local_utm_epsg(lonlat_bounds)}"
+        )
+    cache_key = (id(features), len(features), target_crs)
+    cached = _PROJECTED_FEATURE_CACHE.get(cache_key)
+    if cached is not None:
+        return cached
     transformer = Transformer.from_crs("EPSG:4326", target_crs, always_xy=True)
     projected = []
     for feature in features:
         geom = shapely_transform(transformer.transform, feature["geometry"])
+        if not geom.is_valid:
+            repaired = geom.buffer(0)
+            if not repaired.is_empty:
+                geom = repaired
         item = dict(feature)
         item["geometry"] = geom
         item["bounds"] = geom.bounds
         projected.append(item)
-    return projected, transformer, target_crs
+    result = (projected, transformer, target_crs)
+    _PROJECTED_FEATURE_CACHE[cache_key] = result
+    return result
 
 
 def project_points(transformer: Transformer, lon_values, lat_values) -> Tuple[np.ndarray, np.ndarray]:
@@ -258,12 +318,21 @@ def draw_choropleth(ax, features: Sequence[dict], values: Dict[Tuple[str, str], 
 
 
 def country_features_from_admin(features: Sequence[dict]) -> List[dict]:
+    cache_key = (id(features), len(features))
+    cached = _COUNTRY_FEATURE_CACHE.get(cache_key)
+    if cached is not None:
+        return cached
     grouped: Dict[str, list] = {}
     for feature in features:
         grouped.setdefault(feature["country_code"], []).append(feature["geometry"])
     country_features: List[dict] = []
     for country_code, geoms in sorted(grouped.items()):
-        geom = unary_union(geoms)
+        valid_geoms = []
+        for candidate in geoms:
+            repaired = candidate if candidate.is_valid else candidate.buffer(0)
+            if not repaired.is_empty:
+                valid_geoms.append(repaired)
+        geom = unary_union(valid_geoms)
         country_features.append(
             {
                 "country_code": country_code,
@@ -274,6 +343,7 @@ def country_features_from_admin(features: Sequence[dict]) -> List[dict]:
                 "bounds": geom.bounds,
             }
         )
+    _COUNTRY_FEATURE_CACHE[cache_key] = country_features
     return country_features
 
 
@@ -378,14 +448,18 @@ def count_norm(values: Dict[Tuple[str, str], float], mode: str = "count"):
             "extend": "max",
         }
     if mode == "density":
-        vmax = float(np.quantile(np.asarray(positive, dtype=float), COLOR_CLIP_QUANTILE))
-        vmax = max(vmax, min(positive) + 1e-6, 1e-6)
-        return PowerNorm(gamma=0.55, vmin=0.0, vmax=vmax, clip=True), {
-            "kind": "density_power",
+        positive_array = np.asarray(positive, dtype=float)
+        vmin = float(np.quantile(positive_array, 0.10))
+        vmax = float(np.quantile(positive_array, COLOR_CLIP_QUANTILE))
+        vmin = max(min(positive), min(vmin, vmax))
+        vmax = max(vmax, vmin + 1e-6, 1e-6)
+        return PowerNorm(gamma=0.65, vmin=vmin, vmax=vmax, clip=True), {
+            "kind": "density_power_robust_range",
             "use_log": False,
-            "vmin": 0.0,
+            "vmin": float(vmin),
             "vmax": float(vmax),
-            "gamma": 0.55,
+            "gamma": 0.65,
+            "clip_quantiles": [0.10, COLOR_CLIP_QUANTILE],
             "extend": "max",
         }
     vmax = max(positive)
@@ -515,15 +589,16 @@ def build_drive_time_norm(values: pd.Series) -> Tuple[FuncNorm | Normalize, dict
             "positions": [0.0, 1.0],
             "extend": "max",
         }
-    vmax = float(numeric.quantile(COLOR_CLIP_QUANTILE))
-    vmax = max(vmax, float(numeric.min()) + 1e-6, 1e-6)
+    vmin = float(numeric.quantile(TIME_LOW_CLIP_QUANTILE))
+    vmax = float(numeric.quantile(TIME_HIGH_CLIP_QUANTILE))
+    vmin = max(0.0, min(vmin, float(numeric.min())))
+    vmax = max(vmax, vmin + 1e-6, 1e-6)
     candidate_pairs = [
-        (0.0, TIME_NORM_POSITIONS[0]),
-        (float(numeric.quantile(0.15)), TIME_NORM_POSITIONS[1]),
-        (float(numeric.quantile(0.35)), TIME_NORM_POSITIONS[2]),
-        (float(numeric.quantile(0.60)), TIME_NORM_POSITIONS[3]),
-        (float(numeric.quantile(0.82)), TIME_NORM_POSITIONS[4]),
-        (vmax, TIME_NORM_POSITIONS[5]),
+        (vmin, TIME_NORM_POSITIONS[0]),
+        (float(numeric.quantile(0.25)), TIME_NORM_POSITIONS[1]),
+        (float(numeric.quantile(0.50)), TIME_NORM_POSITIONS[2]),
+        (float(numeric.quantile(0.75)), TIME_NORM_POSITIONS[3]),
+        (vmax, TIME_NORM_POSITIONS[4]),
     ]
     anchors: List[float] = []
     positions: List[float] = []
@@ -549,12 +624,13 @@ def build_drive_time_norm(values: pd.Series) -> Tuple[FuncNorm | Normalize, dict
         arr = np.asarray(y, dtype=float)
         return np.interp(arr, positions, anchors)
 
-    return FuncNorm((forward, inverse), vmin=0.0, vmax=vmax, clip=True), {
-        "kind": "quantile_segmented_funcnorm",
-        "vmin": 0.0,
+    return FuncNorm((forward, inverse), vmin=vmin, vmax=vmax, clip=True), {
+        "kind": "quantile_balanced_funcnorm",
+        "vmin": float(vmin),
         "vmax": float(vmax),
         "anchors": [float(item) for item in anchors],
         "positions": [float(item) for item in positions],
+        "clip_quantiles": [TIME_LOW_CLIP_QUANTILE, TIME_HIGH_CLIP_QUANTILE],
         "extend": "max",
     }
 
@@ -579,24 +655,79 @@ def complete_values(features: Sequence[dict], values: Dict[Tuple[str, str], floa
     return completed
 
 
-def assign_points_to_regions(points_df: pd.DataFrame, features: Sequence[dict], lon_col: str, lat_col: str) -> Tuple[pd.Series, int]:
-    region_keys: List[Optional[Tuple[str, str]]] = []
+def normalize_region_token(value: object) -> str:
+    return "".join(character for character in str(value).strip().casefold() if character.isalnum())
+
+
+def assign_points_to_regions(
+    points_df: pd.DataFrame,
+    features: Sequence[dict],
+    lon_col: str,
+    lat_col: str,
+    region_value_cols: Sequence[str] = (),
+) -> Tuple[pd.Series, int]:
+    region_keys: List[Optional[Tuple[str, str]]] = [None] * len(points_df)
+    if not features or points_df.empty:
+        return pd.Series(region_keys, index=points_df.index), 0
+    lon = pd.to_numeric(points_df[lon_col], errors="coerce").to_numpy(dtype=float)
+    lat = pd.to_numeric(points_df[lat_col], errors="coerce").to_numpy(dtype=float)
+    valid_positions = np.flatnonzero(np.isfinite(lon) & np.isfinite(lat))
+    if not len(valid_positions):
+        return pd.Series(region_keys, index=points_df.index), 0
+    geometries = np.asarray([feature["geometry"] for feature in features], dtype=object)
+    polygon_tree = STRtree(geometries)
+    valid_lon = lon[valid_positions]
+    valid_lat = lat[valid_positions]
+    assigned_features = np.full(len(valid_positions), -1, dtype=np.int64)
+    alias_candidates: Dict[str, set] = {}
+    for feature_position, feature in enumerate(features):
+        aliases = feature.get("region_aliases") or (
+            feature.get("region_code", ""), feature.get("region_name", "")
+        )
+        for alias in aliases:
+            token = normalize_region_token(alias)
+            if token:
+                alias_candidates.setdefault(token, set()).add(feature_position)
+    unique_aliases = {
+        token: next(iter(feature_positions))
+        for token, feature_positions in alias_candidates.items()
+        if len(feature_positions) == 1
+    }
+    for column in region_value_cols:
+        if column not in points_df.columns:
+            continue
+        tokens = points_df[column].iloc[valid_positions].map(normalize_region_token)
+        mapped = tokens.map(unique_aliases)
+        usable = (assigned_features < 0) & mapped.notna().to_numpy()
+        assigned_features[usable] = mapped.loc[usable].astype(np.int64).to_numpy()
+    for local_position in np.flatnonzero(assigned_features >= 0):
+        output_position = int(valid_positions[int(local_position)])
+        feature = features[int(assigned_features[int(local_position)])]
+        region_keys[output_position] = (
+            feature["country_code"], feature["region_code"]
+        )
+    unmatched_local = np.flatnonzero(assigned_features < 0).tolist()
     fallback_count = 0
-    for row in points_df[[lon_col, lat_col]].itertuples(index=False):
-        lon = float(row[0])
-        lat = float(row[1])
-        pt = Point(lon, lat)
-        matched = None
-        for feature in features:
-            minx, miny, maxx, maxy = feature["bounds"]
-            if minx <= lon <= maxx and miny <= lat <= maxy and feature["prepared"].covers(pt):
-                matched = (feature["country_code"], feature["region_code"])
-                break
-        if matched is None and features:
-            nearest = min(features, key=lambda feature: feature["geometry"].distance(pt))
-            matched = (nearest["country_code"], nearest["region_code"])
-            fallback_count += 1
-        region_keys.append(matched)
+    if unmatched_local:
+        unmatched_points = shapely_points(
+            valid_lon[unmatched_local], valid_lat[unmatched_local]
+        )
+        nearest_positions = polygon_tree.nearest(unmatched_points)
+        nearest_geometries = geometries[np.atleast_1d(nearest_positions)]
+        fallback_count = int(
+            np.count_nonzero(
+                np.asarray(
+                    shapely_distance(unmatched_points, nearest_geometries), dtype=float
+                )
+                > 1e-12
+            )
+        )
+        for local_position, feature_position in zip(unmatched_local, np.atleast_1d(nearest_positions)):
+            output_position = int(valid_positions[int(local_position)])
+            feature = features[int(feature_position)]
+            region_keys[output_position] = (
+                feature["country_code"], feature["region_code"]
+            )
     return pd.Series(region_keys, index=points_df.index), fallback_count
 
 
@@ -607,7 +738,13 @@ def count_stations_by_region(stations_df: pd.DataFrame, features: Sequence[dict]
         subset = stations_df.loc[stations_df["station_type"].astype(str).str.upper() == station_type].copy()
         if subset.empty:
             continue
-        keys, fallback_count = assign_points_to_regions(subset, features, "station_lon", "station_lat")
+        keys, fallback_count = assign_points_to_regions(
+            subset,
+            features,
+            "station_lon",
+            "station_lat",
+            region_value_cols=("region_level_1",),
+        )
         fallback_total += fallback_count
         for key, count in keys.dropna().value_counts().items():
             counts[station_type][key] = int(count)
@@ -706,14 +843,22 @@ def plot_regional_mean_map(
         & point_df["origin_lon"].notna()
         & point_df["origin_lat"].notna()
     ].copy()
-    if subset.empty:
-        raise RuntimeError(f"No successful point-time rows for {station_type}")
     subset["driving_time_min"] = pd.to_numeric(subset["driving_time_min"], errors="coerce")
     subset = subset.dropna(subset=["driving_time_min"])
-    keys, fallback_count = assign_points_to_regions(subset, features, "origin_lon", "origin_lat")
-    subset["_region_key"] = keys
-    grouped = subset.dropna(subset=["_region_key"]).groupby("_region_key")["driving_time_min"].mean()
-    region_values = {key: float(value) for key, value in grouped.items()}
+    if subset.empty:
+        fallback_count = 0
+        region_values = {}
+    else:
+        keys, fallback_count = assign_points_to_regions(
+            subset,
+            features,
+            "origin_lon",
+            "origin_lat",
+            region_value_cols=("origin_region_code", "origin_region_name"),
+        )
+        subset["_region_key"] = keys
+        grouped = subset.dropna(subset=["_region_key"]).groupby("_region_key")["driving_time_min"].mean()
+        region_values = {key: float(value) for key, value in grouped.items()}
     values = subset["driving_time_min"].astype(float)
     norm, norm_meta = build_drive_time_norm(values)
     cmap = plt.get_cmap("RdYlGn_r")
@@ -724,37 +869,55 @@ def plot_regional_mean_map(
     draw_choropleth(ax, projected_features, region_values, cmap, norm)
     country_outlines = country_features_from_admin(projected_features)
     draw_feature_outlines(ax, country_outlines, "#111111", 0.85 if add_labels else 0.55, 6)
-    x_values, y_values = project_points(transformer, subset["origin_lon"], subset["origin_lat"])
-    ax.scatter(
-        x_values,
-        y_values,
-        c=subset["driving_time_min"].astype(float).to_numpy(),
-        cmap=cmap,
-        norm=norm,
-        s=point_size,
-        linewidths=0,
-        alpha=0.52,
-        zorder=5,
-    )
+    if not subset.empty:
+        x_values, y_values = project_points(transformer, subset["origin_lon"], subset["origin_lat"])
+        ax.scatter(
+            x_values,
+            y_values,
+            c=subset["driving_time_min"].astype(float).to_numpy(),
+            cmap=cmap,
+            norm=norm,
+            s=point_size,
+            linewidths=0,
+            alpha=0.52,
+            zorder=5,
+        )
     style_axes(ax, bounds)
     scale_bar_km = add_scale_bar(ax, bounds)
     label_count = add_country_labels(ax, projected_features, bounds) if add_labels else 0
     ax.set_title(title, fontsize=18, weight="bold", color=TEXT_COLOR, pad=14)
-    ax.text(
-        0.5,
-        -0.035,
-        f"Green indicates shorter time; red indicates longer time. Nonlinear quantile-based scaling is clipped at the 95th percentile ({float(norm_meta['vmax']):.1f} min).",
-        transform=ax.transAxes,
-        ha="center",
-        va="top",
-        fontsize=9.5,
-        color=SUBTEXT_COLOR,
-    )
-    sm = ScalarMappable(norm=norm, cmap=cmap)
-    sm.set_array([])
-    cbar = fig.colorbar(sm, ax=ax, orientation="vertical", shrink=0.60, pad=0.015, extend=str(norm_meta.get("extend", "max")))
-    cbar.set_label("Driving time (minutes)", fontsize=10, color=TEXT_COLOR)
-    cbar.ax.tick_params(labelsize=8, colors=TEXT_COLOR)
+    if subset.empty:
+        ax.text(
+            0.5,
+            -0.035,
+            "No successful route observations; all units are shown as missing.",
+            transform=ax.transAxes,
+            ha="center",
+            va="top",
+            fontsize=9.5,
+            color=SUBTEXT_COLOR,
+        )
+    else:
+        ax.text(
+            0.5,
+            -0.035,
+            (
+                f"Green indicates shorter time; red indicates longer time. "
+                f"Quantile-balanced scaling clips to roughly the {int(TIME_LOW_CLIP_QUANTILE * 100)}th to "
+                f"{int(TIME_HIGH_CLIP_QUANTILE * 100)}th percentile "
+                f"({float(norm_meta['vmin']):.1f} to {float(norm_meta['vmax']):.1f} min)."
+            ),
+            transform=ax.transAxes,
+            ha="center",
+            va="top",
+            fontsize=9.5,
+            color=SUBTEXT_COLOR,
+        )
+        sm = ScalarMappable(norm=norm, cmap=cmap)
+        sm.set_array([])
+        cbar = fig.colorbar(sm, ax=ax, orientation="vertical", shrink=0.54, pad=0.015, extend=str(norm_meta.get("extend", "max")))
+        cbar.set_label("Driving time (minutes)", fontsize=10, color=TEXT_COLOR)
+        cbar.ax.tick_params(labelsize=8, colors=TEXT_COLOR)
     output_path.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(output_path, dpi=320, bbox_inches="tight", facecolor=fig.get_facecolor())
     plt.close(fig)
@@ -768,16 +931,20 @@ def plot_regional_mean_map(
         "projected_crs_or_projection_method": projected_crs,
         "scale_bar_km": scale_bar_km,
         "country_label_count": label_count,
-        "color_normalization": "Quantile-segmented FuncNorm over successful point driving times",
-        "vmin": float(norm_meta["vmin"]),
-        "vmax": float(norm_meta["vmax"]),
+        "color_normalization": (
+            "no_successful_routes_all_units_missing"
+            if subset.empty
+            else "Quantile-balanced FuncNorm over successful point driving times"
+        ),
+        "vmin": None if subset.empty else float(norm_meta["vmin"]),
+        "vmax": None if subset.empty else float(norm_meta["vmax"]),
         "norm_details": norm_meta,
         "colorbar_extend": str(norm_meta.get("extend", "max")),
         "drive_time_stats": {
-            "min_drive_min": float(values.min()),
-            "mean_drive_min": float(values.mean()),
-            "median_drive_min": float(values.median()),
-            "max_drive_min": float(values.max()),
+            "min_drive_min": float(values.min()) if not values.empty else None,
+            "mean_drive_min": float(values.mean()) if not values.empty else None,
+            "median_drive_min": float(values.median()) if not values.empty else None,
+            "max_drive_min": float(values.max()) if not values.empty else None,
         },
     }
 
@@ -806,13 +973,20 @@ def copy_visual_file(source: Path, destination: Path, overwrite: bool) -> str:
     return repo_rel(destination)
 
 
-def organize_country_visuals(results_root: Path, overwrite: bool) -> List[str]:
+def organize_country_visuals(
+    results_root: Path,
+    overwrite: bool,
+    allowed_country_type_pairs: set[Tuple[str, str]],
+) -> List[str]:
     organized: List[str] = []
     for country_dir in sorted(results_root.glob("Results_*")):
         if not country_dir.is_dir():
             continue
         iso3 = country_dir.name.replace("Results_", "", 1)
         for station_map in sorted(country_dir.glob("station_count_distribution_*.png")):
+            station_type = station_map.stem.removeprefix("station_count_distribution_").upper()
+            if (iso3, station_type) not in allowed_country_type_pairs:
+                continue
             destination = structured_country_visual_path(results_root, iso3, "StationCount", station_map.name)
             organized.append(copy_visual_file(station_map, destination, overwrite))
         for type_dir in sorted(child for child in country_dir.iterdir() if child.is_dir()):
@@ -863,13 +1037,26 @@ def main() -> None:
     parser.add_argument("--region-group", default=REGION_GROUP)
     parser.add_argument("--results-root", default="")
     parser.add_argument("--overwrite", action="store_true")
+    parser.add_argument("--resume", action="store_true")
+    parser.add_argument("--station-types", nargs="*", default=[])
+    parser.add_argument("--region-title", default="")
+    parser.add_argument("--progress-json", default="")
+    parser.add_argument("--qa-json", default="")
+    parser.add_argument("--exec-plan-path", default="")
     args = parser.parse_args()
 
     region_root = REPO_ROOT / args.region_group
     results_root = Path(args.results_root) if args.results_root else region_root / "Results"
     log_root = REPO_ROOT / "pipeline_shared" / "logs"
-    progress_path = log_root / "mena_updated_visuals.progress.json"
-    qa_path = log_root / "mena_updated_visuals.qa.json"
+    progress_path = Path(args.progress_json) if args.progress_json else log_root / f"{args.region_group.lower()}_updated_visuals.progress.json"
+    qa_path = Path(args.qa_json) if args.qa_json else log_root / f"{args.region_group.lower()}_updated_visuals.qa.json"
+    selected_types = tuple(
+        station_type for station_type in TYPE_ORDER
+        if not args.station_types or station_type in {item.upper() for item in args.station_types}
+    )
+    if not selected_types:
+        raise ValueError("No supported station types were selected")
+    region_title = args.region_title or args.region_group.replace("_", " ")
     started_monotonic = time.time()
     progress = {
         "schema_version": "1.0",
@@ -897,15 +1084,31 @@ def main() -> None:
         "checkpoint_files": [],
         "errors_tail": [],
         "message": "Starting updated visualization outputs.",
+        "exec_plan_path": args.exec_plan_path,
     }
     write_progress(progress_path, progress)
 
     stations_csv = results_root / "stations_standardized_merged.csv"
     point_times_csv = results_root / "point_times_standardized_merged.csv"
+    current_input_mtime = max(stations_csv.stat().st_mtime, point_times_csv.stat().st_mtime)
+
+    def fresh_for_resume(path: Path) -> bool:
+        return (
+            args.resume
+            and path.exists()
+            and path.stat().st_size > 0
+            and path.stat().st_mtime >= current_input_mtime
+        )
+
     progress["input_files"] = [repo_rel(stations_csv), repo_rel(point_times_csv)]
+    progress["message"] = "Loading merged station table."
     write_progress(progress_path, progress)
     stations_df = load_merged_table(stations_csv, ["country_code", "station_type", "station_lon", "station_lat"])
+    progress["message"] = "Merged station table loaded; loading merged point-time table."
+    write_progress(progress_path, progress)
     point_df = load_merged_table(point_times_csv, ["country_code", "station_type", "origin_lon", "origin_lat", "driving_time_min", "query_status"])
+    progress["message"] = "Merged result tables loaded; preparing current country/type scope."
+    write_progress(progress_path, progress)
     stations_df["country_code"] = stations_df["country_code"].astype(str).str.upper()
     stations_df["station_type"] = stations_df["station_type"].astype(str).str.upper()
     stations_df["station_lon"] = pd.to_numeric(stations_df["station_lon"], errors="coerce")
@@ -916,6 +1119,22 @@ def main() -> None:
     point_df["origin_lon"] = pd.to_numeric(point_df["origin_lon"], errors="coerce")
     point_df["origin_lat"] = pd.to_numeric(point_df["origin_lat"], errors="coerce")
     point_df["driving_time_min"] = pd.to_numeric(point_df["driving_time_min"], errors="coerce")
+    stations_df = stations_df.loc[stations_df["station_type"].isin(selected_types)].copy()
+    point_df = point_df.loc[point_df["station_type"].isin(selected_types)].copy()
+    country_type_pairs = set(
+        zip(stations_df["country_code"], stations_df["station_type"])
+    ) | set(zip(point_df["country_code"], point_df["station_type"]))
+    completed_time_types_for_progress = {
+        station_type
+        for station_type in selected_types
+        if station_type in set(point_df["station_type"].dropna().unique())
+    }
+    progress["total_items"] = (
+        len(country_type_pairs)
+        + 3 * len(selected_types)
+        + 2 * len(completed_time_types_for_progress)
+    )
+    write_progress(progress_path, progress)
 
     all_country_codes = sorted(set(stations_df["country_code"].dropna()) | set(point_df["country_code"].dropna()))
     boundary_by_country: Dict[str, List[dict]] = {}
@@ -923,6 +1142,8 @@ def main() -> None:
     missing_boundary_countries: List[str] = []
     errors: List[dict] = []
     for iso3 in all_country_codes:
+        progress["message"] = f"Loading ADM1 boundary for {iso3}."
+        write_progress(progress_path, progress)
         boundary_path = find_boundary_path(region_root, iso3)
         if boundary_path is None:
             missing_boundary_countries.append(iso3)
@@ -947,16 +1168,49 @@ def main() -> None:
     station_density_stats: Dict[str, dict] = {}
     station_fallback_total = 0
     processed_items = 0
+    regional_station_counts: Dict[str, Dict[Tuple[str, str], int]] = {
+        station_type: {} for station_type in selected_types
+    }
 
     for iso3 in sorted(boundary_by_country):
         features = boundary_by_country[iso3]
         country_stations = stations_df.loc[stations_df["country_code"] == iso3].copy()
+        progress["message"] = f"Assigning station locations to administrative regions for {iso3}."
+        write_progress(progress_path, progress)
         counts_by_type, fallback_count = count_stations_by_region(country_stations, features)
+        for station_type, counts in counts_by_type.items():
+            if station_type in regional_station_counts:
+                regional_station_counts[station_type].update(counts)
         station_fallback_total += fallback_count
         country_results_dir = region_root / iso3 / f"Results_{iso3}"
         station_count_stats[iso3] = {}
-        for station_type in TYPE_ORDER:
+        for station_type in selected_types:
+            if (iso3, station_type) not in country_type_pairs:
+                continue
             output_path = country_results_dir / f"station_count_distribution_{station_type.lower()}.png"
+            delivery_copy = results_root / f"Results_{iso3}" / output_path.name
+            if (
+                fresh_for_resume(output_path)
+                and fresh_for_resume(delivery_copy)
+            ):
+                country_outputs.extend([repo_rel(output_path), repo_rel(delivery_copy)])
+                station_count_stats[iso3][station_type] = {
+                    "output_file": repo_rel(output_path),
+                    "station_type": station_type,
+                    "resumed_existing": True,
+                }
+                processed_items += 1
+                update_progress(
+                    progress_path,
+                    progress,
+                    started_monotonic,
+                    processed_items=processed_items,
+                    success_count=processed_items,
+                    checkpoint_files=country_outputs[-10:],
+                    last_processed_id=f"{iso3}_{station_type}",
+                    message=f"Reused fresh country station-count map for {iso3}_{station_type}.",
+                )
+                continue
             if output_path.exists() and not args.overwrite:
                 raise FileExistsError(f"Refusing to overwrite existing file without --overwrite: {output_path}")
             values = complete_values(features, counts_by_type.get(station_type, {}), 0.0)
@@ -989,66 +1243,81 @@ def main() -> None:
                 message=f"Generated country station-count map for {iso3}_{station_type}.",
             )
 
-    regional_station_counts, regional_station_fallback = count_stations_by_region(stations_df, all_features)
-    station_fallback_total += regional_station_fallback
     country_features = country_features_from_admin(all_features)
     area_km2, area_crs = country_area_km2(country_features, "EPSG:8857")
 
-    for station_type in TYPE_ORDER:
+    for station_type in selected_types:
         admin_values = complete_values(all_features, regional_station_counts.get(station_type, {}), 0.0)
         output_path = regional_visual_path(results_root, "admin_station_count", f"regional_admin_station_count_{station_type.lower()}.png")
-        if output_path.exists() and not args.overwrite:
-            raise FileExistsError(f"Refusing to overwrite existing file without --overwrite: {output_path}")
-        regional_admin_count_outputs.append(
-            plot_station_count_map(
-                features=all_features,
-                values=admin_values,
-                station_type=station_type,
-                title=f"Middle East and North Africa Administrative Region {TYPE_LABELS[station_type]} Count",
-                output_path=output_path,
-                projection_crs="EPSG:8857",
-                add_labels=True,
-                value_label="Stations",
-                mode="count",
+        if fresh_for_resume(output_path):
+            regional_admin_count_outputs.append(
+                {"output_file": repo_rel(output_path), "station_type": station_type, "resumed_existing": True}
             )
-        )
+        else:
+            if output_path.exists() and not args.overwrite:
+                raise FileExistsError(f"Refusing to overwrite existing file without --overwrite: {output_path}")
+            regional_admin_count_outputs.append(
+                plot_station_count_map(
+                    features=all_features,
+                    values=admin_values,
+                    station_type=station_type,
+                    title=f"{region_title} Administrative Region {TYPE_LABELS[station_type]} Count",
+                    output_path=output_path,
+                    projection_crs="EPSG:8857",
+                    add_labels=True,
+                    value_label="Stations",
+                    mode="count",
+                )
+            )
 
         country_count_values = complete_values(country_features, sum_counts_to_country(regional_station_counts.get(station_type, {})), 0.0)
         output_path = regional_visual_path(results_root, "country_station_count", f"regional_country_station_count_{station_type.lower()}.png")
-        if output_path.exists() and not args.overwrite:
-            raise FileExistsError(f"Refusing to overwrite existing file without --overwrite: {output_path}")
-        regional_country_count_outputs.append(
-            plot_station_count_map(
-                features=country_features,
-                values=country_count_values,
-                station_type=station_type,
-                title=f"Middle East and North Africa Country {TYPE_LABELS[station_type]} Count",
-                output_path=output_path,
-                projection_crs="EPSG:8857",
-                add_labels=True,
-                value_label="Stations",
-                mode="count",
+        if fresh_for_resume(output_path):
+            regional_country_count_outputs.append(
+                {"output_file": repo_rel(output_path), "station_type": station_type, "resumed_existing": True}
             )
-        )
+        else:
+            if output_path.exists() and not args.overwrite:
+                raise FileExistsError(f"Refusing to overwrite existing file without --overwrite: {output_path}")
+            regional_country_count_outputs.append(
+                plot_station_count_map(
+                    features=country_features,
+                    values=country_count_values,
+                    station_type=station_type,
+                    title=f"{region_title} Country {TYPE_LABELS[station_type]} Count",
+                    output_path=output_path,
+                    projection_crs="EPSG:8857",
+                    add_labels=True,
+                    value_label="Stations",
+                    mode="count",
+                )
+            )
 
         density_values = {
             key: (float(value) / area_km2[key[0]] if area_km2.get(key[0], 0.0) > 0 else 0.0)
             for key, value in country_count_values.items()
         }
         output_path = regional_visual_path(results_root, "country_station_density", f"regional_country_station_density_{station_type.lower()}.png")
-        if output_path.exists() and not args.overwrite:
-            raise FileExistsError(f"Refusing to overwrite existing file without --overwrite: {output_path}")
-        density_result = plot_station_count_map(
-            features=country_features,
-            values=density_values,
-            station_type=station_type,
-            title=f"Middle East and North Africa Country {TYPE_LABELS[station_type]} Density",
-            output_path=output_path,
-            projection_crs="EPSG:8857",
-            add_labels=True,
-            value_label="Stations per km^2",
-            mode="density",
-        )
+        if fresh_for_resume(output_path):
+            density_result = {
+                "output_file": repo_rel(output_path),
+                "station_type": station_type,
+                "resumed_existing": True,
+            }
+        else:
+            if output_path.exists() and not args.overwrite:
+                raise FileExistsError(f"Refusing to overwrite existing file without --overwrite: {output_path}")
+            density_result = plot_station_count_map(
+                features=country_features,
+                values=density_values,
+                station_type=station_type,
+                title=f"{region_title} Country {TYPE_LABELS[station_type]} Density",
+                output_path=output_path,
+                projection_crs="EPSG:8857",
+                add_labels=True,
+                value_label="Stations per km^2",
+                mode="density",
+            )
         regional_country_density_outputs.append(density_result)
         station_density_stats[station_type] = {
             "area_calculation_crs": area_crs,
@@ -1056,45 +1325,55 @@ def main() -> None:
             "nonzero_countries": density_result.get("nonzero_units", 0),
         }
 
-    completed_time_types = [station_type for station_type in TYPE_ORDER if station_type in set(point_df["station_type"].dropna().unique())]
+    completed_time_types = [station_type for station_type in selected_types if station_type in set(point_df["station_type"].dropna().unique())]
     for station_type in completed_time_types:
         admin_output_path = regional_visual_path(results_root, "admin_mean_drive_time", f"regional_admin_mean_drive_time_{station_type.lower()}.png")
-        if admin_output_path.exists() and not args.overwrite:
-            raise FileExistsError(f"Refusing to overwrite existing file without --overwrite: {admin_output_path}")
-        try:
+        if fresh_for_resume(admin_output_path):
             regional_admin_mean_outputs.append(
-                plot_regional_mean_map(
-                    all_features,
-                    point_df,
-                    station_type,
-                    admin_output_path,
-                    title=f"Middle East and North Africa Administrative Region Mean Driving Time - {TYPE_LABELS[station_type]}",
-                    projection_crs="EPSG:8857",
-                    add_labels=True,
-                    point_size=2.0,
-                )
+                {"output_file": repo_rel(admin_output_path), "station_type": station_type, "resumed_existing": True}
             )
-        except Exception as exc:
-            errors.append({"station_type": station_type, "level": "admin", "error": str(exc)})
+        else:
+            if admin_output_path.exists() and not args.overwrite:
+                raise FileExistsError(f"Refusing to overwrite existing file without --overwrite: {admin_output_path}")
+            try:
+                regional_admin_mean_outputs.append(
+                    plot_regional_mean_map(
+                        all_features,
+                        point_df,
+                        station_type,
+                        admin_output_path,
+                        title=f"{region_title} Administrative Region Mean Driving Time - {TYPE_LABELS[station_type]}",
+                        projection_crs="EPSG:8857",
+                        add_labels=True,
+                        point_size=2.0,
+                    )
+                )
+            except Exception as exc:
+                errors.append({"station_type": station_type, "level": "admin", "error": str(exc)})
 
         country_output_path = regional_visual_path(results_root, "country_mean_drive_time", f"regional_country_mean_drive_time_{station_type.lower()}.png")
-        if country_output_path.exists() and not args.overwrite:
-            raise FileExistsError(f"Refusing to overwrite existing file without --overwrite: {country_output_path}")
-        try:
+        if fresh_for_resume(country_output_path):
             regional_country_mean_outputs.append(
-                plot_regional_mean_map(
-                    country_features,
-                    point_df,
-                    station_type,
-                    country_output_path,
-                    title=f"Middle East and North Africa Country Mean Driving Time - {TYPE_LABELS[station_type]}",
-                    projection_crs="EPSG:8857",
-                    add_labels=True,
-                    point_size=2.0,
-                )
+                {"output_file": repo_rel(country_output_path), "station_type": station_type, "resumed_existing": True}
             )
-        except Exception as exc:
-            errors.append({"station_type": station_type, "level": "country", "error": str(exc)})
+        else:
+            if country_output_path.exists() and not args.overwrite:
+                raise FileExistsError(f"Refusing to overwrite existing file without --overwrite: {country_output_path}")
+            try:
+                regional_country_mean_outputs.append(
+                    plot_regional_mean_map(
+                        country_features,
+                        point_df,
+                        station_type,
+                        country_output_path,
+                        title=f"{region_title} Country Mean Driving Time - {TYPE_LABELS[station_type]}",
+                        projection_crs="EPSG:8857",
+                        add_labels=True,
+                        point_size=2.0,
+                    )
+                )
+            except Exception as exc:
+                errors.append({"station_type": station_type, "level": "country", "error": str(exc)})
 
     regional_outputs = (
         [item["output_file"] for item in regional_admin_count_outputs]
@@ -1103,8 +1382,12 @@ def main() -> None:
         + [item["output_file"] for item in regional_admin_mean_outputs]
         + [item["output_file"] for item in regional_country_mean_outputs]
     )
-    organized_country_visuals = organize_country_visuals(results_root, args.overwrite)
-    relocated_legacy_visuals = relocate_legacy_root_visuals(results_root, args.overwrite)
+    organized_country_visuals = organize_country_visuals(
+        results_root,
+        args.overwrite or args.resume,
+        country_type_pairs,
+    )
+    relocated_legacy_visuals = relocate_legacy_root_visuals(results_root, args.overwrite or args.resume)
     output_files = country_outputs + regional_outputs + organized_country_visuals + relocated_legacy_visuals
     non_empty_output_files = [
         rel
@@ -1133,9 +1416,16 @@ def main() -> None:
             "Country station-count maps are generated separately by station type.",
             "Regional overview maps are generated directly from regional boundary, station, and point-time data, not stitched country PNGs.",
             "Multi-country regional maps use small black ISO3 country labels with a subtle white stroke.",
-            "Regional mean maps use smaller successful-point overlays, RdYlGn_r, nonlinear quantile-based normalization, projected coordinates, and kilometer scale bars.",
+            "Regional mean maps use smaller successful-point overlays, RdYlGn_r, quantile-balanced normalization, projected coordinates, and kilometer scale bars.",
             "Regional visuals are stored under Results/Visuals/Regional and country visual copies are stored under Results/Visuals/Countries.",
+            "ADM1 geometry is simplified only in memory for cartographic rendering and station-to-region visualization counts; raw boundary assets are unchanged.",
+            "Cartographic generalization omits multipolygon fragments smaller than the squared per-country simplification tolerance while retaining at least the largest component.",
         ],
+        "cartographic_boundary_simplify_tolerance_degrees_by_country": {
+            iso3: features[0].get("cartographic_simplify_tolerance_degrees")
+            for iso3, features in sorted(boundary_by_country.items())
+            if features
+        },
         "plot_files_created": [],
         "map_files_created": output_files,
         "non_empty_output_files": non_empty_output_files,
@@ -1146,7 +1436,7 @@ def main() -> None:
         "point_time_files_used": [repo_rel(point_times_csv)],
         "source_crs_or_coordinate_assumption": "EPSG:4326 longitude/latitude",
         "projected_crs_or_projection_method": {
-            "country_maps": "country-local UTM zone chosen from ADM1 bounds",
+            "country_maps": "country-local UTM for longitude spans at most 12 degrees; EPSG:8857 for wider countries",
             "regional_maps": "EPSG:8857",
         },
         "scale_bar_km": {
@@ -1157,8 +1447,8 @@ def main() -> None:
             "regional_country_mean_maps": {item["station_type"]: item.get("scale_bar_km") for item in regional_country_mean_outputs},
         },
         "color_normalization": {
-            "station_counts": "High values are darker and more opaque; counts use log scaling when appropriate, while density uses a clipped PowerNorm over the true density range.",
-            "drive_time": "Quantile-segmented FuncNorm over successful point driving times with RdYlGn_r and upper-end clipping.",
+            "station_counts": "High values are darker and more opaque; counts use log scaling when appropriate, while density uses a robust clipped PowerNorm over the observed positive density range.",
+            "drive_time": "Quantile-balanced FuncNorm over successful point driving times with RdYlGn_r and robust lower/upper clipping.",
         },
         "vmin": 0.0,
         "vmax": {
@@ -1192,6 +1482,7 @@ def main() -> None:
         "relocated_legacy_visuals": relocated_legacy_visuals,
         "station_region_fallback_assignments": int(station_fallback_total),
         "errors": errors,
+        "exec_plan_path": args.exec_plan_path,
     }
     atomic_write_json(qa_path, qa)
     update_progress(

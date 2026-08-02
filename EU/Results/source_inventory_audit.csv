@@ -1,0 +1,265 @@
+﻿region_group,country_code,station_type,provider_label,provider_url,source_name_tokens,accepted_station_rows,evidence_status,regional_table_path,global_master_path,global_master_cell_match,package_member_path,package_table_match
+EU,AUT,PTR,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,5330,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,AUT,PTR,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,2926,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,AUT,PTR,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,3563,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,AUT,EV,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,568,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,AUT,EV,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,6914,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,AUT,EV,Open Charge Map,https://openchargemap.io/,openchargemap,1337,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,AUT,EV,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,1240,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,AUT,CNG,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,130,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,AUT,HYD,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,7,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,BEL,PTR,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,5381,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,BEL,PTR,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,3007,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,BEL,PTR,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,5238,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,BEL,EV,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,1810,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,BEL,EV,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,6458,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,BEL,EV,Open Charge Map,https://openchargemap.io/,openchargemap,1274,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,BEL,EV,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,2659,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,BEL,CNG,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,132,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,BEL,HYD,Clean Hydrogen Partnership H2-Stations map,https://map.h2-stations.eu/,clean_hydrogen_h2_stations_map,8,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,BEL,HYD,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,5,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,BGR,PTR,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,1538,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,BGR,PTR,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,1930,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,BGR,PTR,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,1681,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,BGR,EV,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,86,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,BGR,EV,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,792,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,BGR,EV,Open Charge Map,https://openchargemap.io/,openchargemap,151,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,BGR,EV,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,31,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,BGR,CNG,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,31,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,BGR,HYD,Clean Hydrogen Partnership H2-Stations map,https://map.h2-stations.eu/,clean_hydrogen_h2_stations_map,1,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,HRV,PTR,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,986,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,HRV,PTR,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,961,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,HRV,PTR,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,1412,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,HRV,PTR,Zagreb fuel-station GIS,https://data.gov.hr/ckan/en/dataset/geoportal-benzinske-postaje,hrv_zagreb_fuel_gis,107,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,HRV,EV,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,99,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,HRV,EV,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,587,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,HRV,EV,Open Charge Map,https://openchargemap.io/,openchargemap,289,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,HRV,EV,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,37,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,HRV,EV,Zagreb electric-charger GIS,https://data.gov.hr/ckan/dataset/geoportal-elektricne-punionice,hrv_zagreb_ev_gis,40,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,HRV,CNG,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,5,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,CYP,PTR,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,463,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,CYP,PTR,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,414,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,CYP,PTR,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,307,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,CYP,EV,Cyprus NAP DATEX EV locations,https://traffic4cyprus.org.cy/dataset/electricvehiclecharges,cyp_nap_datex_ev,94,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,CYP,EV,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,11,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,CYP,EV,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,73,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,CYP,EV,Open Charge Map,https://openchargemap.io/,openchargemap,92,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,CZE,PTR,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,3358,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,CZE,PTR,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,3622,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,CZE,PTR,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,3291,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,CZE,EV,Czech national EV ArcGIS dataset,https://data.gov.cz/dataset?iri=https%3A%2F%2Fdata.gov.cz%2Fzdroj%2Fdatov%C3%A9-sady%2F44992785%2F86ea2ee70870ed560996b293d8472369,cze_national_ev_arcgis,3661,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,CZE,EV,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,153,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,CZE,EV,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,2266,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,CZE,EV,Open Charge Map,https://openchargemap.io/,openchargemap,644,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,CZE,EV,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,597,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,CZE,CNG,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,164,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,CZE,HYD,Clean Hydrogen Partnership H2-Stations map,https://map.h2-stations.eu/,clean_hydrogen_h2_stations_map,2,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,CZE,HYD,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,3,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,DNK,PTR,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,2408,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,DNK,PTR,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,2043,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,DNK,PTR,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,2869,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,DNK,EV,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,210,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,DNK,EV,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,7215,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,DNK,EV,Open Charge Map,https://openchargemap.io/,openchargemap,2087,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,DNK,EV,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,2329,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,DNK,CNG,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,19,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,DNK,HYD,Clean Hydrogen Partnership H2-Stations map,https://map.h2-stations.eu/,clean_hydrogen_h2_stations_map,2,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,DNK,HYD,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,2,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,EST,PTR,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,642,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,EST,PTR,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,510,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,EST,PTR,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,506,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,EST,EV,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,35,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,EST,EV,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,445,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,EST,EV,Open Charge Map,https://openchargemap.io/,openchargemap,172,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,EST,EV,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,87,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,EST,CNG,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,35,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,FIN,PTR,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,3371,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,FIN,PTR,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,2245,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,FIN,PTR,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,2765,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,FIN,EV,Finland Digitraffic AFIR feed,https://afir.digitraffic.fi/api/charging-network/v1/locations,fin_digitraffic_afir,2969,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,FIN,EV,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,430,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,FIN,EV,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,1584,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,FIN,EV,Open Charge Map,https://openchargemap.io/,openchargemap,4941,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,FIN,EV,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,282,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,FIN,CNG,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,74,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,FRA,PTR,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,16844,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,FRA,PTR,France official open fuel-station feed,https://www.data.gouv.fr/datasets/prix-des-carburants-en-france-flux-instantane-v2-amelioree,fra_official_open_fuel_stations,9632,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,FRA,PTR,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,11832,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,FRA,PTR,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,14988,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,FRA,EV,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,3509,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,FRA,EV,France national IRVE dataset,https://transport.data.gouv.fr/datasets/base-nationale-des-irve-infrastructures-de-recharge-pour-vehicules-electriques,fra_national_irve,46766,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,FRA,EV,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,23126,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,FRA,EV,Open Charge Map,https://openchargemap.io/,openchargemap,15675,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,FRA,EV,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,266,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,FRA,CNG,France public GNV stations,https://transport.data.gouv.fr/datasets/stations-gnv-publiques-en-france,fra_public_gnv,268,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,FRA,CNG,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,148,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,FRA,HYD,Clean Hydrogen Partnership H2-Stations map,https://map.h2-stations.eu/,clean_hydrogen_h2_stations_map,35,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,FRA,HYD,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,28,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,DEU,PTR,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,29218,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,DEU,PTR,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,18025,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,DEU,PTR,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,27665,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,DEU,EV,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,10485,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,DEU,EV,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,49321,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,DEU,EV,Germany Bundesnetzagentur charging register,https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/E-Mobilitaet/DownloadundKontakt.html,deu_bnetza_charging_register,74043,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,DEU,EV,Open Charge Map,https://openchargemap.io/,openchargemap,24537,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,DEU,EV,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,8309,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,DEU,CNG,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,764,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,DEU,HYD,Clean Hydrogen Partnership H2-Stations map,https://map.h2-stations.eu/,clean_hydrogen_h2_stations_map,50,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,DEU,HYD,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,69,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,GRC,PTR,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,4607,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,GRC,PTR,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,6151,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,GRC,PTR,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,5422,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,GRC,EV,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,80,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,GRC,EV,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,4237,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,GRC,EV,Greece MyFAI static charging feed,https://electrokinisi.yme.gov.gr/public/static_files/GR.IDRO.static.data.latest.json.zip,gr_myfai_static,3968,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,GRC,EV,Open Charge Map,https://openchargemap.io/,openchargemap,282,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,GRC,CNG,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,12,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,GRC,HYD,Clean Hydrogen Partnership H2-Stations map,https://map.h2-stations.eu/,clean_hydrogen_h2_stations_map,1,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,HUN,PTR,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,2633,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,HUN,PTR,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,1817,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,HUN,PTR,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,2454,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,HUN,EV,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,293,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,HUN,EV,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,1814,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,HUN,EV,Hungary Mobiliti e-Mobi chargers,https://www.mobiliti.hu/emobilitas/nyilvanos-toltes/hol-tolthetek/e-mobi-toltok,hun_mobiliti_emobi_ev,336,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,HUN,EV,Open Charge Map,https://openchargemap.io/,openchargemap,886,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,HUN,EV,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,287,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,HUN,CNG,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,10,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,HUN,CNG,Hungary Mobiliti public CNG stations,https://www.mobiliti.hu/cng/toltoallomasok/kozforgalmu-toltoallomasok,hun_mobiliti_cng_public,7,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,HUN,HYD,Clean Hydrogen Partnership H2-Stations map,https://map.h2-stations.eu/,clean_hydrogen_h2_stations_map,1,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,IRL,PTR,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,1922,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,IRL,PTR,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,1681,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,IRL,PTR,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,2107,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,IRL,EV,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,178,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,IRL,EV,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,1256,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,IRL,EV,Open Charge Map,https://openchargemap.io/,openchargemap,2471,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,IRL,EV,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,263,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,IRL,CNG,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,3,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,IRL,HYD,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,1,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ITA,PTR,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,26156,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ITA,PTR,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,22692,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ITA,PTR,Italy MIMIT active fuel stations,https://www.mimit.gov.it/images/exportCSV/anagrafica_impianti_attivi.csv,ita_mimit_active_fuel,23787,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ITA,PTR,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,30709,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ITA,EV,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,3259,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ITA,EV,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,10211,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ITA,EV,Open Charge Map,https://openchargemap.io/,openchargemap,10589,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ITA,EV,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,666,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ITA,CNG,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,1347,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ITA,HYD,Clean Hydrogen Partnership H2-Stations map,https://map.h2-stations.eu/,clean_hydrogen_h2_stations_map,1,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ITA,HYD,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,7,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,LVA,PTR,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,1192,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,LVA,PTR,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,598,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,LVA,PTR,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,554,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,LVA,EV,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,63,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,LVA,EV,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,425,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,LVA,EV,Latvia NAP DATEX EV locations,https://transportdata.gov.lv/en/card/d8e419c3-1585-4666-9067-85712befd2c4,lva_nap_datex_ev_locations,608,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,LVA,EV,Open Charge Map,https://openchargemap.io/,openchargemap,95,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,LVA,EV,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,125,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,LVA,CNG,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,6,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,LVA,HYD,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,1,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,LTU,PTR,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,625,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,LTU,PTR,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,770,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,LTU,PTR,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,574,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,LTU,EV,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,33,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,LTU,EV,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,478,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,LTU,EV,Lithuania public OCPI locations,https://ev.vialietuva.lt/ocpi/2.3.0/locations,ltu_public_ocpi,92,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,LTU,EV,Open Charge Map,https://openchargemap.io/,openchargemap,1879,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,LTU,EV,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,374,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,LTU,CNG,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,11,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,LUX,PTR,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,398,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,LUX,PTR,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,248,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,LUX,PTR,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,372,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,LUX,EV,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,28,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,LUX,EV,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,561,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,LUX,EV,Luxembourg public EV DATEX dataset,https://data.public.lu/en/datasets/bornes-de-chargement-publiques-pour-voitures-electriques-du-plusieurs-operateurs-1/,lux_multi_operator_datex_ev,184,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,LUX,EV,Open Charge Map,https://openchargemap.io/,openchargemap,89,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,LUX,EV,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,491,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,LUX,CNG,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,2,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,LUX,HYD,Clean Hydrogen Partnership H2-Stations map,https://map.h2-stations.eu/,clean_hydrogen_h2_stations_map,1,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,MLT,PTR,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,63,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,MLT,PTR,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,78,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,MLT,PTR,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,37,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,MLT,EV,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,59,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,MLT,EV,Open Charge Map,https://openchargemap.io/,openchargemap,54,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,NLD,PTR,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,7338,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,NLD,PTR,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,4040,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,NLD,PTR,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,6205,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,NLD,EV,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,12356,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,NLD,EV,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,22981,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,NLD,EV,Netherlands DAFNE OCPI feed,https://docs.ndw.nu/en/data-uitwisseling/interface-beschrijvingen/dafne-api/dafne_api_consumer_pull/,nld_dot_nl_ocpi_ev,65286,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,NLD,EV,Open Charge Map,https://openchargemap.io/,openchargemap,8166,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,NLD,EV,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,2011,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,NLD,CNG,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,56,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,NLD,HYD,Clean Hydrogen Partnership H2-Stations map,https://map.h2-stations.eu/,clean_hydrogen_h2_stations_map,26,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,NLD,HYD,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,18,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,POL,PTR,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,11176,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,POL,PTR,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,8705,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,POL,PTR,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,16469,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,POL,EV,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,254,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,POL,EV,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,3421,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,POL,EV,Open Charge Map,https://openchargemap.io/,openchargemap,485,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,POL,EV,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,1813,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,POL,EV,Poland EIPA public register,https://eipa.udt.gov.pl/reader/docs,pol_eipa,6563,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,POL,CNG,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,33,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,POL,CNG,Poland EIPA public register,https://eipa.udt.gov.pl/reader/docs,pol_eipa,62,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,POL,HYD,Clean Hydrogen Partnership H2-Stations map,https://map.h2-stations.eu/,clean_hydrogen_h2_stations_map,12,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,POL,HYD,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,9,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,POL,HYD,Poland EIPA public register,https://eipa.udt.gov.pl/reader/docs,pol_eipa,12,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,PRT,PTR,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,4128,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,PRT,PTR,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,3492,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,PRT,PTR,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,3893,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,PRT,EV,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,245,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,PRT,EV,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,11601,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,PRT,EV,Open Charge Map,https://openchargemap.io/,openchargemap,3733,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,PRT,EV,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,297,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,PRT,CNG,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,14,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ROU,PTR,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,2160,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ROU,PTR,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,2936,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ROU,PTR,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,3440,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ROU,PTR,Romania PretCarburant public sample,https://pretcarburant.ro/api/v1/statii,rou_pretcarburant_public_sample,150,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ROU,EV,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,92,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ROU,EV,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,726,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ROU,EV,Open Charge Map,https://openchargemap.io/,openchargemap,765,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ROU,EV,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,322,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ROU,CNG,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,6,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,SVK,PTR,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,1013,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,SVK,PTR,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,1101,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,SVK,PTR,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,1260,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,SVK,EV,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,41,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,SVK,EV,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,1129,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,SVK,EV,Open Charge Map,https://openchargemap.io/,openchargemap,260,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,SVK,EV,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,421,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,SVK,EV,Slovakia ZSE DriveX station list,https://zsedrive.sk/api/web/v1/files/downloadFiles/ZSE%20Drive%20zoznam%20NS%20DriveX-1742292181304.pdf,svk_zse_drivex_pdf,7,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,SVK,CNG,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,14,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,SVN,PTR,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,652,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,SVN,PTR,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,581,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,SVN,PTR,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,969,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,SVN,EV,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,23,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,SVN,EV,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,501,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,SVN,EV,Open Charge Map,https://openchargemap.io/,openchargemap,215,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,SVN,EV,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,8,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,SVN,CNG,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,8,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,SVN,HYD,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,1,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ESP,PTR,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,22982,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ESP,PTR,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,11516,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ESP,PTR,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,18743,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ESP,PTR,Spain MITECO fuel-station service,https://energia.serviciosmin.gob.es/ServiciosRestCarburantes/PreciosCarburantes/EstacionesTerrestres/,esp_miteco_fuel,11327,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ESP,EV,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,663,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ESP,EV,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,5193,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ESP,EV,Open Charge Map,https://openchargemap.io/,openchargemap,20227,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ESP,EV,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,1583,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ESP,CNG,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,57,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ESP,CNG,Spain MITECO fuel-station service,https://energia.serviciosmin.gob.es/ServiciosRestCarburantes/PreciosCarburantes/EstacionesTerrestres/,esp_miteco_fuel,141,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ESP,HYD,Clean Hydrogen Partnership H2-Stations map,https://map.h2-stations.eu/,clean_hydrogen_h2_stations_map,6,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ESP,HYD,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,2,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,ESP,HYD,Spain MITECO fuel-station service,https://energia.serviciosmin.gob.es/ServiciosRestCarburantes/PreciosCarburantes/EstacionesTerrestres/,esp_miteco_fuel,2,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,SWE,PTR,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,5294,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,SWE,PTR,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,3288,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,SWE,PTR,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,4177,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,SWE,EV,Foursquare Open Source Places,https://docs.foursquare.com/data-products/docs/access-fsq-os-places,fsq_os_iceberg,710,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,SWE,EV,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,3750,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,SWE,EV,NOBIL national charging database v3,https://info.nobil.no/api,nobil_v3,9066,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,SWE,EV,Open Charge Map,https://openchargemap.io/,openchargemap,4621,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,SWE,EV,Overture Maps Places,https://stac.overturemaps.org/catalog.json,overture_places,1284,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,SWE,CNG,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,216,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,SWE,HYD,Clean Hydrogen Partnership H2-Stations map,https://map.h2-stations.eu/,clean_hydrogen_h2_stations_map,8,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true
+EU,SWE,HYD,Geofabrik / OpenStreetMap,https://download.geofabrik.de/europe.html,osm_geofabrik,7,validated_positive,EU/Sources/位置信息及来源.md,全球分区国家清单_整合版.md,true,Sources/位置信息及来源.md,true

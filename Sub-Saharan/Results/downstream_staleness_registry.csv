@@ -1,0 +1,197 @@
+﻿region_group,country_code,station_type,station_table,station_table_mtime_utc,downstream_file_count,latest_downstream_file,latest_downstream_mtime_utc,staleness_status,reason
+Sub-Saharan,AGO,CNG,Sub-Saharan/AGO/CNG/Stations/stations_ago_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,AGO,EV,Sub-Saharan/AGO/EV/Stations/stations_ago_ev_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,AGO,HYD,Sub-Saharan/AGO/HYD/Stations/stations_ago_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,AGO,PTR,Sub-Saharan/AGO/PTR/Stations/stations_ago_ptr_standardized.csv,2026-07-29T18:58:27Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,BDI,CNG,Sub-Saharan/BDI/CNG/Stations/stations_bdi_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,BDI,EV,Sub-Saharan/BDI/EV/Stations/stations_bdi_ev_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,BDI,HYD,Sub-Saharan/BDI/HYD/Stations/stations_bdi_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,BDI,PTR,Sub-Saharan/BDI/PTR/Stations/stations_bdi_ptr_standardized.csv,2026-07-29T18:58:28Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,BEN,CNG,Sub-Saharan/BEN/CNG/Stations/stations_ben_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,BEN,EV,Sub-Saharan/BEN/EV/Stations/stations_ben_ev_standardized.csv,2026-07-29T18:58:28Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,BEN,HYD,Sub-Saharan/BEN/HYD/Stations/stations_ben_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,BEN,PTR,Sub-Saharan/BEN/PTR/Stations/stations_ben_ptr_standardized.csv,2026-07-29T18:58:28Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,BFA,CNG,Sub-Saharan/BFA/CNG/Stations/stations_bfa_cng_standardized.csv,2026-07-29T18:58:28Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,BFA,EV,Sub-Saharan/BFA/EV/Stations/stations_bfa_ev_standardized.csv,2026-07-29T18:58:28Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,BFA,HYD,Sub-Saharan/BFA/HYD/Stations/stations_bfa_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,BFA,PTR,Sub-Saharan/BFA/PTR/Stations/stations_bfa_ptr_standardized.csv,2026-07-29T18:58:28Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,BWA,CNG,Sub-Saharan/BWA/CNG/Stations/stations_bwa_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,BWA,EV,Sub-Saharan/BWA/EV/Stations/stations_bwa_ev_standardized.csv,2026-07-29T18:58:29Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,BWA,HYD,Sub-Saharan/BWA/HYD/Stations/stations_bwa_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,BWA,PTR,Sub-Saharan/BWA/PTR/Stations/stations_bwa_ptr_standardized.csv,2026-07-29T18:58:28Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,CAF,CNG,Sub-Saharan/CAF/CNG/Stations/stations_caf_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,CAF,EV,Sub-Saharan/CAF/EV/Stations/stations_caf_ev_standardized.csv,2026-07-29T18:58:29Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,CAF,HYD,Sub-Saharan/CAF/HYD/Stations/stations_caf_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,CAF,PTR,Sub-Saharan/CAF/PTR/Stations/stations_caf_ptr_standardized.csv,2026-07-29T18:58:29Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,CIV,CNG,Sub-Saharan/CIV/CNG/Stations/stations_civ_cng_standardized.csv,2026-07-29T18:58:29Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,CIV,EV,Sub-Saharan/CIV/EV/Stations/stations_civ_ev_standardized.csv,2026-07-29T18:58:29Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,CIV,HYD,Sub-Saharan/CIV/HYD/Stations/stations_civ_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,CIV,PTR,Sub-Saharan/CIV/PTR/Stations/stations_civ_ptr_standardized.csv,2026-07-29T18:58:29Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,CMR,CNG,Sub-Saharan/CMR/CNG/Stations/stations_cmr_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,CMR,EV,Sub-Saharan/CMR/EV/Stations/stations_cmr_ev_standardized.csv,2026-07-29T18:58:30Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,CMR,HYD,Sub-Saharan/CMR/HYD/Stations/stations_cmr_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,CMR,PTR,Sub-Saharan/CMR/PTR/Stations/stations_cmr_ptr_standardized.csv,2026-07-29T18:58:30Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,COD,CNG,Sub-Saharan/COD/CNG/Stations/stations_cod_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,COD,EV,Sub-Saharan/COD/EV/Stations/stations_cod_ev_standardized.csv,2026-07-29T18:58:30Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,COD,HYD,Sub-Saharan/COD/HYD/Stations/stations_cod_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,COD,PTR,Sub-Saharan/COD/PTR/Stations/stations_cod_ptr_standardized.csv,2026-07-29T18:58:30Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,COG,CNG,Sub-Saharan/COG/CNG/Stations/stations_cog_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,COG,EV,Sub-Saharan/COG/EV/Stations/stations_cog_ev_standardized.csv,2026-07-29T18:58:30Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,COG,HYD,Sub-Saharan/COG/HYD/Stations/stations_cog_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,COG,PTR,Sub-Saharan/COG/PTR/Stations/stations_cog_ptr_standardized.csv,2026-07-29T18:58:30Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,COM,CNG,Sub-Saharan/COM/CNG/Stations/stations_com_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,COM,EV,Sub-Saharan/COM/EV/Stations/stations_com_ev_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,COM,HYD,Sub-Saharan/COM/HYD/Stations/stations_com_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,COM,PTR,Sub-Saharan/COM/PTR/Stations/stations_com_ptr_standardized.csv,2026-07-29T18:58:30Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,CPV,CNG,Sub-Saharan/CPV/CNG/Stations/stations_cpv_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,CPV,EV,Sub-Saharan/CPV/EV/Stations/stations_cpv_ev_standardized.csv,2026-07-29T18:58:30Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,CPV,HYD,Sub-Saharan/CPV/HYD/Stations/stations_cpv_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,CPV,PTR,Sub-Saharan/CPV/PTR/Stations/stations_cpv_ptr_standardized.csv,2026-07-29T18:58:30Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,DJI,CNG,Sub-Saharan/DJI/CNG/Stations/stations_dji_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,DJI,EV,Sub-Saharan/DJI/EV/Stations/stations_dji_ev_standardized.csv,2026-07-29T18:58:30Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,DJI,HYD,Sub-Saharan/DJI/HYD/Stations/stations_dji_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,DJI,PTR,Sub-Saharan/DJI/PTR/Stations/stations_dji_ptr_standardized.csv,2026-07-29T18:58:30Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,ERI,CNG,Sub-Saharan/ERI/CNG/Stations/stations_eri_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,ERI,EV,Sub-Saharan/ERI/EV/Stations/stations_eri_ev_standardized.csv,2026-07-29T18:58:31Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,ERI,HYD,Sub-Saharan/ERI/HYD/Stations/stations_eri_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,ERI,PTR,Sub-Saharan/ERI/PTR/Stations/stations_eri_ptr_standardized.csv,2026-07-29T18:58:31Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,ETH,CNG,Sub-Saharan/ETH/CNG/Stations/stations_eth_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,ETH,EV,Sub-Saharan/ETH/EV/Stations/stations_eth_ev_standardized.csv,2026-07-29T18:58:31Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,ETH,HYD,Sub-Saharan/ETH/HYD/Stations/stations_eth_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,ETH,PTR,Sub-Saharan/ETH/PTR/Stations/stations_eth_ptr_standardized.csv,2026-07-29T18:58:31Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,GAB,CNG,Sub-Saharan/GAB/CNG/Stations/stations_gab_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,GAB,EV,Sub-Saharan/GAB/EV/Stations/stations_gab_ev_standardized.csv,2026-07-29T18:58:31Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,GAB,HYD,Sub-Saharan/GAB/HYD/Stations/stations_gab_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,GAB,PTR,Sub-Saharan/GAB/PTR/Stations/stations_gab_ptr_standardized.csv,2026-07-29T18:58:31Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,GHA,CNG,Sub-Saharan/GHA/CNG/Stations/stations_gha_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,GHA,EV,Sub-Saharan/GHA/EV/Stations/stations_gha_ev_standardized.csv,2026-07-29T18:58:32Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,GHA,HYD,Sub-Saharan/GHA/HYD/Stations/stations_gha_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,GHA,PTR,Sub-Saharan/GHA/PTR/Stations/stations_gha_ptr_standardized.csv,2026-07-29T18:58:32Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,GIN,CNG,Sub-Saharan/GIN/CNG/Stations/stations_gin_cng_standardized.csv,2026-07-29T18:58:32Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,GIN,EV,Sub-Saharan/GIN/EV/Stations/stations_gin_ev_standardized.csv,2026-07-29T18:58:32Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,GIN,HYD,Sub-Saharan/GIN/HYD/Stations/stations_gin_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,GIN,PTR,Sub-Saharan/GIN/PTR/Stations/stations_gin_ptr_standardized.csv,2026-07-29T18:58:32Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,GMB,CNG,Sub-Saharan/GMB/CNG/Stations/stations_gmb_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,GMB,EV,Sub-Saharan/GMB/EV/Stations/stations_gmb_ev_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,GMB,HYD,Sub-Saharan/GMB/HYD/Stations/stations_gmb_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,GMB,PTR,Sub-Saharan/GMB/PTR/Stations/stations_gmb_ptr_standardized.csv,2026-07-29T18:58:32Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,GNB,CNG,Sub-Saharan/GNB/CNG/Stations/stations_gnb_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,GNB,EV,Sub-Saharan/GNB/EV/Stations/stations_gnb_ev_standardized.csv,2026-07-29T18:58:32Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,GNB,HYD,Sub-Saharan/GNB/HYD/Stations/stations_gnb_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,GNB,PTR,Sub-Saharan/GNB/PTR/Stations/stations_gnb_ptr_standardized.csv,2026-07-29T18:58:32Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,GNQ,CNG,Sub-Saharan/GNQ/CNG/Stations/stations_gnq_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,GNQ,EV,Sub-Saharan/GNQ/EV/Stations/stations_gnq_ev_standardized.csv,2026-07-29T18:58:32Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,GNQ,HYD,Sub-Saharan/GNQ/HYD/Stations/stations_gnq_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,GNQ,PTR,Sub-Saharan/GNQ/PTR/Stations/stations_gnq_ptr_standardized.csv,2026-07-29T18:58:32Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,KEN,CNG,Sub-Saharan/KEN/CNG/Stations/stations_ken_cng_standardized.csv,2026-07-29T18:58:34Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,KEN,EV,Sub-Saharan/KEN/EV/Stations/stations_ken_ev_standardized.csv,2026-07-29T18:58:33Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,KEN,HYD,Sub-Saharan/KEN/HYD/Stations/stations_ken_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,KEN,PTR,Sub-Saharan/KEN/PTR/Stations/stations_ken_ptr_standardized.csv,2026-07-29T18:58:33Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,LBR,CNG,Sub-Saharan/LBR/CNG/Stations/stations_lbr_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,LBR,EV,Sub-Saharan/LBR/EV/Stations/stations_lbr_ev_standardized.csv,2026-07-29T18:58:34Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,LBR,HYD,Sub-Saharan/LBR/HYD/Stations/stations_lbr_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,LBR,PTR,Sub-Saharan/LBR/PTR/Stations/stations_lbr_ptr_standardized.csv,2026-07-29T18:58:34Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,LSO,CNG,Sub-Saharan/LSO/CNG/Stations/stations_lso_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,LSO,EV,Sub-Saharan/LSO/EV/Stations/stations_lso_ev_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,LSO,HYD,Sub-Saharan/LSO/HYD/Stations/stations_lso_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,LSO,PTR,Sub-Saharan/LSO/PTR/Stations/stations_lso_ptr_standardized.csv,2026-07-29T18:58:34Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,MDG,CNG,Sub-Saharan/MDG/CNG/Stations/stations_mdg_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,MDG,EV,Sub-Saharan/MDG/EV/Stations/stations_mdg_ev_standardized.csv,2026-07-29T18:58:34Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,MDG,HYD,Sub-Saharan/MDG/HYD/Stations/stations_mdg_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,MDG,PTR,Sub-Saharan/MDG/PTR/Stations/stations_mdg_ptr_standardized.csv,2026-07-29T18:58:34Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,MLI,CNG,Sub-Saharan/MLI/CNG/Stations/stations_mli_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,MLI,EV,Sub-Saharan/MLI/EV/Stations/stations_mli_ev_standardized.csv,2026-07-29T18:58:34Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,MLI,HYD,Sub-Saharan/MLI/HYD/Stations/stations_mli_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,MLI,PTR,Sub-Saharan/MLI/PTR/Stations/stations_mli_ptr_standardized.csv,2026-07-29T18:58:34Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,MOZ,CNG,Sub-Saharan/MOZ/CNG/Stations/stations_moz_cng_standardized.csv,2026-07-29T18:58:34Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,MOZ,EV,Sub-Saharan/MOZ/EV/Stations/stations_moz_ev_standardized.csv,2026-07-29T18:58:34Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,MOZ,HYD,Sub-Saharan/MOZ/HYD/Stations/stations_moz_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,MOZ,PTR,Sub-Saharan/MOZ/PTR/Stations/stations_moz_ptr_standardized.csv,2026-07-29T18:58:34Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,MRT,CNG,Sub-Saharan/MRT/CNG/Stations/stations_mrt_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,MRT,EV,Sub-Saharan/MRT/EV/Stations/stations_mrt_ev_standardized.csv,2026-07-29T18:58:34Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,MRT,HYD,Sub-Saharan/MRT/HYD/Stations/stations_mrt_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,MRT,PTR,Sub-Saharan/MRT/PTR/Stations/stations_mrt_ptr_standardized.csv,2026-07-29T18:58:34Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,MUS,CNG,Sub-Saharan/MUS/CNG/Stations/stations_mus_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,MUS,EV,Sub-Saharan/MUS/EV/Stations/stations_mus_ev_standardized.csv,2026-07-29T18:58:35Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,MUS,HYD,Sub-Saharan/MUS/HYD/Stations/stations_mus_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,MUS,PTR,Sub-Saharan/MUS/PTR/Stations/stations_mus_ptr_standardized.csv,2026-07-29T18:58:34Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,MWI,CNG,Sub-Saharan/MWI/CNG/Stations/stations_mwi_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,MWI,EV,Sub-Saharan/MWI/EV/Stations/stations_mwi_ev_standardized.csv,2026-07-29T18:58:35Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,MWI,HYD,Sub-Saharan/MWI/HYD/Stations/stations_mwi_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,MWI,PTR,Sub-Saharan/MWI/PTR/Stations/stations_mwi_ptr_standardized.csv,2026-07-29T18:58:35Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,NAM,CNG,Sub-Saharan/NAM/CNG/Stations/stations_nam_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,NAM,EV,Sub-Saharan/NAM/EV/Stations/stations_nam_ev_standardized.csv,2026-07-29T18:58:35Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,NAM,HYD,Sub-Saharan/NAM/HYD/Stations/stations_nam_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,NAM,PTR,Sub-Saharan/NAM/PTR/Stations/stations_nam_ptr_standardized.csv,2026-07-29T18:58:35Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,NER,CNG,Sub-Saharan/NER/CNG/Stations/stations_ner_cng_standardized.csv,2026-07-29T18:58:35Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,NER,EV,Sub-Saharan/NER/EV/Stations/stations_ner_ev_standardized.csv,2026-07-29T18:58:35Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,NER,HYD,Sub-Saharan/NER/HYD/Stations/stations_ner_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,NER,PTR,Sub-Saharan/NER/PTR/Stations/stations_ner_ptr_standardized.csv,2026-07-29T18:58:35Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,NGA,CNG,Sub-Saharan/NGA/CNG/Stations/stations_nga_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,NGA,EV,Sub-Saharan/NGA/EV/Stations/stations_nga_ev_standardized.csv,2026-07-29T18:58:36Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,NGA,HYD,Sub-Saharan/NGA/HYD/Stations/stations_nga_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,NGA,PTR,Sub-Saharan/NGA/PTR/Stations/stations_nga_ptr_standardized.csv,2026-07-29T18:58:36Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,RWA,CNG,Sub-Saharan/RWA/CNG/Stations/stations_rwa_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,RWA,EV,Sub-Saharan/RWA/EV/Stations/stations_rwa_ev_standardized.csv,2026-07-29T18:58:36Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,RWA,HYD,Sub-Saharan/RWA/HYD/Stations/stations_rwa_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,RWA,PTR,Sub-Saharan/RWA/PTR/Stations/stations_rwa_ptr_standardized.csv,2026-07-29T18:58:36Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,SDN,CNG,Sub-Saharan/SDN/CNG/Stations/stations_sdn_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,SDN,EV,Sub-Saharan/SDN/EV/Stations/stations_sdn_ev_standardized.csv,2026-07-29T18:58:36Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,SDN,HYD,Sub-Saharan/SDN/HYD/Stations/stations_sdn_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,SDN,PTR,Sub-Saharan/SDN/PTR/Stations/stations_sdn_ptr_standardized.csv,2026-07-29T18:58:36Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,SEN,CNG,Sub-Saharan/SEN/CNG/Stations/stations_sen_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,SEN,EV,Sub-Saharan/SEN/EV/Stations/stations_sen_ev_standardized.csv,2026-07-29T18:58:36Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,SEN,HYD,Sub-Saharan/SEN/HYD/Stations/stations_sen_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,SEN,PTR,Sub-Saharan/SEN/PTR/Stations/stations_sen_ptr_standardized.csv,2026-07-29T18:58:36Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,SLE,CNG,Sub-Saharan/SLE/CNG/Stations/stations_sle_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,SLE,EV,Sub-Saharan/SLE/EV/Stations/stations_sle_ev_standardized.csv,2026-07-29T18:58:36Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,SLE,HYD,Sub-Saharan/SLE/HYD/Stations/stations_sle_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,SLE,PTR,Sub-Saharan/SLE/PTR/Stations/stations_sle_ptr_standardized.csv,2026-07-29T18:58:36Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,SOM,CNG,Sub-Saharan/SOM/CNG/Stations/stations_som_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,SOM,EV,Sub-Saharan/SOM/EV/Stations/stations_som_ev_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,SOM,HYD,Sub-Saharan/SOM/HYD/Stations/stations_som_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,SOM,PTR,Sub-Saharan/SOM/PTR/Stations/stations_som_ptr_standardized.csv,2026-07-29T18:58:36Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,SSD,CNG,Sub-Saharan/SSD/CNG/Stations/stations_ssd_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,SSD,EV,Sub-Saharan/SSD/EV/Stations/stations_ssd_ev_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,SSD,HYD,Sub-Saharan/SSD/HYD/Stations/stations_ssd_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,SSD,PTR,Sub-Saharan/SSD/PTR/Stations/stations_ssd_ptr_standardized.csv,2026-07-29T18:58:36Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,STP,CNG,Sub-Saharan/STP/CNG/Stations/stations_stp_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,STP,EV,Sub-Saharan/STP/EV/Stations/stations_stp_ev_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,STP,HYD,Sub-Saharan/STP/HYD/Stations/stations_stp_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,STP,PTR,Sub-Saharan/STP/PTR/Stations/stations_stp_ptr_standardized.csv,2026-07-29T18:58:36Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,SWZ,CNG,Sub-Saharan/SWZ/CNG/Stations/stations_swz_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,SWZ,EV,Sub-Saharan/SWZ/EV/Stations/stations_swz_ev_standardized.csv,2026-07-29T18:58:36Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,SWZ,HYD,Sub-Saharan/SWZ/HYD/Stations/stations_swz_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,SWZ,PTR,Sub-Saharan/SWZ/PTR/Stations/stations_swz_ptr_standardized.csv,2026-07-29T18:58:36Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,SYC,CNG,Sub-Saharan/SYC/CNG/Stations/stations_syc_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,SYC,EV,Sub-Saharan/SYC/EV/Stations/stations_syc_ev_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,SYC,HYD,Sub-Saharan/SYC/HYD/Stations/stations_syc_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,SYC,PTR,Sub-Saharan/SYC/PTR/Stations/stations_syc_ptr_standardized.csv,2026-07-29T18:58:36Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,TCD,CNG,Sub-Saharan/TCD/CNG/Stations/stations_tcd_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,TCD,EV,Sub-Saharan/TCD/EV/Stations/stations_tcd_ev_standardized.csv,2026-07-29T18:58:36Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,TCD,HYD,Sub-Saharan/TCD/HYD/Stations/stations_tcd_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,TCD,PTR,Sub-Saharan/TCD/PTR/Stations/stations_tcd_ptr_standardized.csv,2026-07-29T18:58:36Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,TGO,CNG,Sub-Saharan/TGO/CNG/Stations/stations_tgo_cng_standardized.csv,2026-07-29T18:58:37Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,TGO,EV,Sub-Saharan/TGO/EV/Stations/stations_tgo_ev_standardized.csv,2026-07-29T18:58:37Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,TGO,HYD,Sub-Saharan/TGO/HYD/Stations/stations_tgo_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,TGO,PTR,Sub-Saharan/TGO/PTR/Stations/stations_tgo_ptr_standardized.csv,2026-07-29T18:58:37Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,TZA,CNG,Sub-Saharan/TZA/CNG/Stations/stations_tza_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,TZA,EV,Sub-Saharan/TZA/EV/Stations/stations_tza_ev_standardized.csv,2026-07-29T18:58:37Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,TZA,HYD,Sub-Saharan/TZA/HYD/Stations/stations_tza_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,TZA,PTR,Sub-Saharan/TZA/PTR/Stations/stations_tza_ptr_standardized.csv,2026-07-29T18:58:37Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,UGA,CNG,Sub-Saharan/UGA/CNG/Stations/stations_uga_cng_standardized.csv,2026-07-29T18:58:37Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,UGA,EV,Sub-Saharan/UGA/EV/Stations/stations_uga_ev_standardized.csv,2026-07-29T18:58:37Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,UGA,HYD,Sub-Saharan/UGA/HYD/Stations/stations_uga_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,UGA,PTR,Sub-Saharan/UGA/PTR/Stations/stations_uga_ptr_standardized.csv,2026-07-29T18:58:37Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,ZAF,CNG,Sub-Saharan/ZAF/CNG/Stations/stations_zaf_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,ZAF,EV,Sub-Saharan/ZAF/EV/Stations/stations_zaf_ev_standardized.csv,2026-07-29T18:58:42Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,ZAF,HYD,Sub-Saharan/ZAF/HYD/Stations/stations_zaf_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,ZAF,PTR,Sub-Saharan/ZAF/PTR/Stations/stations_zaf_ptr_standardized.csv,2026-07-29T18:58:42Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,ZMB,CNG,Sub-Saharan/ZMB/CNG/Stations/stations_zmb_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,ZMB,EV,Sub-Saharan/ZMB/EV/Stations/stations_zmb_ev_standardized.csv,2026-07-29T18:58:42Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,ZMB,HYD,Sub-Saharan/ZMB/HYD/Stations/stations_zmb_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,ZMB,PTR,Sub-Saharan/ZMB/PTR/Stations/stations_zmb_ptr_standardized.csv,2026-07-29T18:58:42Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,ZWE,CNG,Sub-Saharan/ZWE/CNG/Stations/stations_zwe_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,ZWE,EV,Sub-Saharan/ZWE/EV/Stations/stations_zwe_ev_standardized.csv,2026-07-29T18:58:42Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Sub-Saharan,ZWE,HYD,Sub-Saharan/ZWE/HYD/Stations/stations_zwe_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Sub-Saharan,ZWE,PTR,Sub-Saharan/ZWE/PTR/Stations/stations_zwe_ptr_standardized.csv,2026-07-29T18:58:42Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."

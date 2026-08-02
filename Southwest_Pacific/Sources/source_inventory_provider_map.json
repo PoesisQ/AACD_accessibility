@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0",
+  "region_group": "Southwest_Pacific",
+  "station_source_mappings": {
+    "Geofabrik / OpenStreetMap": {
+      "url": "https://download.geofabrik.de/australia-oceania.html",
+      "source_name_tokens": [
+        "osm_geofabrik"
+      ]
+    },
+    "Overture Maps": {
+      "url": "https://stac.overturemaps.org/catalog.json",
+      "source_name_tokens": [
+        "overture_places"
+      ]
+    },
+    "Foursquare Places API": {
+      "url": "https://places-api.foursquare.com/places/search",
+      "source_name_tokens": [
+        "fsq_places_api"
+      ]
+    },
+    "Foursquare Open Source Places": {
+      "url": "https://docs.foursquare.com/data-products/docs/access-fsq-os-places",
+      "source_name_tokens": [
+        "fsq_os_iceberg"
+      ]
+    },
+    "Open Charge Map": {
+      "url": "https://openchargemap.io/",
+      "source_name_tokens": [
+        "openchargemap"
+      ]
+    },
+    "Geoscience Australia": {
+      "url": "https://services.ga.gov.au/gis/rest/services/Liquid_Fuel_Facilities/MapServer/3",
+      "source_name_tokens": [
+        "au_ga_petrol_stations"
+      ]
+    },
+    "Queensland Fuel Price Reporting": {
+      "url": "https://www.data.qld.gov.au/dataset/fuel-price-reporting-2026",
+      "source_name_tokens": [
+        "au_qld_fuel_reporting"
+      ]
+    },
+    "South Australia CFS": {
+      "url": "https://cfs.geohub.sa.gov.au/server/rest/services/CFS_Regional_Read/SACFS_Specific_Risk_Response_Point_Viewer/MapServer/1",
+      "source_name_tokens": [
+        "au_sa_cfs_fuel_suppliers"
+      ]
+    },
+    "NSW FuelCheck History": {
+      "url": "https://data.nsw.gov.au/data/dataset/a97a46fc-2bdd-4b90-ac7f-0cb1e8d7ac3b/resource/ddad9e92-997b-4233-95b2-4f9c06890767/download/fuelcheck_pricehistory_jun2026.xlsx",
+      "source_name_tokens": [
+        "au_nsw_fuelcheck_history"
+      ]
+    },
+    "Northern Territory MyFuel History": {
+      "url": "https://data.nt.gov.au/dataset/17494f71-4e8d-4672-824d-7aaf61b3610a/resource/2cead0c3-78e6-4802-ab2d-7aeb091ce1f7/download/treasury-report-31-oct-to-01-dec-2024.xlsx",
+      "source_name_tokens": [
+        "au_nt_myfuel_history"
+      ]
+    },
+    "Transport for NSW EV Locations": {
+      "url": "https://opendata.transport.nsw.gov.au/data/dataset/ev-charging-locations",
+      "source_name_tokens": [
+        "au_nsw_government_ev"
+      ]
+    },
+    "Queensland Government EV": {
+      "url": "https://www.data.qld.gov.au/dataset/find-a-charging-station-electric-vehicle",
+      "source_name_tokens": [
+        "au_qld_government_ev"
+      ]
+    },
+    "Victoria Government-funded EV": {
+      "url": "https://discover.data.vic.gov.au/dataset/government-funded-public-ev-chargers",
+      "source_name_tokens": [
+        "au_vic_government_funded_ev"
+      ]
+    },
+    "CSIRO HyResource": {
+      "url": "https://research.csiro.au/hyresource/projects/hydrogen-refuelling-stations/",
+      "source_name_tokens": [
+        "au_csiro_hyresource"
+      ]
+    },
+    "GLPautogas CNG": {
+      "url": "https://www.glpautogas.info/en/cng-stations-australia.html",
+      "source_name_tokens": [
+        "glpautogas_cng_australia"
+      ]
+    },
+    "EECA Public EV Chargers": {
+      "url": "https://www.eeca.govt.nz/insights/eeca-insights/ev-charging-dashboard/",
+      "source_name_tokens": [
+        "nz_eeca_public_ev_chargers"
+      ]
+    },
+    "EECA Co-funded EV Chargers": {
+      "url": "https://www.eeca.govt.nz/insights/eeca-insights/ev-charging-dashboard/",
+      "source_name_tokens": [
+        "nz_eeca_cofunded_ev_chargers"
+      ]
+    },
+    "Hiringa / WorkSafe": {
+      "url": "https://www.worksafe.govt.nz/laws-and-regulations/acts/hswa/exemptions-under-hswa/exemption/hiringa-refuelling-new-zealand-limited/",
+      "source_name_tokens": [
+        "nz_hiringa_worksafe_hydrogen"
+      ]
+    },
+    "FastFind Fiji": {
+      "url": "https://fastfind.com.fj/business-category/service-stations/",
+      "source_name_tokens": [
+        "fji_fastfind_service_stations"
+      ]
+    },
+    "IP&E Palau": {
+      "url": "https://www.ipepalau.com/locations",
+      "source_name_tokens": [
+        "plw_ipe_road_locations"
+      ]
+    },
+    "Samoa Tourism Fuel Map": {
+      "url": "https://specialist.samoa.travel/home/map",
+      "source_name_tokens": [
+        "wsm_samoa_tourism_fuel_map"
+      ]
+    },
+    "Au Bon Marché": {
+      "url": "https://aubonmarche.co/service-stations/",
+      "source_name_tokens": [
+        "vut_au_bon_marche_service_stations"
+      ]
+    },
+    "PCREEE RMI E-Mobility Report": {
+      "url": "https://www.pcreee.org/sites/default/files/event/files/presentations/RMI_E-Mobility_Consolidated_Final%20Report%202025.12.16.pdf",
+      "source_name_tokens": [
+        "mhl_pcreee_operational_ev"
+      ]
+    }
+  },
+  "non_station_coordinate_enrichers": [
+    "google_geocode"
+  ]
+}

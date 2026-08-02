@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "region_group": "USSR_Mongolia",
+  "station_source_mappings": {
+    "Geofabrik / OpenStreetMap": {
+      "url": "https://download.geofabrik.de/asia.html",
+      "source_name_tokens": ["osm_geofabrik"]
+    },
+    "Open Charge Map": {
+      "url": "https://openchargemap.io/",
+      "source_name_tokens": ["openchargemap"]
+    },
+    "Foursquare Open Source Places": {
+      "url": "https://docs.foursquare.com/data-products/docs/access-fsq-os-places",
+      "source_name_tokens": ["fsq_os_iceberg"]
+    },
+    "Overture Maps Places": {
+      "url": "https://stac.overturemaps.org/catalog.json",
+      "source_name_tokens": ["overture_places"]
+    },
+    "Moldova Transautogaz CNG station list": {
+      "url": "https://storage.mtender.gov.md/get/54ca652f-530c-4ddb-b488-3c7f2e299fdf-1638453720786",
+      "source_name_tokens": ["mda_transautogaz_cng_pdf"]
+    },
+    "Shunkhlai Mongolia fuel-price locations": {
+      "url": "https://www.shunkhlai.mn/prices",
+      "source_name_tokens": ["mng_shunkhlai_prices"]
+    },
+    "Rohi Somon Tajikistan fuel-station map": {
+      "url": "https://rsn.tj/azs/",
+      "source_name_tokens": ["tjk_rohi_somon_mymaps"]
+    },
+    "Sugdneft Tajikistan station locator": {
+      "url": "https://sugdneft.tj/ru/contacts/",
+      "source_name_tokens": ["tjk_sugdneft_locator"]
+    },
+    "SANEG Uzbekistan filling-station addresses": {
+      "url": "https://www.saneg.com/en/page/137-adresa-zapravok-saneg",
+      "source_name_tokens": ["uzb_saneg"]
+    },
+    "U-Gas Uzbekistan digital-consumer list": {
+      "url": "https://api-portal.gov.uz/uploads/94/2025/06/09/20a396c0-af8a-5869-aece-15bf13aec019_media_.pdf",
+      "source_name_tokens": ["uzb_ugaz_digitized_consumers_20250601"]
+    }
+  },
+  "non_station_coordinate_enrichers": [
+    "google_places_text_search",
+    "google_geocode"
+  ]
+}

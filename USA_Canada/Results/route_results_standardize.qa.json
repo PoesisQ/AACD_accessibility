@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "task_id": "usa_canada_route_results_standardize_2026-08-02T05-47-32Z",
+  "stage": "results_standardization",
+  "country_code": "MULTI",
+  "region_group": "USA_Canada",
+  "station_type": "MULTI",
+  "created_at_utc": "2026-08-02T05:51:44Z",
+  "input_files": [
+    "pipeline_shared/route_automation/multi_region_20260730/postprocessing_final_20260802/usa_canada_route_completed_manifest.csv"
+  ],
+  "output_files": [
+    "USA_Canada/Results/point_times_standardized_merged.csv",
+    "USA_Canada/Results/overall_summary_standardized_merged.csv",
+    "USA_Canada/Results/regional_summary_standardized_merged.csv",
+    "USA_Canada/Results/stations_standardized_merged.csv",
+    "USA_Canada/Results/results_source_audit.csv",
+    "USA_Canada/Results/route_task_success_failure_summary.csv",
+    "USA_Canada/Results/results_delivery_manifest.csv",
+    "USA_Canada/Results/results_country_directory_inventory.csv"
+  ],
+  "input_row_count": 4,
+  "output_row_count": 4,
+  "required_columns_present": true,
+  "missing_required_columns": [],
+  "invalid_coordinate_count": 0,
+  "duplicate_count": 0,
+  "warning_count": 0,
+  "error_count": 0,
+  "notes": [
+    "Each completed route task was standardized into country-level Results_<ISO3>/<TYPE> folders.",
+    "Each country/type result bundle was also copied into USA_Canada/Results/Results_<ISO3>/<TYPE> for delivery packaging.",
+    "Merged delivery tables were also written to USA_Canada/Results.",
+    "The deduplicated station-location table used for the task is copied into both country Results_<ISO3>/<TYPE> and regional delivery Results/Results_<ISO3>/<TYPE> folders.",
+    "Visualization PNGs are copied from RouteCal/TimeAnalysis when present; use --require-visuals to fail fast on any missing required plot.",
+    "Origin-region fields in Results point and regional tables are rebuilt from ADM1 boundaries during standardization when those boundaries exist, then cross-checked against TimeAnalysis outputs.",
+    "results_source_audit.csv records the route, analysis, and boundary files used for each delivery task plus freshness and consistency checks."
+  ],
+  "exec_plan_path": ".agent/plans/active/2026-07-30_multi-region-route-recompute-server.md",
+  "updated_at_utc": "2026-08-02T05:51:44Z"
+}

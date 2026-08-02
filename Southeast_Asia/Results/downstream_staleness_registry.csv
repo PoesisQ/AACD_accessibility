@@ -1,0 +1,45 @@
+﻿region_group,country_code,station_type,station_table,station_table_mtime_utc,downstream_file_count,latest_downstream_file,latest_downstream_mtime_utc,staleness_status,reason
+Southeast_Asia,BRN,CNG,Southeast_Asia/BRN/CNG/Stations/stations_brn_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southeast_Asia,BRN,EV,Southeast_Asia/BRN/EV/Stations/stations_brn_ev_standardized.csv,2026-07-29T18:56:59Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southeast_Asia,BRN,HYD,Southeast_Asia/BRN/HYD/Stations/stations_brn_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southeast_Asia,BRN,PTR,Southeast_Asia/BRN/PTR/Stations/stations_brn_ptr_standardized.csv,2026-07-29T18:56:59Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southeast_Asia,IDN,CNG,Southeast_Asia/IDN/CNG/Stations/stations_idn_cng_standardized.csv,2026-07-29T18:57:11Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southeast_Asia,IDN,EV,Southeast_Asia/IDN/EV/Stations/stations_idn_ev_standardized.csv,2026-07-29T18:57:11Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southeast_Asia,IDN,HYD,Southeast_Asia/IDN/HYD/Stations/stations_idn_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southeast_Asia,IDN,PTR,Southeast_Asia/IDN/PTR/Stations/stations_idn_ptr_standardized.csv,2026-07-29T18:57:09Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southeast_Asia,KHM,CNG,Southeast_Asia/KHM/CNG/Stations/stations_khm_cng_standardized.csv,2026-07-29T18:57:00Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southeast_Asia,KHM,EV,Southeast_Asia/KHM/EV/Stations/stations_khm_ev_standardized.csv,2026-07-29T18:57:00Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southeast_Asia,KHM,HYD,Southeast_Asia/KHM/HYD/Stations/stations_khm_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southeast_Asia,KHM,PTR,Southeast_Asia/KHM/PTR/Stations/stations_khm_ptr_standardized.csv,2026-07-29T18:57:00Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southeast_Asia,LAO,CNG,Southeast_Asia/LAO/CNG/Stations/stations_lao_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southeast_Asia,LAO,EV,Southeast_Asia/LAO/EV/Stations/stations_lao_ev_standardized.csv,2026-07-29T18:57:12Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southeast_Asia,LAO,HYD,Southeast_Asia/LAO/HYD/Stations/stations_lao_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southeast_Asia,LAO,PTR,Southeast_Asia/LAO/PTR/Stations/stations_lao_ptr_standardized.csv,2026-07-29T18:57:12Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southeast_Asia,MMR,CNG,Southeast_Asia/MMR/CNG/Stations/stations_mmr_cng_standardized.csv,2026-07-29T18:57:21Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southeast_Asia,MMR,EV,Southeast_Asia/MMR/EV/Stations/stations_mmr_ev_standardized.csv,2026-07-29T18:57:21Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southeast_Asia,MMR,HYD,Southeast_Asia/MMR/HYD/Stations/stations_mmr_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southeast_Asia,MMR,PTR,Southeast_Asia/MMR/PTR/Stations/stations_mmr_ptr_standardized.csv,2026-07-29T18:57:21Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southeast_Asia,MYS,CNG,Southeast_Asia/MYS/CNG/Stations/stations_mys_cng_standardized.csv,2026-07-29T18:57:20Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southeast_Asia,MYS,EV,Southeast_Asia/MYS/EV/Stations/stations_mys_ev_standardized.csv,2026-07-29T18:57:20Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southeast_Asia,MYS,HYD,Southeast_Asia/MYS/HYD/Stations/stations_mys_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southeast_Asia,MYS,PTR,Southeast_Asia/MYS/PTR/Stations/stations_mys_ptr_standardized.csv,2026-07-29T18:57:18Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southeast_Asia,PHL,CNG,Southeast_Asia/PHL/CNG/Stations/stations_phl_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southeast_Asia,PHL,EV,Southeast_Asia/PHL/EV/Stations/stations_phl_ev_standardized.csv,2026-07-29T18:57:30Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southeast_Asia,PHL,HYD,Southeast_Asia/PHL/HYD/Stations/stations_phl_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southeast_Asia,PHL,PTR,Southeast_Asia/PHL/PTR/Stations/stations_phl_ptr_standardized.csv,2026-07-29T18:57:29Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southeast_Asia,SGP,CNG,Southeast_Asia/SGP/CNG/Stations/stations_sgp_cng_standardized.csv,2026-07-29T18:57:32Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southeast_Asia,SGP,EV,Southeast_Asia/SGP/EV/Stations/stations_sgp_ev_standardized.csv,2026-07-29T18:57:31Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southeast_Asia,SGP,HYD,Southeast_Asia/SGP/HYD/Stations/stations_sgp_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southeast_Asia,SGP,PTR,Southeast_Asia/SGP/PTR/Stations/stations_sgp_ptr_standardized.csv,2026-07-29T18:57:30Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southeast_Asia,THA,CNG,Southeast_Asia/THA/CNG/Stations/stations_tha_cng_standardized.csv,2026-07-29T18:57:44Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southeast_Asia,THA,EV,Southeast_Asia/THA/EV/Stations/stations_tha_ev_standardized.csv,2026-07-29T18:57:43Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southeast_Asia,THA,HYD,Southeast_Asia/THA/HYD/Stations/stations_tha_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southeast_Asia,THA,PTR,Southeast_Asia/THA/PTR/Stations/stations_tha_ptr_standardized.csv,2026-07-29T18:57:42Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southeast_Asia,TLS,CNG,Southeast_Asia/TLS/CNG/Stations/stations_tls_cng_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southeast_Asia,TLS,EV,Southeast_Asia/TLS/EV/Stations/stations_tls_ev_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southeast_Asia,TLS,HYD,Southeast_Asia/TLS/HYD/Stations/stations_tls_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southeast_Asia,TLS,PTR,Southeast_Asia/TLS/PTR/Stations/stations_tls_ptr_standardized.csv,2026-07-29T19:12:15Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southeast_Asia,VNM,CNG,Southeast_Asia/VNM/CNG/Stations/stations_vnm_cng_standardized.csv,2026-07-29T18:57:48Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southeast_Asia,VNM,EV,Southeast_Asia/VNM/EV/Stations/stations_vnm_ev_standardized.csv,2026-07-29T18:57:48Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."
+Southeast_Asia,VNM,HYD,Southeast_Asia/VNM/HYD/Stations/stations_vnm_hyd_standardized.csv,,0,,,station_table_missing,Canonical merged station table is missing.
+Southeast_Asia,VNM,PTR,Southeast_Asia/VNM/PTR/Stations/stations_vnm_ptr_standardized.csv,2026-07-29T18:57:47Z,0,,,not_built,"No matching, route, analysis, or packaged task artifact exists."

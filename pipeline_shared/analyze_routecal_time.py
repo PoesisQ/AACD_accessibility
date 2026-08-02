@@ -1,6 +1,7 @@
 import argparse
 import json
 import math
+import sys
 import time
 from pathlib import Path
 from typing import Optional
@@ -18,9 +19,17 @@ import numpy as np
 import pandas as pd
 from pyproj import Transformer
 from scipy.stats import gaussian_kde
-from shapely.geometry import Point, shape
+from shapely import points as shapely_points
+from shapely.geometry import MultiPolygon, shape
 from shapely.ops import transform as shapely_transform
 from shapely.prepared import prep
+from shapely.strtree import STRtree
+
+REPO_ROOT = Path(__file__).resolve().parents[1]
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
+
+from pipeline_shared.adm0_filter import filter_origin_frames_to_adm0
 
 
 BACKGROUND_COLOR = "#FFFFFF"
@@ -30,7 +39,10 @@ FRAME_COLOR = "#CFC8BD"
 TEXT_COLOR = "#1E1E1E"
 SUBTEXT_COLOR = "#666666"
 COLOR_CLIP_QUANTILE = 0.95
-TIME_NORM_POSITIONS = (0.0, 0.12, 0.28, 0.50, 0.74, 1.0)
+TIME_LOW_CLIP_QUANTILE = 0.02
+TIME_HIGH_CLIP_QUANTILE = 0.97
+TIME_NORM_POSITIONS = (0.0, 0.24, 0.50, 0.76, 1.0)
+CARTOGRAPHIC_SIMPLIFY_TOLERANCE_DEGREES = 0.001
 
 MAP_SPECS = {
     "mean_drive_min": {
@@ -58,6 +70,53 @@ def write_json(path: Path, payload: dict) -> None:
             pass
 
 
+def write_csv_atomic(df: pd.DataFrame, path: Path) -> Path:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp_path = path.with_suffix(path.suffix + ".tmp")
+    last_error = None
+    for _ in range(4):
+        try:
+            df.to_csv(tmp_path, index=False, encoding="utf-8-sig")
+            tmp_path.replace(path)
+            return path
+        except PermissionError as exc:
+            last_error = exc
+            time.sleep(2.0)
+    try:
+        df.to_csv(path, index=False, encoding="utf-8-sig")
+        return path
+    except PermissionError as exc:
+        last_error = exc
+    fallback_path = path.with_name(f"{path.stem}_rebuilt{path.suffix}")
+    fallback_tmp_path = fallback_path.with_suffix(fallback_path.suffix + ".tmp")
+    for _ in range(4):
+        try:
+            df.to_csv(fallback_tmp_path, index=False, encoding="utf-8-sig")
+            fallback_tmp_path.replace(fallback_path)
+            return fallback_path
+        except PermissionError as exc:
+            last_error = exc
+            time.sleep(2.0)
+    try:
+        df.to_csv(fallback_path, index=False, encoding="utf-8-sig")
+        return fallback_path
+    except PermissionError as exc:
+        last_error = exc
+    try:
+        if tmp_path.exists():
+            tmp_path.unlink()
+    except PermissionError:
+        pass
+    try:
+        if fallback_tmp_path.exists():
+            fallback_tmp_path.unlink()
+    except PermissionError:
+        pass
+    if last_error is not None:
+        raise last_error
+    return path
+
+
 def update_progress(progress_path: Path, payload: dict, started_monotonic: float, **updates) -> dict:
     payload.update(updates)
     payload["elapsed_sec"] = round(max(0.0, time.time() - started_monotonic), 2)
@@ -75,6 +134,28 @@ def choose_property_field(properties: dict, candidates, fallback_label: str) -> 
     raise KeyError(f"Could not find a {fallback_label} field in boundary properties. Available keys: {sorted(properties)}")
 
 
+def cartographic_simplify_tolerance(boundary_geojson: Path) -> float:
+    size_mib = boundary_geojson.stat().st_size / (1024 * 1024)
+    if size_mib >= 500:
+        return 0.02
+    if size_mib >= 100:
+        return 0.01
+    if size_mib >= 20:
+        return 0.003
+    return CARTOGRAPHIC_SIMPLIFY_TOLERANCE_DEGREES
+
+
+def generalize_cartographic_geometry(raw_geometry, tolerance: float):
+    simplified = raw_geometry.simplify(tolerance, preserve_topology=True)
+    if simplified.is_empty or simplified.geom_type != "MultiPolygon":
+        return raw_geometry if simplified.is_empty else simplified
+    minimum_area = tolerance * tolerance
+    polygons = [polygon for polygon in simplified.geoms if polygon.area >= minimum_area]
+    if not polygons:
+        polygons = [max(simplified.geoms, key=lambda polygon: polygon.area)]
+    return MultiPolygon(polygons)
+
+
 def load_boundary_features(boundary_geojson: Path, code_field: str, name_field: str, name_eng_field: Optional[str]):
     data = json.loads(boundary_geojson.read_text(encoding="utf-8"))
     if data.get("type") != "FeatureCollection":
@@ -90,6 +171,7 @@ def load_boundary_features(boundary_geojson: Path, code_field: str, name_field: 
     if name_eng_field and name_eng_field not in first_props:
         name_eng_field = None
 
+    simplify_tolerance = cartographic_simplify_tolerance(boundary_geojson)
     features = []
     for feature in raw_features:
         props = feature.get("properties", {})
@@ -97,12 +179,15 @@ def load_boundary_features(boundary_geojson: Path, code_field: str, name_field: 
         region_name = str(props[name_field])
         region_name_eng = str(props[name_eng_field]) if name_eng_field and props.get(name_eng_field) else region_name
         geom = shape(feature["geometry"])
+        plot_geom = generalize_cartographic_geometry(geom, simplify_tolerance)
         features.append(
             {
                 "region_code": region_code,
                 "region_name": region_name,
                 "region_name_eng": region_name_eng,
                 "geometry": geom,
+                "plot_geometry": plot_geom,
+                "cartographic_simplify_tolerance_degrees": simplify_tolerance,
                 "prepared": prep(geom),
                 "bounds": geom.bounds,
             }
@@ -139,16 +224,28 @@ def project_boundary_features(boundary_features):
         max(feature["bounds"][2] for feature in boundary_features),
         max(feature["bounds"][3] for feature in boundary_features),
     )
-    epsg = choose_local_utm_epsg(lonlat_bounds)
-    transformer = Transformer.from_crs("EPSG:4326", f"EPSG:{epsg}", always_xy=True)
+    longitude_span = lonlat_bounds[2] - lonlat_bounds[0]
+    projected_crs = (
+        "EPSG:8857"
+        if longitude_span > 12.0
+        else f"EPSG:{choose_local_utm_epsg(lonlat_bounds)}"
+    )
+    transformer = Transformer.from_crs("EPSG:4326", projected_crs, always_xy=True)
     projected_features = []
     for feature in boundary_features:
-        geom = shapely_transform(transformer.transform, feature["geometry"])
+        geom = shapely_transform(
+            transformer.transform,
+            feature.get("plot_geometry", feature["geometry"]),
+        )
+        if not geom.is_valid:
+            repaired = geom.buffer(0)
+            if not repaired.is_empty:
+                geom = repaired
         projected = dict(feature)
         projected["geometry"] = geom
         projected["bounds"] = geom.bounds
         projected_features.append(projected)
-    return projected_features, transformer, f"EPSG:{epsg}"
+    return projected_features, transformer, projected_crs
 
 
 def project_points(transformer: Transformer, lon_values, lat_values):
@@ -205,20 +302,34 @@ def add_scale_bar(ax, bounds) -> float:
 
 
 def assign_regions(df: pd.DataFrame, boundary_features):
+    geometries = np.asarray(
+        [feature["geometry"] for feature in boundary_features], dtype=object
+    )
+    tree = STRtree(geometries)
+    point_geometries = shapely_points(
+        pd.to_numeric(df["origin_lon"], errors="coerce").to_numpy(dtype=float),
+        pd.to_numeric(df["origin_lat"], errors="coerce").to_numpy(dtype=float),
+    )
+    feature_positions = np.full(len(df), -1, dtype=np.int64)
+    point_tree = STRtree(point_geometries)
+    pairs = point_tree.query(geometries, predicate="covers")
+    if pairs.size:
+        for point_position, feature_position in sorted(
+            zip(pairs[1].tolist(), pairs[0].tolist())
+        ):
+            if feature_positions[int(point_position)] < 0:
+                feature_positions[int(point_position)] = int(feature_position)
+    unmatched = np.flatnonzero(feature_positions < 0)
+    if len(unmatched):
+        feature_positions[unmatched] = np.atleast_1d(
+            tree.nearest(point_geometries[unmatched])
+        ).astype(np.int64)
+    fallback_count = int(len(unmatched))
+    unmatched_set = set(unmatched.tolist())
     assigned = []
-    fallback_count = 0
-    for row in df.itertuples(index=False):
-        pt = Point(float(row.origin_lon), float(row.origin_lat))
-        matched = None
-        for feature in boundary_features:
-            if feature["prepared"].covers(pt):
-                matched = (feature, "within")
-                break
-        if matched is None:
-            nearest = min(boundary_features, key=lambda feature: feature["geometry"].distance(pt))
-            matched = (nearest, "nearest_fallback")
-            fallback_count += 1
-        feature, method = matched
+    for row_position, row in enumerate(df.itertuples(index=False)):
+        feature = boundary_features[int(feature_positions[row_position])]
+        method = "nearest_fallback" if row_position in unmatched_set else "within"
         assigned.append(
             {
                 "origin_index": row.origin_index,
@@ -329,15 +440,16 @@ def build_drive_time_norm(values: pd.Series):
             "positions": [0.0, 1.0],
             "extend": "max",
         }
-    vmax = float(numeric.quantile(COLOR_CLIP_QUANTILE))
-    vmax = max(vmax, float(numeric.min()) + 1e-6, 1e-6)
+    vmin = float(numeric.quantile(TIME_LOW_CLIP_QUANTILE))
+    vmax = float(numeric.quantile(TIME_HIGH_CLIP_QUANTILE))
+    vmin = max(0.0, min(vmin, float(numeric.min())))
+    vmax = max(vmax, vmin + 1e-6, 1e-6)
     candidate_pairs = [
-        (0.0, TIME_NORM_POSITIONS[0]),
-        (float(numeric.quantile(0.15)), TIME_NORM_POSITIONS[1]),
-        (float(numeric.quantile(0.35)), TIME_NORM_POSITIONS[2]),
-        (float(numeric.quantile(0.60)), TIME_NORM_POSITIONS[3]),
-        (float(numeric.quantile(0.82)), TIME_NORM_POSITIONS[4]),
-        (vmax, TIME_NORM_POSITIONS[5]),
+        (vmin, TIME_NORM_POSITIONS[0]),
+        (float(numeric.quantile(0.25)), TIME_NORM_POSITIONS[1]),
+        (float(numeric.quantile(0.50)), TIME_NORM_POSITIONS[2]),
+        (float(numeric.quantile(0.75)), TIME_NORM_POSITIONS[3]),
+        (vmax, TIME_NORM_POSITIONS[4]),
     ]
     anchors = []
     positions = []
@@ -363,12 +475,13 @@ def build_drive_time_norm(values: pd.Series):
         arr = np.asarray(y, dtype=float)
         return np.interp(arr, positions, anchors)
 
-    return FuncNorm((forward, inverse), vmin=0.0, vmax=vmax, clip=True), {
-        "kind": "quantile_segmented_funcnorm",
-        "vmin": 0.0,
+    return FuncNorm((forward, inverse), vmin=vmin, vmax=vmax, clip=True), {
+        "kind": "quantile_balanced_funcnorm",
+        "vmin": float(vmin),
         "vmax": float(vmax),
         "anchors": [float(item) for item in anchors],
         "positions": [float(item) for item in positions],
+        "clip_quantiles": [TIME_LOW_CLIP_QUANTILE, TIME_HIGH_CLIP_QUANTILE],
         "extend": "max",
     }
 
@@ -395,31 +508,82 @@ def draw_regions(ax, boundary_features, lookup, metric_key, cmap, norm):
         ax.add_collection(collection)
 
 
-def save_pdf_plot(success_df: pd.DataFrame, dataset_label: str, output_dir: Path):
+def save_pdf_plot(
+    success_df: pd.DataFrame,
+    dataset_label: str,
+    output_dir: Path,
+    total_final_rows: int,
+    write_pdf: bool = True,
+):
     values = success_df["driving_time_min"].astype(float).to_numpy()
-    if len(values) == 0:
-        raise RuntimeError("Cannot build PDF plot without successful observations.")
-
-    max_value = float(values.max())
-    upper = max(max_value * 1.03, 10.0)
-    grid = np.linspace(0.0, upper, 600)
-    kde = gaussian_kde(values)
-    density = kde(grid)
-    mean_val = float(values.mean())
-    median_val = float(np.median(values))
 
     fig, ax = plt.subplots(figsize=(11, 6.5), facecolor=BACKGROUND_COLOR)
     ax.set_facecolor(BACKGROUND_COLOR)
-    ax.fill_between(grid, density, color="#D8E2EC", alpha=0.9, zorder=1)
-    ax.plot(grid, density, color="#496A8A", linewidth=2.2, zorder=2)
-    ax.axvline(mean_val, color="#C96A57", linewidth=1.8, linestyle="--", label=f"Mean: {mean_val:.2f} min")
-    ax.axvline(median_val, color="#2F6B57", linewidth=1.8, linestyle="-.", label=f"Median: {median_val:.2f} min")
+    if len(values) == 0:
+        ax.text(
+            0.5,
+            0.55,
+            "No successful route observations",
+            transform=ax.transAxes,
+            ha="center",
+            va="center",
+            fontsize=18,
+            color=TEXT_COLOR,
+        )
+        ax.text(
+            0.5,
+            0.45,
+            f"All {total_final_rows:,} final origins are retained as explicit failures.",
+            transform=ax.transAxes,
+            ha="center",
+            va="center",
+            fontsize=11,
+            color=SUBTEXT_COLOR,
+        )
+        ax.set_xlim(0.0, 1.0)
+        ax.set_ylim(0.0, 1.0)
+        ax.set_xticks([])
+        ax.set_yticks([])
+    elif len(values) < 2 or np.isclose(float(np.ptp(values)), 0.0):
+        value = float(values[0])
+        ax.axvline(
+            value,
+            color="#496A8A",
+            linewidth=2.5,
+            label=f"Observed time: {value:.2f} min",
+        )
+        ax.scatter(
+            values,
+            np.ones(len(values)),
+            color="#496A8A",
+            s=24,
+            zorder=3,
+        )
+        pad = max(abs(value) * 0.1, 1.0)
+        ax.set_xlim(max(0.0, value - pad), value + pad)
+        ax.set_ylim(0.0, 1.5)
+        ax.set_yticks([])
+        ax.set_ylabel("Insufficient variation for KDE", fontsize=12, color=TEXT_COLOR)
+        ax.legend(frameon=False, fontsize=10)
+    else:
+        max_value = float(values.max())
+        upper = max(max_value * 1.03, 10.0)
+        grid = np.linspace(0.0, upper, 600)
+        kde = gaussian_kde(values)
+        density = kde(grid)
+        mean_val = float(values.mean())
+        median_val = float(np.median(values))
+        ax.fill_between(grid, density, color="#D8E2EC", alpha=0.9, zorder=1)
+        ax.plot(grid, density, color="#496A8A", linewidth=2.2, zorder=2)
+        ax.axvline(mean_val, color="#C96A57", linewidth=1.8, linestyle="--", label=f"Mean: {mean_val:.2f} min")
+        ax.axvline(median_val, color="#2F6B57", linewidth=1.8, linestyle="-.", label=f"Median: {median_val:.2f} min")
+        ax.legend(frameon=False, fontsize=10)
     ax.set_title(f"{dataset_label} Driving-Time PDF", fontsize=18, color=TEXT_COLOR, pad=16)
     ax.set_xlabel("Driving time (minutes)", fontsize=12, color=TEXT_COLOR)
-    ax.set_ylabel("Probability density", fontsize=12, color=TEXT_COLOR)
+    if len(values) >= 2 and not np.isclose(float(np.ptp(values)), 0.0):
+        ax.set_ylabel("Probability density", fontsize=12, color=TEXT_COLOR)
     ax.tick_params(colors=TEXT_COLOR)
     ax.grid(axis="y", color="#DDD7CE", linewidth=0.8, alpha=0.8)
-    ax.legend(frameon=False, fontsize=10)
     for spine in ax.spines.values():
         spine.set_color(FRAME_COLOR)
     fig.tight_layout()
@@ -429,11 +593,12 @@ def save_pdf_plot(success_df: pd.DataFrame, dataset_label: str, output_dir: Path
     legacy_png_path = output_dir / "drive_time_pdf.png"
     legacy_pdf_path = output_dir / "drive_time_pdf.pdf"
     fig.savefig(png_path, dpi=320, bbox_inches="tight", facecolor=fig.get_facecolor())
-    fig.savefig(pdf_path, dpi=320, bbox_inches="tight", facecolor=fig.get_facecolor())
     fig.savefig(legacy_png_path, dpi=320, bbox_inches="tight", facecolor=fig.get_facecolor())
-    fig.savefig(legacy_pdf_path, dpi=320, bbox_inches="tight", facecolor=fig.get_facecolor())
+    if write_pdf:
+        fig.savefig(pdf_path, dpi=320, bbox_inches="tight", facecolor=fig.get_facecolor())
+        fig.savefig(legacy_pdf_path, dpi=320, bbox_inches="tight", facecolor=fig.get_facecolor())
     plt.close(fig)
-    return png_path, pdf_path
+    return png_path, pdf_path if write_pdf else None
 
 
 def save_metric_map(
@@ -445,6 +610,7 @@ def save_metric_map(
     country_name: str,
     output_dir: Path,
     success_df: pd.DataFrame,
+    write_pdf: bool = True,
 ):
     lookup = {
         row["origin_region_code"]: {
@@ -454,9 +620,11 @@ def save_metric_map(
         }
         for _, row in region_df.iterrows()
     }
-    metric_values = region_df[metric_key].dropna()
-    if metric_values.empty:
-        raise RuntimeError(f"No values available for metric {metric_key}")
+    metric_values = (
+        region_df[metric_key].dropna()
+        if metric_key in region_df.columns
+        else pd.Series(dtype=float)
+    )
     point_values = success_df["driving_time_min"].dropna().astype(float)
     norm_source = point_values if not point_values.empty else metric_values
     norm, norm_meta = build_drive_time_norm(norm_source)
@@ -494,40 +662,60 @@ def save_metric_map(
     fig.text(0.5, 0.955, f"{country_name} {dataset_label}", ha="center", va="center", fontsize=20, weight="bold", color=TEXT_COLOR)
     fig.text(0.5, 0.925, spec["title"], ha="center", va="center", fontsize=14, color=TEXT_COLOR)
     fig.text(0.5, 0.898, spec["subtitle"], ha="center", va="center", fontsize=10.5, color=SUBTEXT_COLOR)
-    fig.text(
-        0.5,
-        0.055,
-        f"Green indicates shorter time; red indicates longer time. Nonlinear quantile-based scaling is clipped at the 95th percentile ({float(norm_meta['vmax']):.1f} min).",
-        ha="center",
-        va="center",
-        fontsize=9.5,
-        color=SUBTEXT_COLOR,
-    )
-
-    sm = ScalarMappable(norm=norm, cmap=spec["cmap"])
-    sm.set_array([])
-    cbar = fig.colorbar(sm, ax=ax, orientation="vertical", shrink=0.60, pad=0.02, extend=str(norm_meta.get("extend", "max")))
-    cbar.set_label("Driving time (minutes)", fontsize=10, color=TEXT_COLOR, labelpad=6)
-    cbar.ax.tick_params(labelsize=9, colors=TEXT_COLOR)
-    cbar.outline.set_edgecolor(FRAME_COLOR)
+    if metric_values.empty:
+        fig.text(
+            0.5,
+            0.055,
+            "No successful route observations; all Administrative Regions are shown as missing.",
+            ha="center",
+            va="center",
+            fontsize=9.5,
+            color=SUBTEXT_COLOR,
+        )
+    else:
+        fig.text(
+            0.5,
+            0.055,
+            (
+                f"Green indicates shorter time; red indicates longer time. "
+                f"Quantile-balanced scaling clips to roughly the {int(TIME_LOW_CLIP_QUANTILE * 100)}th to "
+                f"{int(TIME_HIGH_CLIP_QUANTILE * 100)}th percentile "
+                f"({float(norm_meta['vmin']):.1f} to {float(norm_meta['vmax']):.1f} min)."
+            ),
+            ha="center",
+            va="center",
+            fontsize=9.5,
+            color=SUBTEXT_COLOR,
+        )
+        sm = ScalarMappable(norm=norm, cmap=spec["cmap"])
+        sm.set_array([])
+        cbar = fig.colorbar(sm, ax=ax, orientation="vertical", shrink=0.54, pad=0.02, extend=str(norm_meta.get("extend", "max")))
+        cbar.set_label("Driving time (minutes)", fontsize=10, color=TEXT_COLOR, labelpad=6)
+        cbar.ax.tick_params(labelsize=9, colors=TEXT_COLOR)
+        cbar.outline.set_edgecolor(FRAME_COLOR)
 
     base_path = output_dir / spec["file"]
     png_path = base_path.with_suffix(".png")
     pdf_path = base_path.with_suffix(".pdf")
     fig.savefig(png_path, dpi=320, bbox_inches="tight", facecolor=fig.get_facecolor())
-    fig.savefig(pdf_path, dpi=320, bbox_inches="tight", facecolor=fig.get_facecolor())
+    if write_pdf:
+        fig.savefig(pdf_path, dpi=320, bbox_inches="tight", facecolor=fig.get_facecolor())
     plt.close(fig)
     return {
         "png": png_path,
-        "pdf": pdf_path,
-        "vmin": float(norm_meta["vmin"]),
-        "clip_vmax": float(norm_meta["vmax"]),
+        "pdf": pdf_path if write_pdf else None,
+        "vmin": None if metric_values.empty else float(norm_meta["vmin"]),
+        "clip_vmax": None if metric_values.empty else float(norm_meta["vmax"]),
         "colorbar_extend": str(norm_meta.get("extend", "max")),
         "source_crs_or_coordinate_assumption": "EPSG:4326 longitude/latitude",
         "projected_crs_or_projection_method": projected_crs,
         "scale_bar_km": scale_bar_km,
         "point_overlay_count": point_overlay_count,
-        "color_normalization": "Quantile-segmented FuncNorm over successful point driving times",
+        "color_normalization": (
+            "no_successful_routes_all_regions_missing"
+            if metric_values.empty
+            else "Quantile-balanced FuncNorm over successful point driving times"
+        ),
     }
 
 
@@ -545,6 +733,11 @@ def main():
     parser.add_argument("--country-code", default="")
     parser.add_argument("--region-group", default="")
     parser.add_argument("--station-type", default="")
+    parser.add_argument(
+        "--write-pdf",
+        action="store_true",
+        help="Also render optional PDF copies; canonical batch output requires PNG only.",
+    )
     args = parser.parse_args()
 
     all_csv = Path(args.all_csv)
@@ -574,7 +767,7 @@ def main():
         "started_at_utc": started_at_utc,
         "input_files": [str(all_csv), str(best_csv), str(boundary_geojson)],
         "output_files": [],
-        "total_items": 7,
+        "total_items": 8,
         "processed_items": 0,
         "success_count": 0,
         "failure_count": 0,
@@ -624,6 +817,30 @@ def main():
         message="Validated required input columns and numeric fields.",
     )
 
+    fallback_country_root = boundary_geojson.parent.parent if boundary_geojson.parent.name.lower() == "districtedge" else None
+    best_df, all_df, adm0_filter_audit = filter_origin_frames_to_adm0(
+        best_df=best_df,
+        all_df=all_df,
+        country_code=country_code,
+        region_group=str(args.region_group or ""),
+        fallback_country_root=fallback_country_root,
+    )
+    if adm0_filter_audit.get("filter_applied") and best_df.empty:
+        raise RuntimeError(
+            f"ADM0 outside-country filtering removed every origin for {args.dataset_label}. "
+            f"Check simulated points and boundary inputs: {adm0_filter_audit.get('boundary_geojson', '')}"
+        )
+    update_progress(
+        progress_json,
+        progress,
+        started_monotonic,
+        stage="filtered_adm0_origins",
+        processed_items=3,
+        success_count=3,
+        adm0_origin_filter=adm0_filter_audit,
+        message="Filtered out origins that fall outside the ADM0 country boundary.",
+    )
+
     boundary_features = load_boundary_features(
         boundary_geojson=boundary_geojson,
         code_field=args.boundary_code_field,
@@ -635,8 +852,8 @@ def main():
         progress,
         started_monotonic,
         stage="loaded_boundaries",
-        processed_items=3,
-        success_count=3,
+        processed_items=4,
+        success_count=4,
         last_processed_id=boundary_geojson.name,
         message=f"Loaded {len(boundary_features)} boundary features.",
     )
@@ -658,52 +875,56 @@ def main():
         progress,
         started_monotonic,
         stage="assigned_regions",
-        processed_items=4,
-        success_count=4,
+        processed_items=5,
+        success_count=5,
         origin_count=int(len(origin_points)),
         region_fallback_assignments=int(fallback_count),
         message="Assigned origin points to regional boundaries.",
     )
 
     overall_summary_df, success_df = compute_overall_summary(best_df, all_df, args.dataset_label, fallback_count)
-    overall_summary_path = output_dir / "time_summary_overall.csv"
-    overall_summary_df.to_csv(overall_summary_path, index=False, encoding="utf-8-sig")
+    overall_summary_path = write_csv_atomic(overall_summary_df, output_dir / "time_summary_overall.csv")
     write_json(output_dir / "routecal_audit.json", overall_summary_df.iloc[0].to_dict())
     update_progress(
         progress_json,
         progress,
         started_monotonic,
         stage="saved_overall_summary",
-        processed_items=5,
-        success_count=5,
+        processed_items=6,
+        success_count=6,
         checkpoint_files=[str(overall_summary_path)],
         message="Saved overall time-analysis summary.",
     )
 
     region_df = compute_region_summary(best_df)
-    region_stats_path = output_dir / "time_by_region.csv"
-    region_df.to_csv(region_stats_path, index=False, encoding="utf-8-sig")
+    region_stats_path = write_csv_atomic(region_df, output_dir / "time_by_region.csv")
     update_progress(
         progress_json,
         progress,
         started_monotonic,
         stage="saved_region_summary",
-        processed_items=6,
-        success_count=6,
+        processed_items=7,
+        success_count=7,
         checkpoint_files=[str(overall_summary_path), str(region_stats_path)],
         message="Saved region-level time-analysis summary.",
     )
 
-    pdf_png, pdf_pdf = save_pdf_plot(success_df, args.dataset_label, output_dir)
+    pdf_png, pdf_pdf = save_pdf_plot(
+        success_df,
+        args.dataset_label,
+        output_dir,
+        total_final_rows=len(best_df),
+        write_pdf=args.write_pdf,
+    )
     update_progress(
         progress_json,
         progress,
         started_monotonic,
         stage="saved_pdf_curve",
         pdf_curve_png=str(pdf_png),
-        pdf_curve_pdf=str(pdf_pdf),
-        processed_items=6,
-        success_count=6,
+        pdf_curve_pdf=str(pdf_pdf) if pdf_pdf else "",
+        processed_items=7,
+        success_count=7,
         checkpoint_files=[str(overall_summary_path), str(region_stats_path), str(pdf_png)],
         message="Saved probability density curve.",
     )
@@ -720,12 +941,13 @@ def main():
             country_name=args.country_name,
             output_dir=output_dir,
             success_df=success_df,
+            write_pdf=args.write_pdf,
         )
         png_path = map_result["png"]
         pdf_path = map_result["pdf"]
         map_outputs[metric_key] = {
             "png": str(png_path),
-            "pdf": str(pdf_path),
+            "pdf": str(pdf_path) if pdf_path else "",
             "vmin": map_result["vmin"],
             "clip_vmax": map_result["clip_vmax"],
             "colorbar_extend": map_result["colorbar_extend"],
@@ -742,8 +964,8 @@ def main():
             started_monotonic,
             stage=f"saved_{metric_key}",
             map_outputs=map_outputs,
-            processed_items=6,
-            success_count=6,
+            processed_items=7,
+            success_count=7,
             checkpoint_files=[str(overall_summary_path), str(region_stats_path), str(pdf_png)] + [str(path) for path in map_pngs],
             message=f"Saved {metric_key} regional map.",
         )
@@ -774,8 +996,14 @@ def main():
         "notes": [
             "distribution_pdf_curve.png is the canonical Stage 4 output name; drive_time_pdf.png is also written as a legacy compatibility alias.",
             "Current canonical map output is the mean drive-time map. Median and maximum maps are legacy optional outputs.",
-            "Mean drive-time maps use RdYlGn_r, nonlinear quantile-based normalization, neutral gray missing regions, projected coordinates, a kilometer scale bar, and simulation-point overlay.",
+            "Mean drive-time maps use RdYlGn_r, quantile-balanced normalization, neutral gray missing regions, projected coordinates, a kilometer scale bar, and simulation-point overlay.",
+            "Final time-analysis outputs exclude simulated origins that fall outside the ADM0 country boundary when a local Basemap boundary is available.",
+            "If a canonical analysis CSV is locked by another process, the script writes a sibling *_rebuilt.csv fallback and continues.",
+            "ADM1 assignment uses the unsimplified boundary; only the rendered boundary is generalized in memory and the raw asset is unchanged.",
         ],
+        "cartographic_boundary_simplify_tolerance_degrees": boundary_features[0].get(
+            "cartographic_simplify_tolerance_degrees"
+        ) if boundary_features else None,
         "plot_files_created": [str(pdf_png)],
         "map_files_created": [str(path) for path in map_pngs],
         "non_empty_output_files": non_empty_output_files,
@@ -799,6 +1027,7 @@ def main():
             "max_drive_min": float(success_df["driving_time_min"].max()) if not success_df.empty else None,
         },
         "missing_or_insufficient_regions": int(max(len(boundary_features) - len(region_df), 0)),
+        "adm0_origin_filter": adm0_filter_audit,
     }
     write_json(qa_json, qa_payload)
 
@@ -808,8 +1037,8 @@ def main():
         started_monotonic,
         status="completed",
         stage="completed",
-        processed_items=7,
-        success_count=7,
+        processed_items=8,
+        success_count=8,
         overall_summary_csv=str(overall_summary_path),
         region_summary_csv=str(region_stats_path),
         map_outputs=map_outputs,

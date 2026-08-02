@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "region_group": "Korea_Japan",
+  "station_source_mappings": {
+    "Geofabrik / OpenStreetMap": {
+      "url": "https://download.geofabrik.de/asia.html",
+      "source_name_tokens": ["osm_geofabrik"]
+    },
+    "Foursquare Open Source Places": {
+      "url": "https://docs.foursquare.com/data-products/docs/access-fsq-os-places",
+      "source_name_tokens": ["fsq_os_iceberg"]
+    },
+    "Open Charge Map": {
+      "url": "https://api.openchargemap.io/v3/poi/",
+      "source_name_tokens": ["openchargemap"]
+    },
+    "Japan Google Places petrol acquisition": {
+      "url": "https://developers.google.com/maps/documentation/places/web-service/text-search",
+      "source_name_tokens": ["jpn_google_places_ptr"]
+    },
+    "e-Mobility Power charging map": {
+      "url": "https://www.evcharger.e-mobipower.co.jp/ia-eweb/em/charger_spot_list/?page=1",
+      "source_name_tokens": ["jpn_emobipower_ev"]
+    },
+    "Japan NGVJ CNG station list": {
+      "url": "https://www.gas.or.jp/ngvj/cng_stand_search/index.html",
+      "source_name_tokens": ["jpn_ngvj_cng"]
+    },
+    "Japan FCCJ hydrogen station list": {
+      "url": "https://fccj.jp/hystation/#list",
+      "source_name_tokens": ["jpn_fccj_hyd"]
+    },
+    "Korea data.go.kr petrol dataset": {
+      "url": "https://api.data.go.kr/openapi/tn/pubr/public/conm/api",
+      "source_name_tokens": ["kor_data_go_kr_ptr"]
+    },
+    "Korea data.go.kr EV dataset": {
+      "url": "https://apis.data.go.kr/B552584/EvCharger",
+      "source_name_tokens": ["kor_data_go_kr_ev"]
+    },
+    "Korea data.go.kr CNG dataset": {
+      "url": "https://www.data.go.kr/data/15001508/fileData.do",
+      "source_name_tokens": ["kor_data_go_kr_cng"]
+    },
+    "Korea data.go.kr hydrogen dataset": {
+      "url": "https://www.data.go.kr/data/15066838/fileData.do",
+      "source_name_tokens": ["kor_data_go_kr_hyd"]
+    }
+  },
+  "non_station_coordinate_enrichers": [
+    "google_geocode",
+    "google_places_text_search"
+  ]
+}

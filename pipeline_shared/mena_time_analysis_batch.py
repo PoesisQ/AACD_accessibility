@@ -48,12 +48,18 @@ MANIFEST_FIELDS = [
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Run Stage 4 time analysis and map generation for completed MENA route tasks.")
+    parser = argparse.ArgumentParser(description="Run Stage 4 time analysis and map generation for completed route tasks.")
     parser.add_argument("--manifest-csv", type=Path, default=MANIFEST_CSV)
     parser.add_argument("--progress-json", type=Path, default=PROGRESS_JSON)
     parser.add_argument("--qa-json", type=Path, default=QA_JSON)
     parser.add_argument("--task-manifest-csv", type=Path, default=TASK_MANIFEST_CSV)
     parser.add_argument("--countries", nargs="*", default=[])
+    parser.add_argument("--region-group", default=REGION_GROUP)
+    parser.add_argument("--status-column", default="route_status")
+    parser.add_argument("--all-csv-column", default="output_all_csv")
+    parser.add_argument("--best-csv-column", default="output_best_csv")
+    parser.add_argument("--exclude-station-types", nargs="*", default=[])
+    parser.add_argument("--exec-plan-path", default="")
     return parser.parse_args()
 
 
@@ -64,18 +70,28 @@ def repo_rel(path: Path) -> str:
         return str(path).replace("\\", "/")
 
 
-def read_manifest(path: Path, countries: Sequence[str]) -> List[Dict[str, str]]:
+def read_manifest(
+    path: Path,
+    countries: Sequence[str],
+    status_column: str,
+    excluded_station_types: Sequence[str],
+) -> List[Dict[str, str]]:
     allowed = {item.strip().upper() for item in countries if item.strip()}
     with path.open("r", encoding="utf-8-sig", newline="") as handle:
         rows = list(csv.DictReader(handle))
-    filtered = [row for row in rows if row.get("route_status") == "completed"]
+    excluded = {item.strip().upper() for item in excluded_station_types if item.strip()}
+    filtered = [
+        row for row in rows
+        if row.get(status_column) == "completed"
+        and row.get("station_type", "").upper() not in excluded
+    ]
     if allowed:
         filtered = [row for row in filtered if row.get("country_code", "").upper() in allowed]
     return filtered
 
 
-def detect_boundary_file(country_code: str) -> Path | None:
-    district_dir = REPO_ROOT / REGION_GROUP / country_code / "MapData" / "DistrictEdge"
+def detect_boundary_file(country_code: str, region_group: str) -> Path | None:
+    district_dir = REPO_ROOT / region_group / country_code / "MapData" / "DistrictEdge"
     preferred = district_dir / f"geoboundaries_gbopen_{country_code.lower()}_adm1.geojson"
     if preferred.exists():
         return preferred
@@ -120,6 +136,8 @@ def build_progress(
     errors_tail: Sequence[Dict[str, object]],
     status: str,
     message: str,
+    region_group: str,
+    exec_plan_path: str,
 ) -> Dict[str, object]:
     elapsed_sec = max(0.0, time.time() - started_monotonic)
     rate_per_min = (processed_items / elapsed_sec * 60.0) if processed_items > 0 and elapsed_sec > 0 else 0.0
@@ -129,8 +147,8 @@ def build_progress(
         "schema_version": "1.0",
         "task_id": task_id,
         "stage": "time_analysis_batch",
-        "country_code": "MENA",
-        "region_group": REGION_GROUP,
+        "country_code": "MULTI",
+        "region_group": region_group,
         "station_type": "MULTI",
         "status": status,
         "started_at_utc": started_at_utc,
@@ -150,14 +168,25 @@ def build_progress(
         "checkpoint_files": list(checkpoint_files),
         "errors_tail": list(errors_tail)[-10:],
         "message": message,
+        "exec_plan_path": exec_plan_path,
     }
 
 
-def run_analysis(row: Dict[str, str], boundary_path: Path, code_field: str, name_field: str, name_eng_field: str) -> None:
+def run_analysis(
+    row: Dict[str, str],
+    boundary_path: Path,
+    code_field: str,
+    name_field: str,
+    name_eng_field: str,
+    *,
+    region_group: str,
+    all_csv_column: str,
+    best_csv_column: str,
+) -> None:
     country_code = row["country_code"]
     station_type = row["station_type"]
-    all_csv = REPO_ROOT / row["output_all_csv"]
-    best_csv = REPO_ROOT / row["output_best_csv"]
+    all_csv = REPO_ROOT / row[all_csv_column]
+    best_csv = REPO_ROOT / row[best_csv_column]
     output_dir = best_csv.parent / "TimeAnalysis"
     country_name = country_code
     cmd = [
@@ -184,7 +213,7 @@ def run_analysis(row: Dict[str, str], boundary_path: Path, code_field: str, name
         "--country-code",
         country_code,
         "--region-group",
-        REGION_GROUP,
+        region_group,
         "--station-type",
         station_type,
     ]
@@ -193,8 +222,13 @@ def run_analysis(row: Dict[str, str], boundary_path: Path, code_field: str, name
 
 def main() -> None:
     args = parse_args()
-    manifest_rows = read_manifest(args.manifest_csv, args.countries)
-    task_id = f"mena_time_analysis_batch_{timestamp_utc().replace(':', '-')}"
+    manifest_rows = read_manifest(
+        args.manifest_csv,
+        args.countries,
+        args.status_column,
+        args.exclude_station_types,
+    )
+    task_id = f"{args.region_group.lower()}_time_analysis_batch_{timestamp_utc().replace(':', '-')}"
     started_at_utc = timestamp_utc()
     started_monotonic = time.time()
     errors_tail: List[Dict[str, object]] = []
@@ -219,6 +253,8 @@ def main() -> None:
             errors_tail=[],
             status="running",
             message=f"Preparing Stage 4 analysis for {len(manifest_rows)} completed route tasks.",
+            region_group=args.region_group,
+            exec_plan_path=args.exec_plan_path,
         ),
     )
 
@@ -226,7 +262,8 @@ def main() -> None:
         task_key = row["task_key"]
         country_code = row["country_code"]
         station_type = row["station_type"]
-        output_dir = REPO_ROOT / REGION_GROUP / country_code / station_type / "RouteCal" / "TimeAnalysis"
+        best_csv_path = REPO_ROOT / row[args.best_csv_column]
+        output_dir = best_csv_path.parent / "TimeAnalysis"
         analysis_progress_json = output_dir / f"analysis_{country_code.lower()}_{station_type.lower()}.progress.json"
         analysis_qa_json = output_dir / f"analysis_{country_code.lower()}_{station_type.lower()}.qa.json"
         entry = {
@@ -238,8 +275,8 @@ def main() -> None:
             "boundary_code_field": "",
             "boundary_name_field": "",
             "boundary_name_eng_field": "",
-            "all_csv": row["output_all_csv"],
-            "best_csv": row["output_best_csv"],
+            "all_csv": row[args.all_csv_column],
+            "best_csv": row[args.best_csv_column],
             "time_analysis_dir": repo_rel(output_dir),
             "analysis_progress_json": repo_rel(analysis_progress_json),
             "analysis_qa_json": repo_rel(analysis_qa_json),
@@ -247,16 +284,25 @@ def main() -> None:
             "notes": "",
         }
         try:
-            boundary_path = detect_boundary_file(country_code)
+            boundary_path = detect_boundary_file(country_code, args.region_group)
             if boundary_path is None:
-                raise FileNotFoundError(f"Missing ADM1 boundary GeoJSON under {REGION_GROUP}/{country_code}/MapData/DistrictEdge")
+                raise FileNotFoundError(f"Missing ADM1 boundary GeoJSON under {args.region_group}/{country_code}/MapData/DistrictEdge")
             code_field, name_field, name_eng_field = detect_boundary_fields(boundary_path)
             entry["boundary_geojson"] = repo_rel(boundary_path)
             entry["boundary_code_field"] = code_field
             entry["boundary_name_field"] = name_field
             entry["boundary_name_eng_field"] = name_eng_field
 
-            run_analysis(row, boundary_path, code_field, name_field, name_eng_field)
+            run_analysis(
+                row,
+                boundary_path,
+                code_field,
+                name_field,
+                name_eng_field,
+                region_group=args.region_group,
+                all_csv_column=args.all_csv_column,
+                best_csv_column=args.best_csv_column,
+            )
 
             missing_outputs = [
                 name
@@ -289,6 +335,8 @@ def main() -> None:
                 errors_tail=errors_tail,
                 status="running",
                 message=f"Processed {index}/{len(manifest_rows)} Stage 4 analysis tasks.",
+                region_group=args.region_group,
+                exec_plan_path=args.exec_plan_path,
             ),
         )
 
@@ -312,6 +360,8 @@ def main() -> None:
             errors_tail=errors_tail,
             status=final_status,
             message=f"Completed Stage 4 analysis batch with {success_count} successes and {failure_count} failures.",
+            region_group=args.region_group,
+            exec_plan_path=args.exec_plan_path,
         ),
     )
 
@@ -319,8 +369,8 @@ def main() -> None:
         "schema_version": "1.0",
         "task_id": task_id,
         "stage": "visualization_batch",
-        "country_code": "MENA",
-        "region_group": REGION_GROUP,
+        "country_code": "MULTI",
+        "region_group": args.region_group,
         "station_type": "MULTI",
         "created_at_utc": timestamp_utc(),
         "input_files": input_files,
@@ -342,6 +392,7 @@ def main() -> None:
         "map_files_created": [repo_rel(REPO_ROOT / item["time_analysis_dir"] / name) for item in task_rows if item["analysis_status"] == "completed" for name in REQUIRED_PNGS[1:]],
         "non_empty_output_files": [repo_rel(args.task_manifest_csv)] if args.task_manifest_csv.exists() else [],
         "missing_region_count": 0,
+        "exec_plan_path": args.exec_plan_path,
     }
     atomic_write_json(args.qa_json, qa_payload)
 

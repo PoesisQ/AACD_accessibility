@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "region_group": "EU",
+  "station_source_mappings": {
+    "Geofabrik / OpenStreetMap": {
+      "url": "https://download.geofabrik.de/europe.html",
+      "source_name_tokens": ["osm_geofabrik"]
+    },
+    "Open Charge Map": {
+      "url": "https://openchargemap.io/",
+      "source_name_tokens": ["openchargemap"]
+    },
+    "Foursquare Open Source Places": {
+      "url": "https://docs.foursquare.com/data-products/docs/access-fsq-os-places",
+      "source_name_tokens": ["fsq_os_iceberg"]
+    },
+    "Overture Maps Places": {
+      "url": "https://stac.overturemaps.org/catalog.json",
+      "source_name_tokens": ["overture_places"]
+    },
+    "NOBIL national charging database v3": {
+      "url": "https://info.nobil.no/api",
+      "source_name_tokens": ["nobil_v3"]
+    },
+    "Clean Hydrogen Partnership H2-Stations map": {
+      "url": "https://map.h2-stations.eu/",
+      "source_name_tokens": ["clean_hydrogen_h2_stations_map"]
+    },
+    "Cyprus NAP DATEX EV locations": {
+      "url": "https://traffic4cyprus.org.cy/dataset/electricvehiclecharges",
+      "source_name_tokens": ["cyp_nap_datex_ev"]
+    },
+    "Czech national EV ArcGIS dataset": {
+      "url": "https://data.gov.cz/dataset?iri=https%3A%2F%2Fdata.gov.cz%2Fzdroj%2Fdatov%C3%A9-sady%2F44992785%2F86ea2ee70870ed560996b293d8472369",
+      "source_name_tokens": ["cze_national_ev_arcgis"]
+    },
+    "Germany Bundesnetzagentur charging register": {
+      "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/E-Mobilitaet/DownloadundKontakt.html",
+      "source_name_tokens": ["deu_bnetza_charging_register"]
+    },
+    "Spain MITECO fuel-station service": {
+      "url": "https://energia.serviciosmin.gob.es/ServiciosRestCarburantes/PreciosCarburantes/EstacionesTerrestres/",
+      "source_name_tokens": ["esp_miteco_fuel"]
+    },
+    "Finland Digitraffic AFIR feed": {
+      "url": "https://afir.digitraffic.fi/api/charging-network/v1/locations",
+      "source_name_tokens": ["fin_digitraffic_afir"]
+    },
+    "France national IRVE dataset": {
+      "url": "https://transport.data.gouv.fr/datasets/base-nationale-des-irve-infrastructures-de-recharge-pour-vehicules-electriques",
+      "source_name_tokens": ["fra_national_irve"]
+    },
+    "France official open fuel-station feed": {
+      "url": "https://www.data.gouv.fr/datasets/prix-des-carburants-en-france-flux-instantane-v2-amelioree",
+      "source_name_tokens": ["fra_official_open_fuel_stations"]
+    },
+    "France public GNV stations": {
+      "url": "https://transport.data.gouv.fr/datasets/stations-gnv-publiques-en-france",
+      "source_name_tokens": ["fra_public_gnv"]
+    },
+    "Greece MyFAI static charging feed": {
+      "url": "https://electrokinisi.yme.gov.gr/public/static_files/GR.IDRO.static.data.latest.json.zip",
+      "source_name_tokens": ["gr_myfai_static"]
+    },
+    "Zagreb electric-charger GIS": {
+      "url": "https://data.gov.hr/ckan/dataset/geoportal-elektricne-punionice",
+      "source_name_tokens": ["hrv_zagreb_ev_gis"]
+    },
+    "Zagreb fuel-station GIS": {
+      "url": "https://data.gov.hr/ckan/en/dataset/geoportal-benzinske-postaje",
+      "source_name_tokens": ["hrv_zagreb_fuel_gis"]
+    },
+    "Hungary Mobiliti public CNG stations": {
+      "url": "https://www.mobiliti.hu/cng/toltoallomasok/kozforgalmu-toltoallomasok",
+      "source_name_tokens": ["hun_mobiliti_cng_public"]
+    },
+    "Hungary Mobiliti e-Mobi chargers": {
+      "url": "https://www.mobiliti.hu/emobilitas/nyilvanos-toltes/hol-tolthetek/e-mobi-toltok",
+      "source_name_tokens": ["hun_mobiliti_emobi_ev"]
+    },
+    "Italy MIMIT active fuel stations": {
+      "url": "https://www.mimit.gov.it/images/exportCSV/anagrafica_impianti_attivi.csv",
+      "source_name_tokens": ["ita_mimit_active_fuel"]
+    },
+    "Lithuania public OCPI locations": {
+      "url": "https://ev.vialietuva.lt/ocpi/2.3.0/locations",
+      "source_name_tokens": ["ltu_public_ocpi"]
+    },
+    "Luxembourg public EV DATEX dataset": {
+      "url": "https://data.public.lu/en/datasets/bornes-de-chargement-publiques-pour-voitures-electriques-du-plusieurs-operateurs-1/",
+      "source_name_tokens": ["lux_multi_operator_datex_ev"]
+    },
+    "Latvia NAP DATEX EV locations": {
+      "url": "https://transportdata.gov.lv/en/card/d8e419c3-1585-4666-9067-85712befd2c4",
+      "source_name_tokens": ["lva_nap_datex_ev_locations"]
+    },
+    "Netherlands DAFNE OCPI feed": {
+      "url": "https://docs.ndw.nu/en/data-uitwisseling/interface-beschrijvingen/dafne-api/dafne_api_consumer_pull/",
+      "source_name_tokens": ["nld_dot_nl_ocpi_ev"]
+    },
+    "Poland EIPA public register": {
+      "url": "https://eipa.udt.gov.pl/reader/docs",
+      "source_name_tokens": ["pol_eipa"]
+    },
+    "Romania PretCarburant public sample": {
+      "url": "https://pretcarburant.ro/api/v1/statii",
+      "source_name_tokens": ["rou_pretcarburant_public_sample"]
+    },
+    "Slovakia ZSE DriveX station list": {
+      "url": "https://zsedrive.sk/api/web/v1/files/downloadFiles/ZSE%20Drive%20zoznam%20NS%20DriveX-1742292181304.pdf",
+      "source_name_tokens": ["svk_zse_drivex_pdf"]
+    }
+  },
+  "non_station_coordinate_enrichers": [
+    "google_places_text_search",
+    "google_geocode"
+  ]
+}

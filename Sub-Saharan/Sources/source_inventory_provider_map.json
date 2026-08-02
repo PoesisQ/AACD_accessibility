@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "region_group": "Sub-Saharan",
+  "station_source_mappings": {
+    "Geofabrik / OpenStreetMap": {
+      "url": "https://download.geofabrik.de/africa.html",
+      "source_name_tokens": ["osm_geofabrik"]
+    },
+    "Open Charge Map": {
+      "url": "https://openchargemap.io/",
+      "source_name_tokens": ["openchargemap"]
+    },
+    "Foursquare Open Source Places": {
+      "url": "https://docs.foursquare.com/data-products/docs/access-fsq-os-places",
+      "source_name_tokens": ["fsq_os_iceberg"]
+    },
+    "Foursquare Places API": {
+      "url": "https://places-api.foursquare.com/places/search",
+      "source_name_tokens": ["fsq_places_api"]
+    },
+    "Overture Maps Places": {
+      "url": "https://stac.overturemaps.org/catalog.json",
+      "source_name_tokens": ["overture_places"]
+    },
+    "Comoros Logistics Cluster fuel-provider list": {
+      "url": "https://www.lca.logcluster.org/47-comoros-fuel-providers-contact-list",
+      "source_name_tokens": ["com_logcluster_fuel_supplied"]
+    },
+    "Star Oil Ghana outlet locator": {
+      "url": "https://www.staroil.com.gh/outlets",
+      "source_name_tokens": ["gha_staroil_locator"]
+    },
+    "Rwanda MININFRA EVCI master plan": {
+      "url": "https://www.mininfra.gov.rw/fileadmin/user_upload/Mininfra/Publications/Policies/Transport/Final_Report_EVCI_Master_Plan.pdf",
+      "source_name_tokens": ["rwa_mininfra_evci_supplied"]
+    }
+  },
+  "non_station_coordinate_enrichers": [
+    "google_places_text_search",
+    "google_geocode"
+  ]
+}

@@ -1,0 +1,773 @@
+﻿region_group,country_english,country_chinese,country_code,station_type,final_physical_station_count,fsq_station_count,fsq_share,osm_station_count,osm_share,ocm_station_count,ocm_share,overture_station_count,overture_share,regional_small_source_station_count,regional_small_source_share,regional_small_source_details,attribution_status
+EU,Austria,奥地利,AUT,PTR,11349,5291,0.46620848,2926,0.25782007,0,0.0,3132,0.27597145,0,0.0,,reconciled_unique_owner
+EU,Austria,奥地利,AUT,EV,10014,548,0.05472339,6914,0.69043339,1326,0.13241462,1226,0.1224286,0,0.0,,reconciled_unique_owner
+EU,Austria,奥地利,AUT,CNG,130,0,0.0,130,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+EU,Austria,奥地利,AUT,HYD,7,0,0.0,7,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+EU,Belgium,比利时,BEL,PTR,12739,5347,0.41973467,3007,0.23604679,0,0.0,4385,0.34421854,0,0.0,,reconciled_unique_owner
+EU,Belgium,比利时,BEL,EV,12123,1799,0.14839561,6458,0.53270643,1246,0.10277984,2620,0.21611812,0,0.0,,reconciled_unique_owner
+EU,Belgium,比利时,BEL,CNG,132,0,0.0,132,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+EU,Belgium,比利时,BEL,HYD,13,0,0.0,5,0.38461538,0,0.0,0,0.0,8,0.61538462,Clean Hydrogen Partnership H2-Stations map=8 (61.54%),reconciled_unique_owner
+EU,Bulgaria,保加利亚,BGR,PTR,5023,1514,0.3014135,1930,0.38423253,0,0.0,1579,0.31435397,0,0.0,,reconciled_unique_owner
+EU,Bulgaria,保加利亚,BGR,EV,1054,85,0.08064516,792,0.75142315,146,0.13851992,31,0.02941176,0,0.0,,reconciled_unique_owner
+EU,Bulgaria,保加利亚,BGR,CNG,31,0,0.0,31,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+EU,Bulgaria,保加利亚,BGR,HYD,1,0,0.0,0,0.0,0,0.0,0,0.0,1,1.0,Clean Hydrogen Partnership H2-Stations map=1 (100.00%),reconciled_unique_owner
+EU,Cyprus,塞浦路斯,CYP,PTR,1151,463,0.40225891,414,0.35968723,0,0.0,274,0.23805387,0,0.0,,reconciled_unique_owner
+EU,Cyprus,塞浦路斯,CYP,EV,268,11,0.04104478,73,0.27238806,90,0.3358209,0,0.0,94,0.35074627,Cyprus NAP DATEX EV locations=94 (35.07%),reconciled_unique_owner
+EU,Cyprus,塞浦路斯,CYP,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+EU,Cyprus,塞浦路斯,CYP,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+EU,Czechia,捷克,CZE,PTR,9808,3278,0.33421697,3622,0.36929038,0,0.0,2908,0.29649266,0,0.0,,reconciled_unique_owner
+EU,Czechia,捷克,CZE,EV,7304,152,0.02081051,2266,0.31024096,639,0.08748631,588,0.08050383,3659,0.50095838,Czech national EV ArcGIS dataset=3659 (50.10%),reconciled_unique_owner
+EU,Czechia,捷克,CZE,CNG,164,0,0.0,164,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+EU,Czechia,捷克,CZE,HYD,5,0,0.0,3,0.6,0,0.0,0,0.0,2,0.4,Clean Hydrogen Partnership H2-Stations map=2 (40.00%),reconciled_unique_owner
+EU,Germany,德国,DEU,PTR,70677,28970,0.40989289,18025,0.25503346,0,0.0,23682,0.33507364,0,0.0,,reconciled_unique_owner
+EU,Germany,德国,DEU,EV,165482,10295,0.0622122,49321,0.2980445,24276,0.14669873,7833,0.04733445,73757,0.44571011,Germany Bundesnetzagentur charging register=73757 (44.57%),reconciled_unique_owner
+EU,Germany,德国,DEU,CNG,764,0,0.0,764,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+EU,Germany,德国,DEU,HYD,119,0,0.0,69,0.57983193,0,0.0,0,0.0,50,0.42016807,Clean Hydrogen Partnership H2-Stations map=50 (42.02%),reconciled_unique_owner
+EU,Denmark,丹麦,DNK,PTR,7034,2395,0.34048905,2043,0.2904464,0,0.0,2596,0.36906454,0,0.0,,reconciled_unique_owner
+EU,Denmark,丹麦,DNK,EV,11794,200,0.01695778,7215,0.61175174,2057,0.17441072,2322,0.19687977,0,0.0,,reconciled_unique_owner
+EU,Denmark,丹麦,DNK,CNG,19,0,0.0,19,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+EU,Denmark,丹麦,DNK,HYD,4,0,0.0,2,0.5,0,0.0,0,0.0,2,0.5,Clean Hydrogen Partnership H2-Stations map=2 (50.00%),reconciled_unique_owner
+EU,Spain,西班牙,ESP,PTR,60707,22717,0.37420726,11516,0.18969806,0,0.0,15912,0.26211145,10562,0.17398323,Spain MITECO fuel-station service=10562 (17.40%),reconciled_unique_owner
+EU,Spain,西班牙,ESP,EV,27566,639,0.02318073,5193,0.18838424,20166,0.73155336,1568,0.05688167,0,0.0,,reconciled_unique_owner
+EU,Spain,西班牙,ESP,CNG,198,0,0.0,57,0.28787879,0,0.0,0,0.0,141,0.71212121,Spain MITECO fuel-station service=141 (71.21%),reconciled_unique_owner
+EU,Spain,西班牙,ESP,HYD,10,0,0.0,2,0.2,0,0.0,0,0.0,8,0.8,Clean Hydrogen Partnership H2-Stations map=6 (60.00%); Spain MITECO fuel-station service=2 (20.00%),reconciled_unique_owner
+EU,Estonia,爱沙尼亚,EST,PTR,1556,625,0.40167095,510,0.3277635,0,0.0,421,0.27056555,0,0.0,,reconciled_unique_owner
+EU,Estonia,爱沙尼亚,EST,EV,736,35,0.04755435,445,0.60461957,170,0.23097826,86,0.11684783,0,0.0,,reconciled_unique_owner
+EU,Estonia,爱沙尼亚,EST,CNG,35,0,0.0,35,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+EU,Estonia,爱沙尼亚,EST,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+EU,Finland,芬兰,FIN,PTR,7470,3153,0.42208835,2245,0.30053548,0,0.0,2072,0.27737617,0,0.0,,reconciled_unique_owner
+EU,Finland,芬兰,FIN,EV,9678,393,0.04060756,1584,0.16367018,4875,0.50371978,216,0.02231866,2610,0.26968382,Finland Digitraffic AFIR feed=2610 (26.97%),reconciled_unique_owner
+EU,Finland,芬兰,FIN,CNG,74,0,0.0,74,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+EU,Finland,芬兰,FIN,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+EU,France,法国,FRA,PTR,50973,16746,0.32852687,11832,0.23212289,0,0.0,12763,0.25038746,9632,0.18896278,France official open fuel-station feed=9632 (18.90%),reconciled_unique_owner
+EU,France,法国,FRA,EV,83537,3328,0.03983863,23126,0.27683541,14993,0.17947736,109,0.00130481,41981,0.50254378,France national IRVE dataset=41981 (50.25%),reconciled_unique_owner
+EU,France,法国,FRA,CNG,416,0,0.0,148,0.35576923,0,0.0,0,0.0,268,0.64423077,France public GNV stations=268 (64.42%),reconciled_unique_owner
+EU,France,法国,FRA,HYD,63,0,0.0,28,0.44444444,0,0.0,0,0.0,35,0.55555556,Clean Hydrogen Partnership H2-Stations map=35 (55.56%),reconciled_unique_owner
+EU,Greece,希腊,GRC,PTR,15739,4601,0.29233115,6151,0.39081263,0,0.0,4987,0.31685622,0,0.0,,reconciled_unique_owner
+EU,Greece,希腊,GRC,EV,8304,76,0.00915222,4237,0.51023603,275,0.03311657,0,0.0,3716,0.44749518,Greece MyFAI static charging feed=3716 (44.75%),reconciled_unique_owner
+EU,Greece,希腊,GRC,CNG,12,0,0.0,12,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+EU,Greece,希腊,GRC,HYD,1,0,0.0,0,0.0,0,0.0,0,0.0,1,1.0,Clean Hydrogen Partnership H2-Stations map=1 (100.00%),reconciled_unique_owner
+EU,Croatia,克罗地亚,HRV,PTR,3317,922,0.27796201,961,0.28971963,0,0.0,1333,0.40186916,101,0.0304492,Zagreb fuel-station GIS=101 (3.04%),reconciled_unique_owner
+EU,Croatia,克罗地亚,HRV,EV,1030,98,0.09514563,587,0.56990291,271,0.2631068,35,0.03398058,39,0.03786408,Zagreb electric-charger GIS=39 (3.79%),reconciled_unique_owner
+EU,Croatia,克罗地亚,HRV,CNG,5,0,0.0,5,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+EU,Croatia,克罗地亚,HRV,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+EU,Hungary,匈牙利,HUN,PTR,6523,2591,0.39720987,1817,0.27855281,0,0.0,2115,0.32423731,0,0.0,,reconciled_unique_owner
+EU,Hungary,匈牙利,HUN,EV,3531,281,0.07958086,1814,0.51373549,870,0.24638912,266,0.07533277,300,0.08496177,Hungary Mobiliti e-Mobi chargers=300 (8.50%),reconciled_unique_owner
+EU,Hungary,匈牙利,HUN,CNG,17,0,0.0,10,0.58823529,0,0.0,0,0.0,7,0.41176471,Hungary Mobiliti public CNG stations=7 (41.18%),reconciled_unique_owner
+EU,Hungary,匈牙利,HUN,HYD,1,0,0.0,0,0.0,0,0.0,0,0.0,1,1.0,Clean Hydrogen Partnership H2-Stations map=1 (100.00%),reconciled_unique_owner
+EU,Ireland,爱尔兰,IRL,PTR,5321,1881,0.35350498,1681,0.31591806,0,0.0,1759,0.33057696,0,0.0,,reconciled_unique_owner
+EU,Ireland,爱尔兰,IRL,EV,4150,169,0.04072289,1256,0.3026506,2463,0.59349398,262,0.06313253,0,0.0,,reconciled_unique_owner
+EU,Ireland,爱尔兰,IRL,CNG,3,0,0.0,3,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+EU,Ireland,爱尔兰,IRL,HYD,1,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+EU,Italy,意大利,ITA,PTR,99403,26030,0.26186332,22692,0.22828285,0,0.0,29125,0.29299921,21556,0.21685462,Italy MIMIT active fuel stations=21556 (21.69%),reconciled_unique_owner
+EU,Italy,意大利,ITA,EV,24638,3238,0.13142301,10211,0.41444111,10528,0.42730741,661,0.02682848,0,0.0,,reconciled_unique_owner
+EU,Italy,意大利,ITA,CNG,1347,0,0.0,1347,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+EU,Italy,意大利,ITA,HYD,8,0,0.0,7,0.875,0,0.0,0,0.0,1,0.125,Clean Hydrogen Partnership H2-Stations map=1 (12.50%),reconciled_unique_owner
+EU,Lithuania,立陶宛,LTU,PTR,1886,588,0.31177094,770,0.40827147,0,0.0,528,0.27995758,0,0.0,,reconciled_unique_owner
+EU,Lithuania,立陶宛,LTU,EV,2777,33,0.01188333,478,0.1721282,1870,0.67338855,373,0.13431761,23,0.00828232,Lithuania public OCPI locations=23 (0.83%),reconciled_unique_owner
+EU,Lithuania,立陶宛,LTU,CNG,11,0,0.0,11,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+EU,Lithuania,立陶宛,LTU,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+EU,Luxembourg,卢森堡,LUX,PTR,918,393,0.42810458,248,0.27015251,0,0.0,277,0.30174292,0,0.0,,reconciled_unique_owner
+EU,Luxembourg,卢森堡,LUX,EV,1008,26,0.02579365,561,0.55654762,87,0.08630952,150,0.14880952,184,0.18253968,Luxembourg public EV DATEX dataset=184 (18.25%),reconciled_unique_owner
+EU,Luxembourg,卢森堡,LUX,CNG,2,0,0.0,2,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+EU,Luxembourg,卢森堡,LUX,HYD,1,0,0.0,0,0.0,0,0.0,0,0.0,1,1.0,Clean Hydrogen Partnership H2-Stations map=1 (100.00%),reconciled_unique_owner
+EU,Latvia,拉脱维亚,LVA,PTR,2176,1165,0.53538603,598,0.27481618,0,0.0,413,0.18979779,0,0.0,,reconciled_unique_owner
+EU,Latvia,拉脱维亚,LVA,EV,1315,63,0.04790875,425,0.32319392,95,0.07224335,125,0.09505703,607,0.46159696,Latvia NAP DATEX EV locations=607 (46.16%),reconciled_unique_owner
+EU,Latvia,拉脱维亚,LVA,CNG,6,0,0.0,6,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+EU,Latvia,拉脱维亚,LVA,HYD,1,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+EU,Malta,马耳他,MLT,PTR,159,56,0.35220126,78,0.49056604,0,0.0,25,0.1572327,0,0.0,,reconciled_unique_owner
+EU,Malta,马耳他,MLT,EV,113,0,0.0,59,0.52212389,54,0.47787611,0,0.0,0,0.0,,reconciled_unique_owner
+EU,Malta,马耳他,MLT,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+EU,Malta,马耳他,MLT,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+EU,Netherlands,荷兰,NLD,PTR,16103,7144,0.44364404,4040,0.25088493,0,0.0,4919,0.30547103,0,0.0,,reconciled_unique_owner
+EU,Netherlands,荷兰,NLD,EV,110221,12277,0.11138531,22981,0.20849929,8058,0.07310767,1910,0.01732882,64995,0.58967892,Netherlands DAFNE OCPI feed=64995 (58.97%),reconciled_unique_owner
+EU,Netherlands,荷兰,NLD,CNG,56,0,0.0,56,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+EU,Netherlands,荷兰,NLD,HYD,42,0,0.0,18,0.42857143,0,0.0,0,0.0,24,0.57142857,Clean Hydrogen Partnership H2-Stations map=24 (57.14%),reconciled_unique_owner
+EU,Poland,波兰,POL,PTR,35577,11123,0.31264581,8705,0.24468055,0,0.0,15749,0.44267364,0,0.0,,reconciled_unique_owner
+EU,Poland,波兰,POL,EV,11580,253,0.02184801,3421,0.29542314,472,0.04075993,1777,0.15345423,5657,0.48851468,Poland EIPA public register=5657 (48.85%),reconciled_unique_owner
+EU,Poland,波兰,POL,CNG,95,0,0.0,33,0.34736842,0,0.0,0,0.0,62,0.65263158,Poland EIPA public register=62 (65.26%),reconciled_unique_owner
+EU,Poland,波兰,POL,HYD,33,0,0.0,9,0.27272727,0,0.0,0,0.0,24,0.72727273,Clean Hydrogen Partnership H2-Stations map=12 (36.36%); Poland EIPA public register=12 (36.36%),reconciled_unique_owner
+EU,Portugal,葡萄牙,PRT,PTR,11061,4112,0.37175662,3492,0.31570382,0,0.0,3457,0.31253955,0,0.0,,reconciled_unique_owner
+EU,Portugal,葡萄牙,PRT,EV,15301,245,0.01601203,11601,0.75818574,3180,0.20782955,275,0.01797268,0,0.0,,reconciled_unique_owner
+EU,Portugal,葡萄牙,PRT,CNG,14,0,0.0,14,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+EU,Portugal,葡萄牙,PRT,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+EU,Romania,罗马尼亚,ROU,PTR,8554,2134,0.24947393,2936,0.34323124,0,0.0,3336,0.38999299,148,0.01730185,Romania PretCarburant public sample=148 (1.73%),reconciled_unique_owner
+EU,Romania,罗马尼亚,ROU,EV,1901,91,0.04786954,726,0.38190426,763,0.4013677,321,0.1688585,0,0.0,,reconciled_unique_owner
+EU,Romania,罗马尼亚,ROU,CNG,6,0,0.0,6,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+EU,Romania,罗马尼亚,ROU,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+EU,Slovakia,斯洛伐克,SVK,PTR,3260,991,0.30398773,1101,0.33773006,0,0.0,1168,0.35828221,0,0.0,,reconciled_unique_owner
+EU,Slovakia,斯洛伐克,SVK,EV,1816,40,0.02202643,1129,0.62169604,254,0.13986784,386,0.21255507,7,0.00385463,Slovakia ZSE DriveX station list=7 (0.39%),reconciled_unique_owner
+EU,Slovakia,斯洛伐克,SVK,CNG,14,0,0.0,14,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+EU,Slovakia,斯洛伐克,SVK,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+EU,Slovenia,斯洛文尼亚,SVN,PTR,1973,638,0.32336543,581,0.29447542,0,0.0,754,0.38215915,0,0.0,,reconciled_unique_owner
+EU,Slovenia,斯洛文尼亚,SVN,EV,737,22,0.02985075,501,0.6797829,208,0.28222524,6,0.00814111,0,0.0,,reconciled_unique_owner
+EU,Slovenia,斯洛文尼亚,SVN,CNG,8,0,0.0,8,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+EU,Slovenia,斯洛文尼亚,SVN,HYD,1,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+EU,Sweden,瑞典,SWE,PTR,12115,5186,0.42806438,3288,0.27139909,0,0.0,3641,0.30053652,0,0.0,,reconciled_unique_owner
+EU,Sweden,瑞典,SWE,EV,17026,681,0.03999765,3750,0.22025138,3734,0.21931164,1158,0.06801363,7703,0.4524257,NOBIL national charging database v3=7703 (45.24%),reconciled_unique_owner
+EU,Sweden,瑞典,SWE,CNG,216,0,0.0,216,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+EU,Sweden,瑞典,SWE,HYD,15,0,0.0,7,0.46666667,0,0.0,0,0.0,8,0.53333333,Clean Hydrogen Partnership H2-Stations map=8 (53.33%),reconciled_unique_owner
+Korea_Japan,Japan,日本,JPN,PTR,55506,30944,0.55748928,0,0.0,0,0.0,0,0.0,24562,0.44251072,Japan Google Places petrol acquisition=24562 (44.25%),reconciled_unique_owner
+Korea_Japan,Japan,日本,JPN,EV,29650,15324,0.51682968,0,0.0,0,0.0,0,0.0,14326,0.48317032,e-Mobility Power charging map=14326 (48.32%),reconciled_unique_owner
+Korea_Japan,Japan,日本,JPN,CNG,92,0,0.0,0,0.0,0,0.0,0,0.0,92,1.0,Japan NGVJ CNG station list=92 (100.00%),reconciled_unique_owner
+Korea_Japan,Japan,日本,JPN,HYD,148,0,0.0,0,0.0,0,0.0,0,0.0,148,1.0,Japan FCCJ hydrogen station list=148 (100.00%),reconciled_unique_owner
+Korea_Japan,South Korea,韩国,KOR,PTR,18751,8877,0.47341475,0,0.0,0,0.0,0,0.0,9874,0.52658525,Korea data.go.kr petrol dataset=9874 (52.66%),reconciled_unique_owner
+Korea_Japan,South Korea,韩国,KOR,EV,99209,653,0.00658206,0,0.0,0,0.0,0,0.0,98556,0.99341794,Korea data.go.kr EV dataset=98556 (99.34%),reconciled_unique_owner
+Korea_Japan,South Korea,韩国,KOR,CNG,191,0,0.0,0,0.0,0,0.0,0,0.0,191,1.0,Korea data.go.kr CNG dataset=191 (100.00%),reconciled_unique_owner
+Korea_Japan,South Korea,韩国,KOR,HYD,273,0,0.0,0,0.0,0,0.0,0,0.0,273,1.0,Korea data.go.kr hydrogen dataset=273 (100.00%),reconciled_unique_owner
+Latin_America,Argentina,阿根廷,ARG,PTR,6994,4052,0.57935373,0,0.0,0,0.0,2942,0.42064627,0,0.0,,reconciled_unique_owner
+Latin_America,Argentina,阿根廷,ARG,EV,329,247,0.75075988,0,0.0,77,0.23404255,5,0.01519757,0,0.0,,reconciled_unique_owner
+Latin_America,Argentina,阿根廷,ARG,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Argentina,阿根廷,ARG,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Antigua and Barbuda,安提瓜和巴布达,ATG,PTR,35,32,0.91428571,0,0.0,0,0.0,3,0.08571429,0,0.0,,reconciled_unique_owner
+Latin_America,Antigua and Barbuda,安提瓜和巴布达,ATG,EV,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Antigua and Barbuda,安提瓜和巴布达,ATG,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Antigua and Barbuda,安提瓜和巴布达,ATG,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Bahamas,巴哈马,BHS,PTR,145,112,0.77241379,0,0.0,0,0.0,33,0.22758621,0,0.0,,reconciled_unique_owner
+Latin_America,Bahamas,巴哈马,BHS,EV,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Bahamas,巴哈马,BHS,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Bahamas,巴哈马,BHS,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Belize,伯利兹,BLZ,PTR,75,34,0.45333333,0,0.0,0,0.0,41,0.54666667,0,0.0,,reconciled_unique_owner
+Latin_America,Belize,伯利兹,BLZ,EV,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Belize,伯利兹,BLZ,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Belize,伯利兹,BLZ,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Bolivia,玻利维亚,BOL,PTR,364,287,0.78846154,0,0.0,0,0.0,77,0.21153846,0,0.0,,reconciled_unique_owner
+Latin_America,Bolivia,玻利维亚,BOL,EV,83,83,1.0,0,0.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Latin_America,Bolivia,玻利维亚,BOL,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Bolivia,玻利维亚,BOL,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Brazil,巴西,BRA,PTR,141197,43077,0.30508439,0,0.0,0,0.0,54182,0.38373337,43938,0.31118225,ANP API=43922 (31.11%); ANP CSV=16 (0.01%),reconciled_unique_owner
+Latin_America,Brazil,巴西,BRA,EV,2817,1231,0.43698971,0,0.0,1573,0.55839546,13,0.00461484,0,0.0,,reconciled_unique_owner
+Latin_America,Brazil,巴西,BRA,CNG,9334,0,0.0,0,0.0,0,0.0,0,0.0,9334,1.0,ANP API=9334 (100.00%),reconciled_unique_owner
+Latin_America,Brazil,巴西,BRA,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Barbados,巴巴多斯,BRB,PTR,133,105,0.78947368,0,0.0,0,0.0,28,0.21052632,0,0.0,,reconciled_unique_owner
+Latin_America,Barbados,巴巴多斯,BRB,EV,1,0,0.0,0,0.0,1,1.0,0,0.0,0,0.0,,reconciled_unique_owner
+Latin_America,Barbados,巴巴多斯,BRB,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Barbados,巴巴多斯,BRB,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Chile,智利,CHL,PTR,5286,3858,0.72985244,0,0.0,0,0.0,1428,0.27014756,0,0.0,,reconciled_unique_owner
+Latin_America,Chile,智利,CHL,EV,1166,438,0.37564322,0,0.0,185,0.15866209,1,0.00085763,542,0.46483705,EcoCarga=542 (46.48%),reconciled_unique_owner
+Latin_America,Chile,智利,CHL,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Chile,智利,CHL,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Colombia,哥伦比亚,COL,PTR,3910,2449,0.62634271,0,0.0,0,0.0,1461,0.37365729,0,0.0,,reconciled_unique_owner
+Latin_America,Colombia,哥伦比亚,COL,EV,607,472,0.77759473,0,0.0,112,0.184514,0,0.0,23,0.03789127,datos.gov.co=23 (3.79%),reconciled_unique_owner
+Latin_America,Colombia,哥伦比亚,COL,CNG,12,0,0.0,0,0.0,0,0.0,0,0.0,12,1.0,datos.gov.co=12 (100.00%),reconciled_unique_owner
+Latin_America,Colombia,哥伦比亚,COL,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Costa Rica,哥斯达黎加,CRI,PTR,1091,907,0.83134739,0,0.0,0,0.0,184,0.16865261,0,0.0,,reconciled_unique_owner
+Latin_America,Costa Rica,哥斯达黎加,CRI,EV,540,365,0.67592593,0,0.0,175,0.32407407,0,0.0,0,0.0,,reconciled_unique_owner
+Latin_America,Costa Rica,哥斯达黎加,CRI,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Costa Rica,哥斯达黎加,CRI,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Cuba,古巴,CUB,PTR,19,16,0.84210526,0,0.0,0,0.0,3,0.15789474,0,0.0,,reconciled_unique_owner
+Latin_America,Cuba,古巴,CUB,EV,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Cuba,古巴,CUB,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Cuba,古巴,CUB,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Dominica,多米尼克,DMA,PTR,18,16,0.88888889,0,0.0,0,0.0,2,0.11111111,0,0.0,,reconciled_unique_owner
+Latin_America,Dominica,多米尼克,DMA,EV,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Dominica,多米尼克,DMA,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Dominica,多米尼克,DMA,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Dominican Republic,多米尼加共和国,DOM,PTR,1933,1287,0.66580445,0,0.0,0,0.0,646,0.33419555,0,0.0,,reconciled_unique_owner
+Latin_America,Dominican Republic,多米尼加共和国,DOM,EV,541,174,0.32162662,0,0.0,367,0.67837338,0,0.0,0,0.0,,reconciled_unique_owner
+Latin_America,Dominican Republic,多米尼加共和国,DOM,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Dominican Republic,多米尼加共和国,DOM,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Ecuador,厄瓜多尔,ECU,PTR,1037,740,0.71359691,0,0.0,0,0.0,297,0.28640309,0,0.0,,reconciled_unique_owner
+Latin_America,Ecuador,厄瓜多尔,ECU,EV,199,156,0.7839196,0,0.0,43,0.2160804,0,0.0,0,0.0,,reconciled_unique_owner
+Latin_America,Ecuador,厄瓜多尔,ECU,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Ecuador,厄瓜多尔,ECU,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Grenada,格林纳达,GRD,PTR,13,5,0.38461538,0,0.0,0,0.0,8,0.61538462,0,0.0,,reconciled_unique_owner
+Latin_America,Grenada,格林纳达,GRD,EV,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Grenada,格林纳达,GRD,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Grenada,格林纳达,GRD,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Guatemala,危地马拉,GTM,PTR,1418,760,0.53596615,0,0.0,0,0.0,658,0.46403385,0,0.0,,reconciled_unique_owner
+Latin_America,Guatemala,危地马拉,GTM,EV,116,110,0.94827586,0,0.0,6,0.05172414,0,0.0,0,0.0,,reconciled_unique_owner
+Latin_America,Guatemala,危地马拉,GTM,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Guatemala,危地马拉,GTM,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Guyana,圭亚那,GUY,PTR,29,14,0.48275862,0,0.0,0,0.0,15,0.51724138,0,0.0,,reconciled_unique_owner
+Latin_America,Guyana,圭亚那,GUY,EV,2,2,1.0,0,0.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Latin_America,Guyana,圭亚那,GUY,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Guyana,圭亚那,GUY,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Honduras,洪都拉斯,HND,PTR,682,480,0.70381232,0,0.0,0,0.0,202,0.29618768,0,0.0,,reconciled_unique_owner
+Latin_America,Honduras,洪都拉斯,HND,EV,97,97,1.0,0,0.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Latin_America,Honduras,洪都拉斯,HND,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Honduras,洪都拉斯,HND,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Haiti,海地,HTI,PTR,106,97,0.91509434,0,0.0,0,0.0,9,0.08490566,0,0.0,,reconciled_unique_owner
+Latin_America,Haiti,海地,HTI,EV,3,3,1.0,0,0.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Latin_America,Haiti,海地,HTI,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Haiti,海地,HTI,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Jamaica,牙买加,JAM,PTR,445,281,0.63146067,0,0.0,0,0.0,164,0.36853933,0,0.0,,reconciled_unique_owner
+Latin_America,Jamaica,牙买加,JAM,EV,38,1,0.02631579,0,0.0,37,0.97368421,0,0.0,0,0.0,,reconciled_unique_owner
+Latin_America,Jamaica,牙买加,JAM,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Jamaica,牙买加,JAM,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Saint Kitts and Nevis,圣基茨和尼维斯,KNA,PTR,14,6,0.42857143,0,0.0,0,0.0,8,0.57142857,0,0.0,,reconciled_unique_owner
+Latin_America,Saint Kitts and Nevis,圣基茨和尼维斯,KNA,EV,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Saint Kitts and Nevis,圣基茨和尼维斯,KNA,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Saint Kitts and Nevis,圣基茨和尼维斯,KNA,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Saint Lucia,圣卢西亚,LCA,PTR,38,24,0.63157895,0,0.0,0,0.0,14,0.36842105,0,0.0,,reconciled_unique_owner
+Latin_America,Saint Lucia,圣卢西亚,LCA,EV,1,0,0.0,0,0.0,1,1.0,0,0.0,0,0.0,,reconciled_unique_owner
+Latin_America,Saint Lucia,圣卢西亚,LCA,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Saint Lucia,圣卢西亚,LCA,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Mexico,墨西哥,MEX,PTR,35370,24235,0.68518519,0,0.0,0,0.0,11135,0.31481481,0,0.0,,reconciled_unique_owner
+Latin_America,Mexico,墨西哥,MEX,EV,6501,5888,0.90570681,0,0.0,609,0.0936779,4,0.00061529,0,0.0,,reconciled_unique_owner
+Latin_America,Mexico,墨西哥,MEX,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Mexico,墨西哥,MEX,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Nicaragua,尼加拉瓜,NIC,PTR,354,267,0.75423729,0,0.0,0,0.0,87,0.24576271,0,0.0,,reconciled_unique_owner
+Latin_America,Nicaragua,尼加拉瓜,NIC,EV,55,55,1.0,0,0.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Latin_America,Nicaragua,尼加拉瓜,NIC,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Nicaragua,尼加拉瓜,NIC,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Panama,巴拿马,PAN,PTR,630,563,0.89365079,0,0.0,0,0.0,67,0.10634921,0,0.0,,reconciled_unique_owner
+Latin_America,Panama,巴拿马,PAN,EV,157,102,0.64968153,0,0.0,55,0.35031847,0,0.0,0,0.0,,reconciled_unique_owner
+Latin_America,Panama,巴拿马,PAN,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Panama,巴拿马,PAN,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Peru,秘鲁,PER,PTR,3067,1929,0.62895337,0,0.0,0,0.0,1138,0.37104663,0,0.0,,reconciled_unique_owner
+Latin_America,Peru,秘鲁,PER,EV,286,277,0.96853147,0,0.0,9,0.03146853,0,0.0,0,0.0,,reconciled_unique_owner
+Latin_America,Peru,秘鲁,PER,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Peru,秘鲁,PER,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Paraguay,巴拉圭,PRY,PTR,5783,1981,0.34255577,0,0.0,0,0.0,863,0.1492305,2939,0.50821373,MIC 地图=2939 (50.82%),reconciled_unique_owner
+Latin_America,Paraguay,巴拉圭,PRY,EV,702,648,0.92307692,0,0.0,54,0.07692308,0,0.0,0,0.0,,reconciled_unique_owner
+Latin_America,Paraguay,巴拉圭,PRY,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Paraguay,巴拉圭,PRY,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,El Salvador,萨尔瓦多,SLV,PTR,1040,784,0.75384615,0,0.0,0,0.0,256,0.24615385,0,0.0,,reconciled_unique_owner
+Latin_America,El Salvador,萨尔瓦多,SLV,EV,133,129,0.96992481,0,0.0,4,0.03007519,0,0.0,0,0.0,,reconciled_unique_owner
+Latin_America,El Salvador,萨尔瓦多,SLV,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,El Salvador,萨尔瓦多,SLV,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Suriname,苏里南,SUR,PTR,96,37,0.38541667,0,0.0,0,0.0,59,0.61458333,0,0.0,,reconciled_unique_owner
+Latin_America,Suriname,苏里南,SUR,EV,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Suriname,苏里南,SUR,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Suriname,苏里南,SUR,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Trinidad and Tobago,特立尼达和多巴哥,TTO,PTR,242,203,0.83884298,0,0.0,0,0.0,32,0.1322314,7,0.02892562,NPMC=7 (2.89%),reconciled_unique_owner
+Latin_America,Trinidad and Tobago,特立尼达和多巴哥,TTO,EV,4,1,0.25,0,0.0,3,0.75,0,0.0,0,0.0,,reconciled_unique_owner
+Latin_America,Trinidad and Tobago,特立尼达和多巴哥,TTO,CNG,11,0,0.0,0,0.0,0,0.0,0,0.0,11,1.0,NPMC=11 (100.00%),reconciled_unique_owner
+Latin_America,Trinidad and Tobago,特立尼达和多巴哥,TTO,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Uruguay,乌拉圭,URY,PTR,572,339,0.59265734,0,0.0,0,0.0,233,0.40734266,0,0.0,,reconciled_unique_owner
+Latin_America,Uruguay,乌拉圭,URY,EV,370,40,0.10810811,0,0.0,187,0.50540541,0,0.0,143,0.38648649,UTE 公共充电网络=143 (38.65%),reconciled_unique_owner
+Latin_America,Uruguay,乌拉圭,URY,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Uruguay,乌拉圭,URY,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Saint Vincent and the Grenadines,圣文森特和格林纳丁斯,VCT,PTR,19,15,0.78947368,0,0.0,0,0.0,4,0.21052632,0,0.0,,reconciled_unique_owner
+Latin_America,Saint Vincent and the Grenadines,圣文森特和格林纳丁斯,VCT,EV,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Saint Vincent and the Grenadines,圣文森特和格林纳丁斯,VCT,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Saint Vincent and the Grenadines,圣文森特和格林纳丁斯,VCT,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Venezuela,委内瑞拉,VEN,PTR,1458,1333,0.91426612,0,0.0,0,0.0,125,0.08573388,0,0.0,,reconciled_unique_owner
+Latin_America,Venezuela,委内瑞拉,VEN,EV,345,345,1.0,0,0.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Latin_America,Venezuela,委内瑞拉,VEN,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Latin_America,Venezuela,委内瑞拉,VEN,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,United Arab Emirates,阿拉伯联合酋长国,ARE,PTR,2556,1371,0.53638498,642,0.25117371,0,0.0,0,0.0,543,0.21244131,ADNOC station finder=543 (21.24%),reconciled_unique_owner
+MiddleEast_NorthAfrica,United Arab Emirates,阿拉伯联合酋长国,ARE,EV,1043,646,0.61936721,66,0.063279,0,0.0,0,0.0,331,0.31735379,ADNOC station finder=49 (4.70%); Chargemap=132 (12.66%); Electromaps=150 (14.38%),reconciled_unique_owner
+MiddleEast_NorthAfrica,United Arab Emirates,阿拉伯联合酋长国,ARE,CNG,38,0,0.0,3,0.07894737,0,0.0,0,0.0,35,0.92105263,ADNOC station finder=35 (92.11%),reconciled_unique_owner
+MiddleEast_NorthAfrica,United Arab Emirates,阿拉伯联合酋长国,ARE,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,Bahrain,巴林,BHR,PTR,217,147,0.67741935,51,0.23502304,0,0.0,0,0.0,19,0.0875576,Bapco Tazweed manual station list=19 (8.76%),reconciled_unique_owner
+MiddleEast_NorthAfrica,Bahrain,巴林,BHR,EV,8,4,0.5,0,0.0,0,0.0,0,0.0,4,0.5,Chargemap=1 (12.50%); Electromaps=3 (37.50%),reconciled_unique_owner
+MiddleEast_NorthAfrica,Bahrain,巴林,BHR,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,Bahrain,巴林,BHR,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,Algeria,阿尔及利亚,DZA,PTR,2216,52,0.0234657,2164,0.9765343,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+MiddleEast_NorthAfrica,Algeria,阿尔及利亚,DZA,EV,68,2,0.02941176,12,0.17647059,0,0.0,0,0.0,54,0.79411765,Chargemap=48 (70.59%); Electromaps=6 (8.82%),reconciled_unique_owner
+MiddleEast_NorthAfrica,Algeria,阿尔及利亚,DZA,CNG,2,0,0.0,2,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+MiddleEast_NorthAfrica,Algeria,阿尔及利亚,DZA,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,Egypt,埃及,EGY,PTR,1703,939,0.55137992,764,0.44862008,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+MiddleEast_NorthAfrica,Egypt,埃及,EGY,EV,77,14,0.18181818,9,0.11688312,0,0.0,0,0.0,54,0.7012987,Chargemap=2 (2.60%); Electromaps=52 (67.53%),reconciled_unique_owner
+MiddleEast_NorthAfrica,Egypt,埃及,EGY,CNG,6,0,0.0,6,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+MiddleEast_NorthAfrica,Egypt,埃及,EGY,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,Western Sahara,西撒哈拉,ESH,PTR,5,1,0.2,4,0.8,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+MiddleEast_NorthAfrica,Western Sahara,西撒哈拉,ESH,EV,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,Western Sahara,西撒哈拉,ESH,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,Western Sahara,西撒哈拉,ESH,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,Iran,伊朗,IRN,PTR,7945,2270,0.28571429,5675,0.71428571,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+MiddleEast_NorthAfrica,Iran,伊朗,IRN,EV,206,156,0.75728155,34,0.16504854,0,0.0,0,0.0,16,0.0776699,Chargemap=6 (2.91%); Electromaps=10 (4.85%),reconciled_unique_owner
+MiddleEast_NorthAfrica,Iran,伊朗,IRN,CNG,934,0,0.0,934,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+MiddleEast_NorthAfrica,Iran,伊朗,IRN,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,Iraq,伊拉克,IRQ,PTR,2715,184,0.06777164,2531,0.93222836,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+MiddleEast_NorthAfrica,Iraq,伊拉克,IRQ,EV,34,1,0.02941176,27,0.79411765,0,0.0,0,0.0,6,0.17647059,Electromaps=6 (17.65%),reconciled_unique_owner
+MiddleEast_NorthAfrica,Iraq,伊拉克,IRQ,CNG,3,0,0.0,3,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+MiddleEast_NorthAfrica,Iraq,伊拉克,IRQ,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,Israel,以色列,ISR,PTR,3047,1083,0.35543157,749,0.24581556,0,0.0,0,0.0,1215,0.39875287,Israel government petrol dataset=1215 (39.88%),reconciled_unique_owner
+MiddleEast_NorthAfrica,Israel,以色列,ISR,EV,2358,27,0.01145038,125,0.05301103,0,0.0,0,0.0,2206,0.93553859,Chargemap=95 (4.03%); Electromaps=17 (0.72%); Israel government EV dataset=2094 (88.80%),reconciled_unique_owner
+MiddleEast_NorthAfrica,Israel,以色列,ISR,CNG,1,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+MiddleEast_NorthAfrica,Israel,以色列,ISR,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,Jordan,约旦,JOR,PTR,739,236,0.31935047,416,0.56292287,0,0.0,0,0.0,87,0.11772666,Manaseer EV charger list=87 (11.77%),reconciled_unique_owner
+MiddleEast_NorthAfrica,Jordan,约旦,JOR,EV,104,7,0.06730769,15,0.14423077,0,0.0,0,0.0,82,0.78846154,Chargemap=38 (36.54%); Electromaps=44 (42.31%),reconciled_unique_owner
+MiddleEast_NorthAfrica,Jordan,约旦,JOR,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,Jordan,约旦,JOR,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,Kuwait,科威特,KWT,PTR,935,747,0.79893048,149,0.15935829,0,0.0,0,0.0,39,0.04171123,Oula service stations=39 (4.17%),reconciled_unique_owner
+MiddleEast_NorthAfrica,Kuwait,科威特,KWT,EV,56,36,0.64285714,3,0.05357143,0,0.0,0,0.0,17,0.30357143,Chargemap=2 (3.57%); Electromaps=15 (26.79%),reconciled_unique_owner
+MiddleEast_NorthAfrica,Kuwait,科威特,KWT,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,Kuwait,科威特,KWT,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,Lebanon,黎巴嫩,LBN,PTR,1537,439,0.28562134,1098,0.71437866,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+MiddleEast_NorthAfrica,Lebanon,黎巴嫩,LBN,EV,33,6,0.18181818,2,0.06060606,0,0.0,0,0.0,25,0.75757576,Chargemap=17 (51.52%); Electromaps=8 (24.24%),reconciled_unique_owner
+MiddleEast_NorthAfrica,Lebanon,黎巴嫩,LBN,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,Lebanon,黎巴嫩,LBN,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,Libya,利比亚,LBY,PTR,1342,52,0.03874814,1280,0.9538003,0,0.0,0,0.0,10,0.00745156,Libya Oil stations=10 (0.75%),reconciled_unique_owner
+MiddleEast_NorthAfrica,Libya,利比亚,LBY,EV,32,1,0.03125,22,0.6875,0,0.0,0,0.0,9,0.28125,Electromaps=9 (28.12%),reconciled_unique_owner
+MiddleEast_NorthAfrica,Libya,利比亚,LBY,CNG,1,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+MiddleEast_NorthAfrica,Libya,利比亚,LBY,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,Morocco,摩洛哥,MAR,PTR,963,705,0.73208723,258,0.26791277,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+MiddleEast_NorthAfrica,Morocco,摩洛哥,MAR,EV,264,18,0.06818182,2,0.00757576,0,0.0,0,0.0,244,0.92424242,Chargemap=161 (60.98%); Electromaps=83 (31.44%),reconciled_unique_owner
+MiddleEast_NorthAfrica,Morocco,摩洛哥,MAR,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,Morocco,摩洛哥,MAR,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,Oman,阿曼,OMN,PTR,1291,693,0.53679318,598,0.46320682,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+MiddleEast_NorthAfrica,Oman,阿曼,OMN,EV,31,8,0.25806452,10,0.32258065,0,0.0,0,0.0,13,0.41935484,Electromaps=13 (41.94%),reconciled_unique_owner
+MiddleEast_NorthAfrica,Oman,阿曼,OMN,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,Oman,阿曼,OMN,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,Palestine,巴勒斯坦,PSE,PTR,430,27,0.0627907,403,0.9372093,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+MiddleEast_NorthAfrica,Palestine,巴勒斯坦,PSE,EV,10,0,0.0,10,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+MiddleEast_NorthAfrica,Palestine,巴勒斯坦,PSE,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,Palestine,巴勒斯坦,PSE,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,Qatar,卡塔尔,QAT,PTR,560,250,0.44642857,176,0.31428571,0,0.0,0,0.0,134,0.23928571,WOQOD map=134 (23.93%),reconciled_unique_owner
+MiddleEast_NorthAfrica,Qatar,卡塔尔,QAT,EV,26,3,0.11538462,5,0.19230769,0,0.0,0,0.0,18,0.69230769,Chargemap=3 (11.54%); Electromaps=15 (57.69%),reconciled_unique_owner
+MiddleEast_NorthAfrica,Qatar,卡塔尔,QAT,CNG,1,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+MiddleEast_NorthAfrica,Qatar,卡塔尔,QAT,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,Saudi Arabia,沙特阿拉伯,SAU,PTR,9479,4957,0.52294546,4495,0.47420614,0,0.0,0,0.0,27,0.0028484,Aramco station locator=27 (0.28%),reconciled_unique_owner
+MiddleEast_NorthAfrica,Saudi Arabia,沙特阿拉伯,SAU,EV,325,136,0.41846154,111,0.34153846,0,0.0,0,0.0,78,0.24,Chargemap=8 (2.46%); Electromaps=38 (11.69%); Saudi EVIQ locations=32 (9.85%),reconciled_unique_owner
+MiddleEast_NorthAfrica,Saudi Arabia,沙特阿拉伯,SAU,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,Saudi Arabia,沙特阿拉伯,SAU,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,Syria,叙利亚,SYR,PTR,763,30,0.03931848,733,0.96068152,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+MiddleEast_NorthAfrica,Syria,叙利亚,SYR,EV,8,0,0.0,7,0.875,0,0.0,0,0.0,1,0.125,Electromaps=1 (12.50%),reconciled_unique_owner
+MiddleEast_NorthAfrica,Syria,叙利亚,SYR,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,Syria,叙利亚,SYR,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,Tunisia,突尼斯,TUN,PTR,627,611,0.97448166,16,0.02551834,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+MiddleEast_NorthAfrica,Tunisia,突尼斯,TUN,EV,136,15,0.11029412,0,0.0,0,0.0,0,0.0,121,0.88970588,Chargemap=101 (74.26%); Electromaps=20 (14.71%),reconciled_unique_owner
+MiddleEast_NorthAfrica,Tunisia,突尼斯,TUN,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,Tunisia,突尼斯,TUN,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,Turkey,土耳其,TUR,PTR,36145,24116,0.66720155,12029,0.33279845,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+MiddleEast_NorthAfrica,Turkey,土耳其,TUR,EV,2569,1565,0.60918645,654,0.25457376,0,0.0,0,0.0,350,0.13623978,Chargemap=306 (11.91%); Electromaps=44 (1.71%),reconciled_unique_owner
+MiddleEast_NorthAfrica,Turkey,土耳其,TUR,CNG,3,0,0.0,3,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+MiddleEast_NorthAfrica,Turkey,土耳其,TUR,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+MiddleEast_NorthAfrica,Yemen,也门,YEM,PTR,1178,4,0.00339559,1174,0.99660441,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+MiddleEast_NorthAfrica,Yemen,也门,YEM,EV,20,0,0.0,18,0.9,0,0.0,0,0.0,2,0.1,Electromaps=2 (10.00%),reconciled_unique_owner
+MiddleEast_NorthAfrica,Yemen,也门,YEM,CNG,1,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+MiddleEast_NorthAfrica,Yemen,也门,YEM,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Non_EU_European_countries,Albania,阿尔巴尼亚,ALB,PTR,1348,139,0.10311573,1061,0.78709199,0,0.0,148,0.10979228,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Albania,阿尔巴尼亚,ALB,EV,95,4,0.04210526,76,0.8,15,0.15789474,0,0.0,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Albania,阿尔巴尼亚,ALB,CNG,1,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Albania,阿尔巴尼亚,ALB,HYD,2,0,0.0,2,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Andorra,安道尔,AND,PTR,206,58,0.2815534,61,0.2961165,0,0.0,40,0.19417476,47,0.22815534,Andorra IAPE fuel-price map=47 (22.82%),reconciled_unique_owner
+Non_EU_European_countries,Andorra,安道尔,AND,EV,118,2,0.01694915,10,0.08474576,106,0.89830508,0,0.0,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Andorra,安道尔,AND,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Non_EU_European_countries,Andorra,安道尔,AND,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Non_EU_European_countries,Armenia,亚美尼亚,ARM,PTR,987,102,0.10334347,840,0.85106383,0,0.0,16,0.01621074,29,0.02938197,Armenia public station spreadsheets=29 (2.94%),reconciled_unique_owner
+Non_EU_European_countries,Armenia,亚美尼亚,ARM,EV,140,2,0.01428571,132,0.94285714,6,0.04285714,0,0.0,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Armenia,亚美尼亚,ARM,CNG,281,0,0.0,281,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Armenia,亚美尼亚,ARM,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Non_EU_European_countries,Azerbaijan,阿塞拜疆,AZE,PTR,1126,206,0.18294849,798,0.70870337,0,0.0,122,0.10834813,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Azerbaijan,阿塞拜疆,AZE,EV,347,7,0.02017291,25,0.07204611,315,0.90778098,0,0.0,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Azerbaijan,阿塞拜疆,AZE,CNG,9,0,0.0,9,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Azerbaijan,阿塞拜疆,AZE,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Non_EU_European_countries,Bosnia and Herz.,波斯尼亚和黑塞哥维那,BIH,PTR,1922,387,0.20135276,1002,0.52133195,0,0.0,533,0.2773153,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Bosnia and Herz.,波斯尼亚和黑塞哥维那,BIH,EV,182,3,0.01648352,142,0.78021978,37,0.2032967,0,0.0,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Bosnia and Herz.,波斯尼亚和黑塞哥维那,BIH,CNG,4,0,0.0,4,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Bosnia and Herz.,波斯尼亚和黑塞哥维那,BIH,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Non_EU_European_countries,Switzerland,瑞士,CHE,PTR,11011,4084,0.37090183,3789,0.34411044,0,0.0,3138,0.28498774,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Switzerland,瑞士,CHE,EV,15907,876,0.05507009,4284,0.2693154,860,0.05406425,1300,0.08172503,8587,0.53982523,Switzerland BFE charging-station feed=8587 (53.98%),reconciled_unique_owner
+Non_EU_European_countries,Switzerland,瑞士,CHE,CNG,61,0,0.0,61,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Switzerland,瑞士,CHE,HYD,22,0,0.0,8,0.36363636,0,0.0,0,0.0,14,0.63636364,Clean Hydrogen Partnership H2-Stations map=14 (63.64%),reconciled_unique_owner
+Non_EU_European_countries,United Kingdom,英国,GBR,PTR,41478,17010,0.41009692,8404,0.20261343,0,0.0,9703,0.23393124,6361,0.15335841,United Kingdom Fuel Finder=6361 (15.34%),reconciled_unique_owner
+Non_EU_European_countries,United Kingdom,英国,GBR,EV,48392,2851,0.0589147,11327,0.23406761,27061,0.559204,6978,0.14419739,175,0.0036163,GRIDSERVE Open Data API=175 (0.36%),reconciled_unique_owner
+Non_EU_European_countries,United Kingdom,英国,GBR,CNG,2,0,0.0,2,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,United Kingdom,英国,GBR,HYD,11,0,0.0,5,0.45454545,0,0.0,0,0.0,6,0.54545455,Clean Hydrogen Partnership H2-Stations map=6 (54.55%),reconciled_unique_owner
+Non_EU_European_countries,Georgia,格鲁吉亚,GEO,PTR,1888,290,0.15360169,1410,0.74682203,0,0.0,188,0.09957627,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Georgia,格鲁吉亚,GEO,EV,281,1,0.00355872,200,0.71174377,80,0.28469751,0,0.0,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Georgia,格鲁吉亚,GEO,CNG,77,0,0.0,77,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Georgia,格鲁吉亚,GEO,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Non_EU_European_countries,Iceland,冰岛,ISL,PTR,844,326,0.38625592,261,0.30924171,0,0.0,257,0.30450237,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Iceland,冰岛,ISL,EV,1326,6,0.00452489,380,0.28657617,917,0.69155354,23,0.0173454,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Iceland,冰岛,ISL,CNG,5,0,0.0,5,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Iceland,冰岛,ISL,HYD,3,0,0.0,2,0.66666667,0,0.0,0,0.0,1,0.33333333,Clean Hydrogen Partnership H2-Stations map=1 (33.33%),reconciled_unique_owner
+Non_EU_European_countries,Liechtenstein,列支敦士登,LIE,PTR,34,15,0.44117647,11,0.32352941,0,0.0,8,0.23529412,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Liechtenstein,列支敦士登,LIE,EV,50,1,0.02,34,0.68,15,0.3,0,0.0,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Liechtenstein,列支敦士登,LIE,CNG,1,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Liechtenstein,列支敦士登,LIE,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Non_EU_European_countries,Monaco,摩纳哥,MCO,PTR,14,7,0.5,3,0.21428571,0,0.0,4,0.28571429,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Monaco,摩纳哥,MCO,EV,47,1,0.0212766,9,0.19148936,37,0.78723404,0,0.0,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Monaco,摩纳哥,MCO,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Non_EU_European_countries,Monaco,摩纳哥,MCO,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Non_EU_European_countries,North Macedonia,北马其顿,MKD,PTR,1062,447,0.42090395,363,0.34180791,0,0.0,252,0.23728814,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,North Macedonia,北马其顿,MKD,EV,115,15,0.13043478,34,0.29565217,13,0.11304348,0,0.0,53,0.46086957,North Macedonia EVN charger map=53 (46.09%),reconciled_unique_owner
+Non_EU_European_countries,North Macedonia,北马其顿,MKD,CNG,5,0,0.0,5,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,North Macedonia,北马其顿,MKD,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Non_EU_European_countries,Montenegro,黑山,MNE,PTR,375,126,0.336,122,0.32533333,0,0.0,127,0.33866667,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Montenegro,黑山,MNE,EV,52,5,0.09615385,15,0.28846154,32,0.61538462,0,0.0,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Montenegro,黑山,MNE,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Non_EU_European_countries,Montenegro,黑山,MNE,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Non_EU_European_countries,Norway,挪威,NOR,PTR,7029,2281,0.32451273,2254,0.3206715,0,0.0,2494,0.35481576,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Norway,挪威,NOR,EV,12170,254,0.02087099,3147,0.25858669,4238,0.34823336,1473,0.12103533,3058,0.25127362,NOBIL national charging database v3=3058 (25.13%),reconciled_unique_owner
+Non_EU_European_countries,Norway,挪威,NOR,CNG,25,0,0.0,25,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Norway,挪威,NOR,HYD,2,0,0.0,1,0.5,0,0.0,0,0.0,1,0.5,Clean Hydrogen Partnership H2-Stations map=1 (50.00%),reconciled_unique_owner
+Non_EU_European_countries,San Marino,圣马力诺,SMR,PTR,32,19,0.59375,5,0.15625,0,0.0,8,0.25,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,San Marino,圣马力诺,SMR,EV,41,1,0.02439024,0,0.0,25,0.6097561,0,0.0,15,0.36585366,San Marino sustainable-mobility e-way page=15 (36.59%),reconciled_unique_owner
+Non_EU_European_countries,San Marino,圣马力诺,SMR,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Non_EU_European_countries,San Marino,圣马力诺,SMR,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Non_EU_European_countries,Serbia,塞尔维亚,SRB,PTR,3195,942,0.29483568,1547,0.48419405,0,0.0,706,0.22097027,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Serbia,塞尔维亚,SRB,EV,242,14,0.05785124,115,0.47520661,113,0.46694215,0,0.0,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Serbia,塞尔维亚,SRB,CNG,55,0,0.0,55,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Serbia,塞尔维亚,SRB,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Non_EU_European_countries,Turkey,土耳其,TUR,PTR,45975,24071,0.52356716,12064,0.26240348,0,0.0,9840,0.21402936,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Turkey,土耳其,TUR,EV,4422,1564,0.35368611,762,0.17232022,2080,0.4703754,16,0.00361827,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Turkey,土耳其,TUR,CNG,4,0,0.0,4,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Turkey,土耳其,TUR,HYD,1,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Ukraine,乌克兰,UKR,PTR,14422,5053,0.35036749,7967,0.55241991,0,0.0,1402,0.09721259,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Ukraine,乌克兰,UKR,EV,1753,236,0.13462635,920,0.5248146,576,0.32857958,21,0.01197946,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Ukraine,乌克兰,UKR,CNG,252,0,0.0,252,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Non_EU_European_countries,Ukraine,乌克兰,UKR,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+South_Asia,Afghanistan,阿富汗,AFG,PTR,706,6,0.00849858,694,0.98300283,0,0.0,6,0.00849858,0,0.0,,reconciled_unique_owner
+South_Asia,Afghanistan,阿富汗,AFG,EV,2,0,0.0,2,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+South_Asia,Afghanistan,阿富汗,AFG,CNG,1,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+South_Asia,Afghanistan,阿富汗,AFG,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+South_Asia,Bangladesh,孟加拉国,BGD,PTR,3630,172,0.04738292,1878,0.51735537,0,0.0,243,0.06694215,1337,0.36831956,Jamuna Oil existing filling stations=746 (20.55%); Padma Oil dealer filling stations=591 (16.28%),reconciled_unique_owner
+South_Asia,Bangladesh,孟加拉国,BGD,EV,20,0,0.0,6,0.3,0,0.0,0,0.0,14,0.7,Crack Platoon public charging stations=14 (70.00%),reconciled_unique_owner
+South_Asia,Bangladesh,孟加拉国,BGD,CNG,448,0,0.0,22,0.04910714,0,0.0,0,0.0,426,0.95089286,RPGCL operated CNG filling stations=426 (95.09%),reconciled_unique_owner
+South_Asia,Bangladesh,孟加拉国,BGD,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+South_Asia,Bhutan,不丹,BTN,PTR,61,2,0.03278689,46,0.75409836,0,0.0,0,0.0,13,0.21311475,Bhutan STCB fuel locations=13 (21.31%),reconciled_unique_owner
+South_Asia,Bhutan,不丹,BTN,EV,15,0,0.0,15,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+South_Asia,Bhutan,不丹,BTN,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+South_Asia,Bhutan,不丹,BTN,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+South_Asia,India,印度,IND,PTR,83762,32616,0.38938898,18470,0.22050572,0,0.0,32547,0.38856522,129,0.00154008,Foursquare Places API=129 (0.15%),reconciled_unique_owner
+South_Asia,India,印度,IND,EV,3306,354,0.10707804,617,0.18663037,1797,0.54355717,362,0.10949788,176,0.05323654,Foursquare Places API=19 (0.57%); India e-AMRIT charging-station endpoint=157 (4.75%),reconciled_unique_owner
+South_Asia,India,印度,IND,CNG,237,0,0.0,237,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+South_Asia,India,印度,IND,HYD,2,0,0.0,2,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+South_Asia,Sri Lanka,斯里兰卡,LKA,PTR,2003,606,0.30254618,952,0.47528707,0,0.0,96,0.04792811,349,0.17423864,Ceypetco district dealer lists=349 (17.42%),reconciled_unique_owner
+South_Asia,Sri Lanka,斯里兰卡,LKA,EV,168,15,0.08928571,62,0.36904762,67,0.39880952,0,0.0,24,0.14285714,Sri Lanka PUCSL EV map=24 (14.29%),reconciled_unique_owner
+South_Asia,Sri Lanka,斯里兰卡,LKA,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+South_Asia,Sri Lanka,斯里兰卡,LKA,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+South_Asia,Maldives,马尔代夫,MDV,PTR,104,79,0.75961538,23,0.22115385,0,0.0,2,0.01923077,0,0.0,,reconciled_unique_owner
+South_Asia,Maldives,马尔代夫,MDV,EV,14,6,0.42857143,7,0.5,0,0.0,0,0.0,1,0.07142857,UNDP Vaadhoo community solar charging station=1 (7.14%),reconciled_unique_owner
+South_Asia,Maldives,马尔代夫,MDV,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+South_Asia,Maldives,马尔代夫,MDV,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+South_Asia,Nepal,尼泊尔,NPL,PTR,797,58,0.0727729,623,0.7816813,0,0.0,45,0.05646173,71,0.08908407,Nepal Oil Corporation dealer lists=71 (8.91%),reconciled_unique_owner
+South_Asia,Nepal,尼泊尔,NPL,EV,37,0,0.0,35,0.94594595,2,0.05405405,0,0.0,0,0.0,,reconciled_unique_owner
+South_Asia,Nepal,尼泊尔,NPL,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+South_Asia,Nepal,尼泊尔,NPL,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+South_Asia,Pakistan,巴基斯坦,PAK,PTR,6467,1436,0.22205041,3764,0.58203185,0,0.0,1265,0.19560847,2,0.00030926,Foursquare Places API=2 (0.03%),reconciled_unique_owner
+South_Asia,Pakistan,巴基斯坦,PAK,EV,87,10,0.11494253,11,0.12643678,66,0.75862069,0,0.0,0,0.0,,reconciled_unique_owner
+South_Asia,Pakistan,巴基斯坦,PAK,CNG,154,0,0.0,154,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+South_Asia,Pakistan,巴基斯坦,PAK,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southeast_Asia,Brunei,文莱,BRN,PTR,180,90,0.5,38,0.21111111,0,0.0,23,0.12777778,29,0.16111111,Brunei Shell Marketing=29 (16.11%),reconciled_unique_owner
+Southeast_Asia,Brunei,文莱,BRN,EV,1,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Southeast_Asia,Brunei,文莱,BRN,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southeast_Asia,Brunei,文莱,BRN,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southeast_Asia,Indonesia,印度尼西亚,IDN,PTR,27977,13886,0.49633628,5264,0.18815456,0,0.0,5160,0.18443722,3667,0.13107195,Pertamina Brightspace SPBU=3667 (13.11%),reconciled_unique_owner
+Southeast_Asia,Indonesia,印度尼西亚,IDN,EV,5531,446,0.08063641,133,0.02404628,2021,0.36539505,1,0.0001808,2930,0.52974146,Indonesia Peta SPKLU=2930 (52.97%),reconciled_unique_owner
+Southeast_Asia,Indonesia,印度尼西亚,IDN,CNG,7,0,0.0,7,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Southeast_Asia,Indonesia,印度尼西亚,IDN,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southeast_Asia,Cambodia,柬埔寨,KHM,PTR,2279,209,0.09170689,1645,0.72180781,0,0.0,383,0.16805616,42,0.01842914,TotalEnergies Cambodia 2021 station list=42 (1.84%),reconciled_unique_owner
+Southeast_Asia,Cambodia,柬埔寨,KHM,EV,173,1,0.00578035,8,0.04624277,22,0.12716763,0,0.0,142,0.82080925,Cambodia DataEF EV 2024=42 (24.28%); Cambodia DataEF EV 2025=100 (57.80%),reconciled_unique_owner
+Southeast_Asia,Cambodia,柬埔寨,KHM,CNG,1,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Southeast_Asia,Cambodia,柬埔寨,KHM,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southeast_Asia,Laos,老挝,LAO,PTR,1862,195,0.1047261,1495,0.80290011,0,0.0,77,0.04135338,95,0.05102041,Lao State Fuel=95 (5.10%),reconciled_unique_owner
+Southeast_Asia,Laos,老挝,LAO,EV,8,4,0.5,4,0.5,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Southeast_Asia,Laos,老挝,LAO,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southeast_Asia,Laos,老挝,LAO,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southeast_Asia,Myanmar,缅甸,MMR,PTR,1861,158,0.08490059,1503,0.80763031,0,0.0,137,0.07361634,63,0.03385277,Myanmar Max Energy=63 (3.39%),reconciled_unique_owner
+Southeast_Asia,Myanmar,缅甸,MMR,EV,22,1,0.04545455,17,0.77272727,2,0.09090909,0,0.0,2,0.09090909,AGAPE Love Bawgathiri charging station=1 (4.55%); SANDISOLAR Mayangone charging station=1 (4.55%),reconciled_unique_owner
+Southeast_Asia,Myanmar,缅甸,MMR,CNG,2,0,0.0,2,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Southeast_Asia,Myanmar,缅甸,MMR,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southeast_Asia,Malaysia,马来西亚,MYS,PTR,18625,8770,0.47087248,3817,0.2049396,0,0.0,4167,0.22373154,1871,0.10045638,Foursquare Places API=3 (0.02%); BHPetrol station locator=284 (1.52%); PETRONAS Mesra station locator=594 (3.19%); Shell Malaysia station locator=990 (5.32%),reconciled_unique_owner
+Southeast_Asia,Malaysia,马来西亚,MYS,EV,3331,919,0.27589313,241,0.07235065,844,0.25337736,25,0.00750525,1302,0.39087361,Foursquare Places API=1 (0.03%); Malaysia MEVnet=1301 (39.06%),reconciled_unique_owner
+Southeast_Asia,Malaysia,马来西亚,MYS,CNG,34,0,0.0,34,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Southeast_Asia,Malaysia,马来西亚,MYS,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southeast_Asia,Philippines,菲律宾,PHL,PTR,27289,7422,0.27197772,10542,0.3863095,0,0.0,7711,0.28256807,1614,0.05914471,Foursquare Places API=10 (0.04%); Caltex Philippines station locator=245 (0.90%); Phoenix Philippines station locator=248 (0.91%); Shell Philippines station locator=1111 (4.07%),reconciled_unique_owner
+Southeast_Asia,Philippines,菲律宾,PHL,EV,698,80,0.11461318,206,0.29512894,410,0.58739255,0,0.0,2,0.00286533,Foursquare Places API=2 (0.29%),reconciled_unique_owner
+Southeast_Asia,Philippines,菲律宾,PHL,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southeast_Asia,Philippines,菲律宾,PHL,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southeast_Asia,Singapore,新加坡,SGP,PTR,1156,445,0.3849481,200,0.17301038,0,0.0,489,0.42301038,22,0.01903114,Caltex Singapore=9 (0.78%); Shell Singapore=5 (0.43%); SPC Singapore=8 (0.69%),reconciled_unique_owner
+Southeast_Asia,Singapore,新加坡,SGP,EV,2643,28,0.01059402,118,0.04464624,15,0.00567537,63,0.02383655,2419,0.91524782,Singapore LTA DataMall=2419 (91.52%),reconciled_unique_owner
+Southeast_Asia,Singapore,新加坡,SGP,CNG,1,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Southeast_Asia,Singapore,新加坡,SGP,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southeast_Asia,Thailand,泰国,THA,PTR,36903,16868,0.45709021,8711,0.23605127,0,0.0,11315,0.30661464,9,0.00024388,Foursquare Places API=9 (0.02%),reconciled_unique_owner
+Southeast_Asia,Thailand,泰国,THA,EV,1229,466,0.37917006,319,0.25956062,34,0.02766477,0,0.0,410,0.33360456,Foursquare Places API=3 (0.24%); PEA VOLTA station list=407 (33.12%),reconciled_unique_owner
+Southeast_Asia,Thailand,泰国,THA,CNG,101,0,0.0,101,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Southeast_Asia,Thailand,泰国,THA,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southeast_Asia,Timor-Leste,东帝汶,TLS,PTR,141,10,0.07092199,55,0.39007092,0,0.0,2,0.0141844,74,0.5248227,Timor-Leste ANP current grants=47 (33.33%); Timor-Leste ANP 2017 register=27 (19.15%),reconciled_unique_owner
+Southeast_Asia,Timor-Leste,东帝汶,TLS,EV,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southeast_Asia,Timor-Leste,东帝汶,TLS,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southeast_Asia,Timor-Leste,东帝汶,TLS,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southeast_Asia,Vietnam,越南,VNM,PTR,11580,930,0.08031088,4932,0.42590674,0,0.0,2708,0.23385147,3010,0.25993092,Vietnam Petrolimex=3010 (25.99%),reconciled_unique_owner
+Southeast_Asia,Vietnam,越南,VNM,EV,487,19,0.03901437,439,0.90143737,8,0.0164271,0,0.0,21,0.04312115,EV ONE public charging network=21 (4.31%),reconciled_unique_owner
+Southeast_Asia,Vietnam,越南,VNM,CNG,3,0,0.0,0,0.0,0,0.0,0,0.0,3,1.0,Vietnam Gas South=3 (100.00%),reconciled_unique_owner
+Southeast_Asia,Vietnam,越南,VNM,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Australia,澳大利亚,AUS,PTR,31922,10581,0.33146419,7559,0.23679594,0,0.0,6514,0.2040599,7268,0.22767997,Geoscience Australia=5535 (17.34%); NSW FuelCheck History=966 (3.03%); Northern Territory MyFuel History=230 (0.72%); Queensland Fuel Price Reporting=537 (1.68%),reconciled_unique_owner
+Southwest_Pacific,Australia,澳大利亚,AUS,EV,5428,294,0.0541636,1701,0.31337509,1348,0.24834193,80,0.01473839,2005,0.36938099,Transport for NSW EV Locations=1849 (34.06%); Queensland Government EV=16 (0.29%); Victoria Government-funded EV=140 (2.58%),reconciled_unique_owner
+Southwest_Pacific,Australia,澳大利亚,AUS,CNG,3,0,0.0,3,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Southwest_Pacific,Australia,澳大利亚,AUS,HYD,11,0,0.0,2,0.18181818,0,0.0,0,0.0,9,0.81818182,CSIRO HyResource=9 (81.82%),reconciled_unique_owner
+Southwest_Pacific,Fiji,斐济,FJI,PTR,191,43,0.22513089,97,0.5078534,0,0.0,45,0.23560209,6,0.03141361,FastFind Fiji=6 (3.14%),reconciled_unique_owner
+Southwest_Pacific,Fiji,斐济,FJI,EV,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Fiji,斐济,FJI,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Fiji,斐济,FJI,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Micronesia (country),密克罗尼西亚联邦,FSM,PTR,11,1,0.09090909,10,0.90909091,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Southwest_Pacific,Micronesia (country),密克罗尼西亚联邦,FSM,EV,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Micronesia (country),密克罗尼西亚联邦,FSM,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Micronesia (country),密克罗尼西亚联邦,FSM,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Kiribati,基里巴斯,KIR,PTR,12,1,0.08333333,11,0.91666667,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Southwest_Pacific,Kiribati,基里巴斯,KIR,EV,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Kiribati,基里巴斯,KIR,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Kiribati,基里巴斯,KIR,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Marshall Islands,马绍尔群岛,MHL,PTR,9,1,0.11111111,7,0.77777778,0,0.0,1,0.11111111,0,0.0,,reconciled_unique_owner
+Southwest_Pacific,Marshall Islands,马绍尔群岛,MHL,EV,1,0,0.0,0,0.0,0,0.0,0,0.0,1,1.0,PCREEE RMI E-Mobility Report=1 (100.00%),reconciled_unique_owner
+Southwest_Pacific,Marshall Islands,马绍尔群岛,MHL,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Marshall Islands,马绍尔群岛,MHL,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Nauru,瑙鲁,NRU,PTR,5,0,0.0,4,0.8,0,0.0,1,0.2,0,0.0,,reconciled_unique_owner
+Southwest_Pacific,Nauru,瑙鲁,NRU,EV,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Nauru,瑙鲁,NRU,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Nauru,瑙鲁,NRU,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,New Zealand,新西兰,NZL,PTR,4328,1463,0.33803142,1461,0.33756932,0,0.0,1404,0.32439926,0,0.0,,reconciled_unique_owner
+Southwest_Pacific,New Zealand,新西兰,NZL,EV,2765,172,0.06220615,666,0.24086799,902,0.32622061,15,0.00542495,1010,0.36528029,EECA Co-funded EV Chargers=504 (18.23%); EECA Public EV Chargers=506 (18.30%),reconciled_unique_owner
+Southwest_Pacific,New Zealand,新西兰,NZL,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,New Zealand,新西兰,NZL,HYD,4,0,0.0,2,0.5,0,0.0,0,0.0,2,0.5,Hiringa / WorkSafe=2 (50.00%),reconciled_unique_owner
+Southwest_Pacific,Palau,帕劳,PLW,PTR,16,2,0.125,10,0.625,0,0.0,3,0.1875,1,0.0625,IP&E Palau=1 (6.25%),reconciled_unique_owner
+Southwest_Pacific,Palau,帕劳,PLW,EV,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Palau,帕劳,PLW,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Palau,帕劳,PLW,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Papua New Guinea,巴布亚新几内亚,PNG,PTR,198,19,0.0959596,146,0.73737374,0,0.0,33,0.16666667,0,0.0,,reconciled_unique_owner
+Southwest_Pacific,Papua New Guinea,巴布亚新几内亚,PNG,EV,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Papua New Guinea,巴布亚新几内亚,PNG,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Papua New Guinea,巴布亚新几内亚,PNG,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Solomon Islands,所罗门群岛,SLB,PTR,5,2,0.4,3,0.6,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Southwest_Pacific,Solomon Islands,所罗门群岛,SLB,EV,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Solomon Islands,所罗门群岛,SLB,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Solomon Islands,所罗门群岛,SLB,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Tonga,汤加,TON,PTR,35,1,0.02857143,31,0.88571429,0,0.0,3,0.08571429,0,0.0,,reconciled_unique_owner
+Southwest_Pacific,Tonga,汤加,TON,EV,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Tonga,汤加,TON,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Tonga,汤加,TON,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Tuvalu,图瓦卢,TUV,PTR,5,0,0.0,5,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Southwest_Pacific,Tuvalu,图瓦卢,TUV,EV,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Tuvalu,图瓦卢,TUV,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Tuvalu,图瓦卢,TUV,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Vanuatu,瓦努阿图,VUT,PTR,30,3,0.1,22,0.73333333,0,0.0,1,0.03333333,4,0.13333333,Foursquare Places API=1 (3.33%); Au Bon Marché=3 (10.00%),reconciled_unique_owner
+Southwest_Pacific,Vanuatu,瓦努阿图,VUT,EV,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Vanuatu,瓦努阿图,VUT,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Vanuatu,瓦努阿图,VUT,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Samoa,萨摩亚,WSM,PTR,51,11,0.21568627,34,0.66666667,0,0.0,1,0.01960784,5,0.09803922,Samoa Tourism Fuel Map=5 (9.80%),reconciled_unique_owner
+Southwest_Pacific,Samoa,萨摩亚,WSM,EV,6,0,0.0,6,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Southwest_Pacific,Samoa,萨摩亚,WSM,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Southwest_Pacific,Samoa,萨摩亚,WSM,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Angola,安哥拉,AGO,PTR,493,86,0.17444219,340,0.68965517,0,0.0,67,0.13590264,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Angola,安哥拉,AGO,EV,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Angola,安哥拉,AGO,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Angola,安哥拉,AGO,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Burundi,布隆迪,BDI,PTR,81,4,0.04938272,76,0.9382716,0,0.0,1,0.01234568,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Burundi,布隆迪,BDI,EV,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Burundi,布隆迪,BDI,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Burundi,布隆迪,BDI,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Benin,贝宁,BEN,PTR,239,18,0.07531381,219,0.91631799,0,0.0,2,0.0083682,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Benin,贝宁,BEN,EV,11,3,0.27272727,8,0.72727273,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Benin,贝宁,BEN,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Benin,贝宁,BEN,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Burkina Faso,布基纳法索,BFA,PTR,567,9,0.01587302,407,0.71781305,0,0.0,151,0.26631393,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Burkina Faso,布基纳法索,BFA,EV,1,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Burkina Faso,布基纳法索,BFA,CNG,1,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Burkina Faso,布基纳法索,BFA,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Botswana,博茨瓦纳,BWA,PTR,589,165,0.28013582,225,0.3820034,0,0.0,197,0.3344652,2,0.00339559,Foursquare Places API=2 (0.34%),reconciled_unique_owner
+Sub-Saharan,Botswana,博茨瓦纳,BWA,EV,2,1,0.5,0,0.0,1,0.5,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Botswana,博茨瓦纳,BWA,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Botswana,博茨瓦纳,BWA,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Central African Republic,中非共和国,CAF,PTR,10,0,0.0,10,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Central African Republic,中非共和国,CAF,EV,2,1,0.5,1,0.5,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Central African Republic,中非共和国,CAF,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Central African Republic,中非共和国,CAF,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Côte d'Ivoire,科特迪瓦,CIV,PTR,1285,49,0.0381323,830,0.6459144,0,0.0,406,0.31595331,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Côte d'Ivoire,科特迪瓦,CIV,EV,8,1,0.125,7,0.875,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Côte d'Ivoire,科特迪瓦,CIV,CNG,2,0,0.0,2,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Côte d'Ivoire,科特迪瓦,CIV,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Cameroon,喀麦隆,CMR,PTR,1072,176,0.1641791,693,0.64645522,0,0.0,202,0.18843284,1,0.00093284,Foursquare Places API=1 (0.09%),reconciled_unique_owner
+Sub-Saharan,Cameroon,喀麦隆,CMR,EV,7,3,0.42857143,4,0.57142857,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Cameroon,喀麦隆,CMR,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Cameroon,喀麦隆,CMR,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Dem. Rep. Congo,刚果（金）,COD,PTR,432,31,0.07175926,319,0.73842593,0,0.0,82,0.18981481,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Dem. Rep. Congo,刚果（金）,COD,EV,12,0,0.0,12,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Dem. Rep. Congo,刚果（金）,COD,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Dem. Rep. Congo,刚果（金）,COD,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Congo,刚果（布）,COG,PTR,176,5,0.02840909,116,0.65909091,0,0.0,55,0.3125,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Congo,刚果（布）,COG,EV,2,0,0.0,2,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Congo,刚果（布）,COG,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Congo,刚果（布）,COG,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Comoros,科摩罗,COM,PTR,27,1,0.03703704,20,0.74074074,0,0.0,3,0.11111111,3,0.11111111,Comoros Logistics Cluster fuel-provider list=3 (11.11%),reconciled_unique_owner
+Sub-Saharan,Comoros,科摩罗,COM,EV,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Comoros,科摩罗,COM,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Comoros,科摩罗,COM,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Cabo Verde,佛得角,CPV,PTR,119,29,0.24369748,62,0.5210084,0,0.0,28,0.23529412,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Cabo Verde,佛得角,CPV,EV,6,0,0.0,6,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Cabo Verde,佛得角,CPV,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Cabo Verde,佛得角,CPV,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Djibouti,吉布提,DJI,PTR,27,5,0.18518519,19,0.7037037,0,0.0,3,0.11111111,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Djibouti,吉布提,DJI,EV,1,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Djibouti,吉布提,DJI,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Djibouti,吉布提,DJI,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Eritrea,厄立特里亚,ERI,PTR,54,0,0.0,54,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Eritrea,厄立特里亚,ERI,EV,1,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Eritrea,厄立特里亚,ERI,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Eritrea,厄立特里亚,ERI,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Ethiopia,埃塞俄比亚,ETH,PTR,767,10,0.01303781,615,0.80182529,0,0.0,142,0.1851369,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Ethiopia,埃塞俄比亚,ETH,EV,6,0,0.0,5,0.83333333,1,0.16666667,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Ethiopia,埃塞俄比亚,ETH,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Ethiopia,埃塞俄比亚,ETH,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Gabon,加蓬,GAB,PTR,136,3,0.02205882,95,0.69852941,0,0.0,38,0.27941176,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Gabon,加蓬,GAB,EV,1,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Gabon,加蓬,GAB,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Gabon,加蓬,GAB,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Ghana,加纳,GHA,PTR,4154,383,0.09220029,2992,0.72026962,0,0.0,561,0.13505055,218,0.05247954,Star Oil Ghana outlet locator=218 (5.25%),reconciled_unique_owner
+Sub-Saharan,Ghana,加纳,GHA,EV,9,6,0.66666667,0,0.0,3,0.33333333,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Ghana,加纳,GHA,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Ghana,加纳,GHA,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Guinea,几内亚,GIN,PTR,680,6,0.00882353,409,0.60147059,0,0.0,265,0.38970588,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Guinea,几内亚,GIN,EV,10,0,0.0,10,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Guinea,几内亚,GIN,CNG,1,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Guinea,几内亚,GIN,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Gambia,冈比亚,GMB,PTR,89,9,0.1011236,79,0.88764045,0,0.0,1,0.01123596,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Gambia,冈比亚,GMB,EV,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Gambia,冈比亚,GMB,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Gambia,冈比亚,GMB,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Guinea-Bissau,几内亚比绍,GNB,PTR,29,1,0.03448276,27,0.93103448,0,0.0,1,0.03448276,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Guinea-Bissau,几内亚比绍,GNB,EV,4,0,0.0,4,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Guinea-Bissau,几内亚比绍,GNB,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Guinea-Bissau,几内亚比绍,GNB,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Equatorial Guinea,赤道几内亚,GNQ,PTR,60,2,0.03333333,27,0.45,0,0.0,31,0.51666667,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Equatorial Guinea,赤道几内亚,GNQ,EV,3,3,1.0,0,0.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Equatorial Guinea,赤道几内亚,GNQ,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Equatorial Guinea,赤道几内亚,GNQ,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Kenya,肯尼亚,KEN,PTR,3701,887,0.23966496,1786,0.48257228,0,0.0,1028,0.27776277,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Kenya,肯尼亚,KEN,EV,26,6,0.23076923,8,0.30769231,12,0.46153846,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Kenya,肯尼亚,KEN,CNG,2,0,0.0,2,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Kenya,肯尼亚,KEN,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Liberia,利比里亚,LBR,PTR,247,7,0.02834008,233,0.94331984,0,0.0,7,0.02834008,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Liberia,利比里亚,LBR,EV,6,0,0.0,6,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Liberia,利比里亚,LBR,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Liberia,利比里亚,LBR,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Lesotho,莱索托,LSO,PTR,123,24,0.19512195,92,0.74796748,0,0.0,7,0.05691057,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Lesotho,莱索托,LSO,EV,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Lesotho,莱索托,LSO,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Lesotho,莱索托,LSO,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Madagascar,马达加斯加,MDG,PTR,617,124,0.20097245,349,0.56564019,0,0.0,144,0.23338736,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Madagascar,马达加斯加,MDG,EV,6,2,0.33333333,4,0.66666667,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Madagascar,马达加斯加,MDG,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Madagascar,马达加斯加,MDG,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Mali,马里,MLI,PTR,687,9,0.01310044,617,0.89810771,0,0.0,61,0.08879185,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Mali,马里,MLI,EV,3,1,0.33333333,2,0.66666667,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Mali,马里,MLI,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Mali,马里,MLI,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Mozambique,莫桑比克,MOZ,PTR,693,163,0.23520924,375,0.54112554,0,0.0,155,0.22366522,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Mozambique,莫桑比克,MOZ,EV,7,2,0.28571429,5,0.71428571,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Mozambique,莫桑比克,MOZ,CNG,1,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Mozambique,莫桑比克,MOZ,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Mauritania,毛里塔尼亚,MRT,PTR,328,4,0.01219512,322,0.98170732,0,0.0,2,0.00609756,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Mauritania,毛里塔尼亚,MRT,EV,1,1,1.0,0,0.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Mauritania,毛里塔尼亚,MRT,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Mauritania,毛里塔尼亚,MRT,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Mauritius,毛里求斯,MUS,PTR,404,102,0.25247525,155,0.38366337,0,0.0,147,0.36386139,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Mauritius,毛里求斯,MUS,EV,16,0,0.0,16,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Mauritius,毛里求斯,MUS,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Mauritius,毛里求斯,MUS,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Malawi,马拉维,MWI,PTR,425,85,0.2,253,0.59529412,0,0.0,87,0.20470588,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Malawi,马拉维,MWI,EV,4,1,0.25,3,0.75,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Malawi,马拉维,MWI,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Malawi,马拉维,MWI,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Namibia,纳米比亚,NAM,PTR,676,144,0.21301775,313,0.46301775,0,0.0,219,0.3239645,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Namibia,纳米比亚,NAM,EV,3,0,0.0,2,0.66666667,1,0.33333333,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Namibia,纳米比亚,NAM,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Namibia,纳米比亚,NAM,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Niger,尼日尔,NER,PTR,499,4,0.00801603,493,0.98797595,0,0.0,2,0.00400802,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Niger,尼日尔,NER,EV,3,0,0.0,3,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Niger,尼日尔,NER,CNG,1,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Niger,尼日尔,NER,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Nigeria,尼日利亚,NGA,PTR,2975,539,0.18117647,1378,0.46319328,0,0.0,1058,0.35563025,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Nigeria,尼日利亚,NGA,EV,9,5,0.55555556,4,0.44444444,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Nigeria,尼日利亚,NGA,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Nigeria,尼日利亚,NGA,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Rwanda,卢旺达,RWA,PTR,226,42,0.18584071,172,0.76106195,0,0.0,12,0.05309735,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Rwanda,卢旺达,RWA,EV,11,0,0.0,7,0.63636364,2,0.18181818,0,0.0,2,0.18181818,Rwanda MININFRA EVCI master plan=2 (18.18%),reconciled_unique_owner
+Sub-Saharan,Rwanda,卢旺达,RWA,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Rwanda,卢旺达,RWA,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Sudan,苏丹,SDN,PTR,568,170,0.29929577,381,0.67077465,0,0.0,17,0.02992958,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Sudan,苏丹,SDN,EV,10,3,0.3,7,0.7,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Sudan,苏丹,SDN,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Sudan,苏丹,SDN,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Senegal,塞内加尔,SEN,PTR,836,57,0.06818182,481,0.57535885,0,0.0,298,0.35645933,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Senegal,塞内加尔,SEN,EV,4,0,0.0,4,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Senegal,塞内加尔,SEN,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Senegal,塞内加尔,SEN,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Sierra Leone,塞拉利昂,SLE,PTR,153,8,0.05228758,144,0.94117647,0,0.0,1,0.00653595,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Sierra Leone,塞拉利昂,SLE,EV,46,0,0.0,46,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Sierra Leone,塞拉利昂,SLE,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Sierra Leone,塞拉利昂,SLE,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Somalia,索马里,SOM,PTR,89,6,0.06741573,75,0.84269663,0,0.0,8,0.08988764,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Somalia,索马里,SOM,EV,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Somalia,索马里,SOM,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Somalia,索马里,SOM,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,South Sudan,南苏丹,SSD,PTR,73,4,0.05479452,66,0.90410959,0,0.0,3,0.04109589,0,0.0,,reconciled_unique_owner
+Sub-Saharan,South Sudan,南苏丹,SSD,EV,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,South Sudan,南苏丹,SSD,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,South Sudan,南苏丹,SSD,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Sao Tome and Principe,圣多美和普林西比,STP,PTR,18,5,0.27777778,13,0.72222222,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Sao Tome and Principe,圣多美和普林西比,STP,EV,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Sao Tome and Principe,圣多美和普林西比,STP,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Sao Tome and Principe,圣多美和普林西比,STP,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Eswatini,埃斯瓦蒂尼（原斯威士兰）,SWZ,PTR,151,37,0.24503311,76,0.50331126,0,0.0,38,0.25165563,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Eswatini,埃斯瓦蒂尼（原斯威士兰）,SWZ,EV,1,0,0.0,0,0.0,1,1.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Eswatini,埃斯瓦蒂尼（原斯威士兰）,SWZ,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Eswatini,埃斯瓦蒂尼（原斯威士兰）,SWZ,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Seychelles,塞舌尔,SYC,PTR,21,10,0.47619048,11,0.52380952,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Seychelles,塞舌尔,SYC,EV,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Seychelles,塞舌尔,SYC,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Seychelles,塞舌尔,SYC,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Chad,乍得,TCD,PTR,172,2,0.01162791,164,0.95348837,0,0.0,6,0.03488372,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Chad,乍得,TCD,EV,2,1,0.5,1,0.5,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Chad,乍得,TCD,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Chad,乍得,TCD,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Togo,多哥,TGO,PTR,433,9,0.02078522,328,0.75750577,0,0.0,96,0.22170901,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Togo,多哥,TGO,EV,11,0,0.0,11,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Togo,多哥,TGO,CNG,1,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Togo,多哥,TGO,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Tanzania,坦桑尼亚,TZA,PTR,1741,194,0.11143021,1380,0.7926479,0,0.0,167,0.09592188,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Tanzania,坦桑尼亚,TZA,EV,33,1,0.03030303,32,0.96969697,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Tanzania,坦桑尼亚,TZA,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Tanzania,坦桑尼亚,TZA,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Uganda,乌干达,UGA,PTR,2035,350,0.17199017,1279,0.62850123,0,0.0,406,0.1995086,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Uganda,乌干达,UGA,EV,5,2,0.4,3,0.6,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Uganda,乌干达,UGA,CNG,5,0,0.0,5,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Uganda,乌干达,UGA,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,South Africa,南非,ZAF,PTR,15310,5512,0.36002613,4718,0.3081646,0,0.0,5080,0.33180927,0,0.0,,reconciled_unique_owner
+Sub-Saharan,South Africa,南非,ZAF,EV,607,23,0.03789127,6,0.00988468,540,0.88962109,38,0.06260297,0,0.0,,reconciled_unique_owner
+Sub-Saharan,South Africa,南非,ZAF,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,South Africa,南非,ZAF,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Zambia,赞比亚,ZMB,PTR,633,109,0.17219589,414,0.65402844,0,0.0,110,0.17377567,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Zambia,赞比亚,ZMB,EV,1,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Zambia,赞比亚,ZMB,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Zambia,赞比亚,ZMB,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Zimbabwe,津巴布韦,ZWE,PTR,595,74,0.12436975,373,0.62689076,0,0.0,148,0.2487395,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Zimbabwe,津巴布韦,ZWE,EV,3,0,0.0,3,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+Sub-Saharan,Zimbabwe,津巴布韦,ZWE,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+Sub-Saharan,Zimbabwe,津巴布韦,ZWE,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+USA_Canada,Canada,加拿大,CAN,PTR,44058,20960,0.47573653,12512,0.28398929,0,0.0,7574,0.17190976,3012,0.06836443,Calgary business licences=234 (0.53%); Manitoba petroleum-storage permits=292 (0.66%); Nova Scotia fuel-tax service-station list=6 (0.01%); Northwest Territories fuel-service providers=10 (0.02%); Québec Régie de l'énergie fuel stations=2470 (5.61%),reconciled_unique_owner
+USA_Canada,Canada,加拿大,CAN,EV,26795,498,0.01858556,4327,0.16148535,1829,0.068259,3719,0.13879455,16422,0.61287554,NRCan ZEVIP project locations=3716 (13.87%); Vancouver open-data EV charging stations=55 (0.21%); NLR Alternative Fuel Stations=12651 (47.21%),reconciled_unique_owner
+USA_Canada,Canada,加拿大,CAN,CNG,111,0,0.0,9,0.08108108,0,0.0,0,0.0,102,0.91891892,NLR Alternative Fuel Stations=102 (91.89%),reconciled_unique_owner
+USA_Canada,Canada,加拿大,CAN,HYD,11,0,0.0,2,0.18181818,0,0.0,0,0.0,9,0.81818182,NLR Alternative Fuel Stations=9 (81.82%),reconciled_unique_owner
+USSR_Mongolia,Belarus,白俄罗斯,BLR,PTR,2522,1050,0.41633624,1282,0.50832672,0,0.0,190,0.07533703,0,0.0,,reconciled_unique_owner
+USSR_Mongolia,Belarus,白俄罗斯,BLR,EV,689,23,0.03338171,624,0.90566038,42,0.06095791,0,0.0,0,0.0,,reconciled_unique_owner
+USSR_Mongolia,Belarus,白俄罗斯,BLR,CNG,35,0,0.0,35,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+USSR_Mongolia,Belarus,白俄罗斯,BLR,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+USSR_Mongolia,Kazakhstan,哈萨克斯坦,KAZ,PTR,4827,807,0.16718459,3922,0.81251295,0,0.0,98,0.02030247,0,0.0,,reconciled_unique_owner
+USSR_Mongolia,Kazakhstan,哈萨克斯坦,KAZ,EV,375,30,0.08,328,0.87466667,17,0.04533333,0,0.0,0,0.0,,reconciled_unique_owner
+USSR_Mongolia,Kazakhstan,哈萨克斯坦,KAZ,CNG,26,0,0.0,26,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+USSR_Mongolia,Kazakhstan,哈萨克斯坦,KAZ,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+USSR_Mongolia,Kyrgyzstan,吉尔吉斯斯坦,KGZ,PTR,919,158,0.17192601,754,0.82045702,0,0.0,7,0.00761697,0,0.0,,reconciled_unique_owner
+USSR_Mongolia,Kyrgyzstan,吉尔吉斯斯坦,KGZ,EV,17,7,0.41176471,9,0.52941176,1,0.05882353,0,0.0,0,0.0,,reconciled_unique_owner
+USSR_Mongolia,Kyrgyzstan,吉尔吉斯斯坦,KGZ,CNG,8,0,0.0,8,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+USSR_Mongolia,Kyrgyzstan,吉尔吉斯斯坦,KGZ,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+USSR_Mongolia,Moldova,摩尔多瓦,MDA,PTR,1574,350,0.22236341,804,0.51080051,0,0.0,420,0.26683609,0,0.0,,reconciled_unique_owner
+USSR_Mongolia,Moldova,摩尔多瓦,MDA,EV,123,7,0.05691057,70,0.56910569,46,0.37398374,0,0.0,0,0.0,,reconciled_unique_owner
+USSR_Mongolia,Moldova,摩尔多瓦,MDA,CNG,18,0,0.0,16,0.88888889,0,0.0,0,0.0,2,0.11111111,Moldova Transautogaz CNG station list=2 (11.11%),reconciled_unique_owner
+USSR_Mongolia,Moldova,摩尔多瓦,MDA,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+USSR_Mongolia,Mongolia,蒙古,MNG,PTR,1348,75,0.05563798,1247,0.92507418,0,0.0,7,0.00519288,19,0.01409496,Shunkhlai Mongolia fuel-price locations=19 (1.41%),reconciled_unique_owner
+USSR_Mongolia,Mongolia,蒙古,MNG,EV,9,5,0.55555556,4,0.44444444,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+USSR_Mongolia,Mongolia,蒙古,MNG,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+USSR_Mongolia,Mongolia,蒙古,MNG,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+USSR_Mongolia,Russia,俄罗斯,RUS,PTR,50693,17257,0.34042175,25654,0.50606593,0,0.0,7782,0.15351232,0,0.0,,reconciled_unique_owner
+USSR_Mongolia,Russia,俄罗斯,RUS,EV,4843,643,0.13276894,1770,0.36547594,2430,0.50175511,0,0.0,0,0.0,,reconciled_unique_owner
+USSR_Mongolia,Russia,俄罗斯,RUS,CNG,541,0,0.0,541,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+USSR_Mongolia,Russia,俄罗斯,RUS,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+USSR_Mongolia,Tajikistan,塔吉克斯坦,TJK,PTR,566,41,0.07243816,498,0.87985866,0,0.0,3,0.00530035,24,0.04240283,Rohi Somon Tajikistan fuel-station map=7 (1.24%); Sugdneft Tajikistan station locator=17 (3.00%),reconciled_unique_owner
+USSR_Mongolia,Tajikistan,塔吉克斯坦,TJK,EV,23,0,0.0,23,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+USSR_Mongolia,Tajikistan,塔吉克斯坦,TJK,CNG,2,0,0.0,2,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+USSR_Mongolia,Tajikistan,塔吉克斯坦,TJK,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+USSR_Mongolia,Turkmenistan,土库曼斯坦,TKM,PTR,229,20,0.08733624,209,0.91266376,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+USSR_Mongolia,Turkmenistan,土库曼斯坦,TKM,EV,1,0,0.0,1,1.0,0,0.0,0,0.0,0,0.0,,reconciled_unique_owner
+USSR_Mongolia,Turkmenistan,土库曼斯坦,TKM,CNG,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+USSR_Mongolia,Turkmenistan,土库曼斯坦,TKM,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table
+USSR_Mongolia,Uzbekistan,乌兹别克斯坦,UZB,PTR,2559,253,0.09886674,2291,0.89527159,0,0.0,13,0.00508011,2,0.00078156,SANEG Uzbekistan filling-station addresses=2 (0.08%),reconciled_unique_owner
+USSR_Mongolia,Uzbekistan,乌兹别克斯坦,UZB,EV,429,14,0.03263403,414,0.96503497,1,0.002331,0,0.0,0,0.0,,reconciled_unique_owner
+USSR_Mongolia,Uzbekistan,乌兹别克斯坦,UZB,CNG,478,0,0.0,364,0.76150628,0,0.0,0,0.0,114,0.23849372,SANEG Uzbekistan filling-station addresses=4 (0.84%); U-Gas Uzbekistan digital-consumer list=110 (23.01%),reconciled_unique_owner
+USSR_Mongolia,Uzbekistan,乌兹别克斯坦,UZB,HYD,0,0,0,0,0,0,0,0,0,0,0,,no_current_canonical_attribution_table

@@ -1,0 +1,13 @@
+﻿region_group,country_code,station_type,final_physical_station_count,assigned_source_name,assigned_station_count,assigned_share,priority_rank,assignment_rule
+Korea_Japan,JPN,CNG,92,jpn_ngvj_cng,92,1.0,5,stable_lexicographic_fallback
+Korea_Japan,JPN,EV,29650,fsq_os_iceberg,15324,0.51682968,3,configured_priority
+Korea_Japan,JPN,EV,29650,jpn_emobipower_ev,14326,0.48317032,5,stable_lexicographic_fallback
+Korea_Japan,JPN,HYD,148,jpn_fccj_hyd,148,1.0,5,stable_lexicographic_fallback
+Korea_Japan,JPN,PTR,55506,fsq_os_iceberg,30944,0.55748928,3,configured_priority
+Korea_Japan,JPN,PTR,55506,jpn_google_places_ptr,24562,0.44251072,5,stable_lexicographic_fallback
+Korea_Japan,KOR,CNG,191,kor_data_go_kr_cng,191,1.0,5,stable_lexicographic_fallback
+Korea_Japan,KOR,EV,99209,fsq_os_iceberg,653,0.00658206,3,configured_priority
+Korea_Japan,KOR,EV,99209,kor_data_go_kr_ev,98556,0.99341794,5,stable_lexicographic_fallback
+Korea_Japan,KOR,HYD,273,kor_data_go_kr_hyd,273,1.0,5,stable_lexicographic_fallback
+Korea_Japan,KOR,PTR,18751,fsq_os_iceberg,8877,0.47341475,3,configured_priority
+Korea_Japan,KOR,PTR,18751,kor_data_go_kr_ptr,9874,0.52658525,5,stable_lexicographic_fallback

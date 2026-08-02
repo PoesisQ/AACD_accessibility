@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "task_id": "southeast_asia_route_results_standardize_2026-08-02T06-13-53Z",
+  "stage": "results_standardization",
+  "country_code": "MULTI",
+  "region_group": "Southeast_Asia",
+  "station_type": "MULTI",
+  "created_at_utc": "2026-08-02T06:16:30Z",
+  "input_files": [
+    "pipeline_shared/route_automation/multi_region_20260730/postprocessing_final_20260802/southeast_asia_route_completed_manifest.csv"
+  ],
+  "output_files": [
+    "Southeast_Asia/Results/point_times_standardized_merged.csv",
+    "Southeast_Asia/Results/overall_summary_standardized_merged.csv",
+    "Southeast_Asia/Results/regional_summary_standardized_merged.csv",
+    "Southeast_Asia/Results/stations_standardized_merged.csv",
+    "Southeast_Asia/Results/results_source_audit.csv",
+    "Southeast_Asia/Results/route_task_success_failure_summary.csv",
+    "Southeast_Asia/Results/results_delivery_manifest.csv",
+    "Southeast_Asia/Results/results_country_directory_inventory.csv"
+  ],
+  "input_row_count": 28,
+  "output_row_count": 28,
+  "required_columns_present": true,
+  "missing_required_columns": [],
+  "invalid_coordinate_count": 0,
+  "duplicate_count": 0,
+  "warning_count": 5,
+  "error_count": 0,
+  "notes": [
+    "Each completed route task was standardized into country-level Results_<ISO3>/<TYPE> folders.",
+    "Each country/type result bundle was also copied into Southeast_Asia/Results/Results_<ISO3>/<TYPE> for delivery packaging.",
+    "Merged delivery tables were also written to Southeast_Asia/Results.",
+    "The deduplicated station-location table used for the task is copied into both country Results_<ISO3>/<TYPE> and regional delivery Results/Results_<ISO3>/<TYPE> folders.",
+    "Visualization PNGs are copied from RouteCal/TimeAnalysis when present; use --require-visuals to fail fast on any missing required plot.",
+    "Origin-region fields in Results point and regional tables are rebuilt from ADM1 boundaries during standardization when those boundaries exist, then cross-checked against TimeAnalysis outputs.",
+    "results_source_audit.csv records the route, analysis, and boundary files used for each delivery task plus freshness and consistency checks."
+  ],
+  "exec_plan_path": ".agent/plans/active/2026-07-30_multi-region-route-recompute-server.md",
+  "updated_at_utc": "2026-08-02T06:16:30Z"
+}

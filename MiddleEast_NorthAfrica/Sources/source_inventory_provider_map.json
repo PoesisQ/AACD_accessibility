@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "region_group": "MiddleEast_NorthAfrica",
+  "station_source_mappings": {
+    "Geofabrik / OpenStreetMap": {"url": "https://download.geofabrik.de/", "source_name_tokens": ["osm_geofabrik"]},
+    "Foursquare Open Source Places": {"url": "https://docs.foursquare.com/data-products/docs/access-fsq-os-places", "source_name_tokens": ["fsq_os_iceberg"]},
+    "ADNOC station finder": {"url": "https://www.adnocdistribution.ae/en/find-station", "source_name_tokens": ["adnoc_station_finder"]},
+    "Aramco station locator": {"url": "https://www.aramcostation.com/en/where-find-us", "source_name_tokens": ["aramco_station_locator"]},
+    "Bapco Tazweed manual station list": {"url": "https://www.bapcoenergies.com/bapco-tazweed/our-network", "source_name_tokens": ["bahrain_bapco_manual"]},
+    "Chargemap": {"url": "https://chargemap.com/", "source_name_tokens": ["chargemap"]},
+    "Electromaps": {"url": "https://www.electromaps.com/en/", "source_name_tokens": ["electromaps"]},
+    "Israel government EV dataset": {"url": "https://data.gov.il/he/datasets/ministry_of_transport/agg_charge_stations", "source_name_tokens": ["isr_ev_government_dataset"]},
+    "Israel government petrol dataset": {"url": "https://data.gov.il/he/datasets/energy_and_water/gas-station/5537a0ef-3eeb-449c-90c8-51e27564f0cb", "source_name_tokens": ["isr_petrol_government_dataset"]},
+    "Manaseer EV charger list": {"url": "https://mgc-gas.jo/ourServices/electric-vehicle-charger", "source_name_tokens": ["jor_manaseer"]},
+    "Oula service stations": {"url": "https://www.oula1.com/oula/servicestations.html", "source_name_tokens": ["kwt_oula"]},
+    "Libya Oil stations": {"url": "https://libyaoil.com.ly/en/our-stations/", "source_name_tokens": ["lby_libya_oil"]},
+    "WOQOD map": {"url": "https://www.woqod.com/website/en/map", "source_name_tokens": ["qat_woqod"]},
+    "Saudi EVIQ locations": {"url": "https://eviq.sa/en/locations", "source_name_tokens": ["sau_eviq"]}
+  },
+  "non_station_coordinate_enrichers": [
+    "google_geocode",
+    "google_places_text_search"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "task_id": "global_source_attribution_report",
+  "stage": "source_attribution_reporting",
+  "country_code": "MULTI",
+  "region_group": "MULTI",
+  "station_type": "MULTI",
+  "created_at_utc": "2026-08-02T09:34:38Z",
+  "input_files": [
+    "Southwest_Pacific/Results/station_source_priority_attribution_counts.csv",
+    "Korea_Japan/Results/station_source_priority_attribution_counts.csv",
+    "Southeast_Asia/Results/station_source_priority_attribution_counts.csv",
+    "South_Asia/Results/station_source_priority_attribution_counts.csv",
+    "Sub-Saharan/Results/station_source_priority_attribution_counts.csv",
+    "MiddleEast_NorthAfrica/Results/station_source_priority_attribution_counts.csv",
+    "Latin_America/Results/station_source_priority_attribution_counts.csv",
+    "Non_EU_European_countries/Results/station_source_priority_attribution_counts.csv",
+    "USSR_Mongolia/Results/station_source_priority_attribution_counts.csv",
+    "EU/Results/station_source_priority_attribution_counts.csv",
+    "USA_Canada/Results/station_source_priority_attribution_counts.csv",
+    "全球分区国家清单_整合版.md"
+  ],
+  "output_files": [
+    "全球各国各类站点来源占比总表.md",
+    "全球各国各类站点来源占比总表.csv",
+    "DeliveryInventory/global_source_attribution_scope.csv"
+  ],
+  "input_row_count": 1196,
+  "output_row_count": 772,
+  "required_columns_present": true,
+  "missing_required_columns": [],
+  "invalid_coordinate_count": 0,
+  "duplicate_count": 0,
+  "warning_count": 304,
+  "error_count": 0,
+  "country_count": 193,
+  "positive_task_count": 468,
+  "zero_task_count": 304,
+  "final_physical_station_count": 2229246,
+  "source_priority": [
+    "osm_geofabrik",
+    "openchargemap",
+    "fsq_os_iceberg",
+    "overture_places"
+  ],
+  "excluded_countries": [
+    "PRK",
+    "USA"
+  ],
+  "reconciliation_errors": [],
+  "exec_plan_path": ".agent/plans/active/2026-08-02_repository-wide-source-attribution-github-delivery.md",
+  "notes": [
+    "Every positive country/type denominator reconciles to mutually exclusive source-owner counts.",
+    "Zero rows preserve the requested country-by-four-type matrix and do not assert real-world absence."
+  ]
+}
