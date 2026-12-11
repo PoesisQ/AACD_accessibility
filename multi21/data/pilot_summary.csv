@@ -1,0 +1,68 @@
+pilot,geography,target_period,fuel,sample,volume_unit,method,allocation_error_units_per_100,source_result
+sao_paulo_annual_all_133,Sao Paulo state,2024,gasoline_L,133 municipalities,L,equal,50.11,population_check.json
+sao_paulo_annual_all_133,Sao Paulo state,2024,gasoline_L,133 municipalities,L,census_2022,9.47,population_check.json
+sao_paulo_annual_all_133,Sao Paulo state,2024,gasoline_L,133 municipalities,L,other_fuel_2023,27.11,population_check.json
+sao_paulo_annual_all_133,Sao Paulo state,2024,gasoline_L,133 municipalities,L,own_fuel_2023,1.73,population_check.json
+sao_paulo_annual_all_133,Sao Paulo state,2024,vehicle_gas_m3,133 municipalities,m3,equal,68.14,population_check.json
+sao_paulo_annual_all_133,Sao Paulo state,2024,vehicle_gas_m3,133 municipalities,m3,census_2022,26.90,population_check.json
+sao_paulo_annual_all_133,Sao Paulo state,2024,vehicle_gas_m3,133 municipalities,m3,other_fuel_2023,26.47,population_check.json
+sao_paulo_annual_all_133,Sao Paulo state,2024,vehicle_gas_m3,133 municipalities,m3,own_fuel_2023,4.90,population_check.json
+sao_paulo_annual_excluding_largest,Sao Paulo state,2024,gasoline_L,132 municipalities,L,equal,41.09,population_check.json
+sao_paulo_annual_excluding_largest,Sao Paulo state,2024,gasoline_L,132 municipalities,L,census_2022,10.82,population_check.json
+sao_paulo_annual_excluding_largest,Sao Paulo state,2024,gasoline_L,132 municipalities,L,other_fuel_2023,34.55,population_check.json
+sao_paulo_annual_excluding_largest,Sao Paulo state,2024,gasoline_L,132 municipalities,L,own_fuel_2023,2.19,population_check.json
+sao_paulo_annual_excluding_largest,Sao Paulo state,2024,vehicle_gas_m3,132 municipalities,m3,equal,62.20,population_check.json
+sao_paulo_annual_excluding_largest,Sao Paulo state,2024,vehicle_gas_m3,132 municipalities,m3,census_2022,38.02,population_check.json
+sao_paulo_annual_excluding_largest,Sao Paulo state,2024,vehicle_gas_m3,132 municipalities,m3,other_fuel_2023,34.65,population_check.json
+sao_paulo_annual_excluding_largest,Sao Paulo state,2024,vehicle_gas_m3,132 municipalities,m3,own_fuel_2023,6.77,population_check.json
+korea_hydrogen_monthly,One Korean operator,2024-10 to 2024-12,hydrogen,10 stations,kg,equal_sites,24.96,korea.json
+korea_hydrogen_monthly,One Korean operator,2024-10 to 2024-12,hydrogen,10 stations,kg,september_kg,2.42,korea.json
+korea_hydrogen_monthly,One Korean operator,2024-10 to 2024-12,hydrogen,10 stations,kg,pooled_july_september_kg,4.00,korea.json
+ev_peak_local_history,Amsterdam,2023-07 to 2023-09,electricity,13 grid cells,kWh,local_history_0_days,10.34,local_weeks.json
+ev_peak_local_history,Amsterdam,2023-07 to 2023-09,electricity,13 grid cells,kWh,local_history_7_days,0.70,local_weeks.json
+ev_peak_local_history,Amsterdam,2023-07 to 2023-09,electricity,13 grid cells,kWh,local_history_28_days,2.23,local_weeks.json
+ev_peak_map_only,Amsterdam,2023-07 to 2023-09,electricity,13 grid cells,kWh,device_count,10.34,map_only.json
+ev_peak_map_only,Amsterdam,2023-07 to 2023-09,electricity,13 grid cells,kWh,structure_clock,10.62,map_only.json
+ev_peak_map_only,Amsterdam,2023-07 to 2023-09,electricity,13 grid cells,kWh,structure_clock_context,11.82,map_only.json
+ev_peak_extra_fuel_markers,Amsterdam,2023-07 to 2023-09,electricity,13 grid cells,kWh,device_count,10.34,fuel_context.json
+ev_peak_extra_fuel_markers,Amsterdam,2023-07 to 2023-09,electricity,13 grid cells,kWh,geography,11.82,fuel_context.json
+ev_peak_extra_fuel_markers,Amsterdam,2023-07 to 2023-09,electricity,13 grid cells,kWh,geography_and_fuel,11.09,fuel_context.json
+ev_peak_local_history,Johannesburg,2023-07 to 2023-09,electricity,20 grid cells,kWh,local_history_0_days,30.42,local_weeks.json
+ev_peak_local_history,Johannesburg,2023-07 to 2023-09,electricity,20 grid cells,kWh,local_history_7_days,30.01,local_weeks.json
+ev_peak_local_history,Johannesburg,2023-07 to 2023-09,electricity,20 grid cells,kWh,local_history_28_days,22.74,local_weeks.json
+ev_peak_map_only,Johannesburg,2023-07 to 2023-09,electricity,20 grid cells,kWh,device_count,30.42,map_only.json
+ev_peak_map_only,Johannesburg,2023-07 to 2023-09,electricity,20 grid cells,kWh,structure_clock,31.50,map_only.json
+ev_peak_map_only,Johannesburg,2023-07 to 2023-09,electricity,20 grid cells,kWh,structure_clock_context,31.94,map_only.json
+ev_peak_extra_fuel_markers,Johannesburg,2023-07 to 2023-09,electricity,20 grid cells,kWh,device_count,30.42,fuel_context.json
+ev_peak_extra_fuel_markers,Johannesburg,2023-07 to 2023-09,electricity,20 grid cells,kWh,geography,31.94,fuel_context.json
+ev_peak_extra_fuel_markers,Johannesburg,2023-07 to 2023-09,electricity,20 grid cells,kWh,geography_and_fuel,32.52,fuel_context.json
+ev_peak_local_history,Los Angeles,2023-07 to 2023-09,electricity,59 grid cells,kWh,local_history_0_days,21.28,local_weeks.json
+ev_peak_local_history,Los Angeles,2023-07 to 2023-09,electricity,59 grid cells,kWh,local_history_7_days,12.10,local_weeks.json
+ev_peak_local_history,Los Angeles,2023-07 to 2023-09,electricity,59 grid cells,kWh,local_history_28_days,9.58,local_weeks.json
+ev_peak_map_only,Los Angeles,2023-07 to 2023-09,electricity,59 grid cells,kWh,device_count,21.28,map_only.json
+ev_peak_map_only,Los Angeles,2023-07 to 2023-09,electricity,59 grid cells,kWh,structure_clock,26.39,map_only.json
+ev_peak_map_only,Los Angeles,2023-07 to 2023-09,electricity,59 grid cells,kWh,structure_clock_context,33.53,map_only.json
+ev_peak_extra_fuel_markers,Los Angeles,2023-07 to 2023-09,electricity,59 grid cells,kWh,device_count,21.28,fuel_context.json
+ev_peak_extra_fuel_markers,Los Angeles,2023-07 to 2023-09,electricity,59 grid cells,kWh,geography,33.53,fuel_context.json
+ev_peak_extra_fuel_markers,Los Angeles,2023-07 to 2023-09,electricity,59 grid cells,kWh,geography_and_fuel,33.89,fuel_context.json
+ev_peak_local_history,Melbourne,2023-07 to 2023-09,electricity,36 grid cells,kWh,local_history_0_days,54.47,local_weeks.json
+ev_peak_local_history,Melbourne,2023-07 to 2023-09,electricity,36 grid cells,kWh,local_history_7_days,24.38,local_weeks.json
+ev_peak_local_history,Melbourne,2023-07 to 2023-09,electricity,36 grid cells,kWh,local_history_28_days,23.09,local_weeks.json
+ev_peak_map_only,Melbourne,2023-07 to 2023-09,electricity,36 grid cells,kWh,device_count,54.47,map_only.json
+ev_peak_map_only,Melbourne,2023-07 to 2023-09,electricity,36 grid cells,kWh,structure_clock,56.94,map_only.json
+ev_peak_map_only,Melbourne,2023-07 to 2023-09,electricity,36 grid cells,kWh,structure_clock_context,53.68,map_only.json
+ev_peak_extra_fuel_markers,Melbourne,2023-07 to 2023-09,electricity,36 grid cells,kWh,device_count,54.47,fuel_context.json
+ev_peak_extra_fuel_markers,Melbourne,2023-07 to 2023-09,electricity,36 grid cells,kWh,geography,53.68,fuel_context.json
+ev_peak_extra_fuel_markers,Melbourne,2023-07 to 2023-09,electricity,36 grid cells,kWh,geography_and_fuel,51.74,fuel_context.json
+ev_peak_local_history,Sao Paulo,2023-07 to 2023-09,electricity,9 grid cells,kWh,local_history_0_days,32.54,local_weeks.json
+ev_peak_local_history,Sao Paulo,2023-07 to 2023-09,electricity,9 grid cells,kWh,local_history_7_days,16.91,local_weeks.json
+ev_peak_local_history,Sao Paulo,2023-07 to 2023-09,electricity,9 grid cells,kWh,local_history_28_days,13.41,local_weeks.json
+ev_peak_map_only,Sao Paulo,2023-07 to 2023-09,electricity,9 grid cells,kWh,device_count,32.54,map_only.json
+ev_peak_map_only,Sao Paulo,2023-07 to 2023-09,electricity,9 grid cells,kWh,structure_clock,29.67,map_only.json
+ev_peak_map_only,Sao Paulo,2023-07 to 2023-09,electricity,9 grid cells,kWh,structure_clock_context,38.77,map_only.json
+ev_peak_extra_fuel_markers,Sao Paulo,2023-07 to 2023-09,electricity,9 grid cells,kWh,device_count,32.54,fuel_context.json
+ev_peak_extra_fuel_markers,Sao Paulo,2023-07 to 2023-09,electricity,9 grid cells,kWh,geography,38.77,fuel_context.json
+ev_peak_extra_fuel_markers,Sao Paulo,2023-07 to 2023-09,electricity,9 grid cells,kWh,geography_and_fuel,36.03,fuel_context.json
+ev_peak_local_history,Shenzhen,2023-07 to 2023-09,electricity,78 grid cells,kWh,local_history_0_days,55.55,local_weeks.json
+ev_peak_local_history,Shenzhen,2023-07 to 2023-09,electricity,78 grid cells,kWh,local_history_7_days,4.12,local_weeks.json
+ev_peak_local_history,Shenzhen,2023-07 to 2023-09,electricity,78 grid cells,kWh,local_history_28_days,5.13,local_weeks.json

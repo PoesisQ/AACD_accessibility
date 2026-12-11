@@ -1,0 +1,72 @@
+{
+  "snapshot_date": "2026-12-11",
+  "language_pairs": [
+    {
+      "cn": "CURRENT_CN.md",
+      "en": "CURRENT_EN.md",
+      "cn_sha256": "81394daedb9c2ff6a110b8019af297682c4a0e6f66cdc13cbc8f79580535c2c5",
+      "en_sha256": "0fa9cedbb5b323b0aeb7610b72649801f24f844575fc77f4c81aaa70a868a93f",
+      "source_sha256": "7944943b8cb122f1e17f3b3afdfbfbe3283da444999f6132d9c2c7302d76f32f",
+      "checks": [
+        "numeric tokens",
+        "link targets",
+        "reviewed units, scope, and claim strength"
+      ]
+    },
+    {
+      "cn": "papers/READING_CN.md",
+      "en": "papers/READING_EN.md",
+      "cn_sha256": "e91e35cea5f06b66c9aec5697456dfd062d64fac2aeaf5326f7c8bee4759797b",
+      "en_sha256": "7f2715c1daa47747da03cb2519200608a0e9da7a89f19802f9fbb760e80e6ba2",
+      "source_sha256": "13fa957ef2ae851375166dbe6fd11e906f93b0a6e7b94ad8c3b66fdbdb94e2e4",
+      "checks": [
+        "numeric tokens",
+        "link targets",
+        "reviewed units, scope, and claim strength"
+      ]
+    }
+  ],
+  "source_results": [
+    {
+      "run": "ai_other_fuels_20261208",
+      "file": "population_check.json",
+      "sha256": "b021ffa42230d64bc6ae7effaaf25f07309ad5e91694c97bfc267fb293025be2"
+    },
+    {
+      "run": "ai_other_fuels_20261208",
+      "file": "korea.json",
+      "sha256": "252fbd8d4105eff5b56ebf89b83af91f5a04c0f673feaeaccccdf3de0fc0b355"
+    },
+    {
+      "run": "ai_other_fuels_20261208",
+      "file": "fuel_context.json",
+      "sha256": "99b61fffab4ca9a54ae36820906a8eb4479641d7d235d392e50a76fc964b5cf4"
+    },
+    {
+      "run": "ai_other_fuels_20261208",
+      "file": "paper_records.json",
+      "sha256": "13fa957ef2ae851375166dbe6fd11e906f93b0a6e7b94ad8c3b66fdbdb94e2e4"
+    },
+    {
+      "run": "ai_nearby_charging_20261207",
+      "file": "local_weeks.json",
+      "sha256": "d2cefac7554db970df6e5eb8ae24a2ae30b758e515ad938634217300a561b7d7"
+    },
+    {
+      "run": "ai_nearby_charging_20261207",
+      "file": "map_only.json",
+      "sha256": "d532192aaa1d6daa0792e1600674d2ef83eae6438bed2f176029f607afbc3da3"
+    }
+  ],
+  "aggregates": {
+    "path": "data/pilot_summary.csv",
+    "rows": 67,
+    "sha256": "c60f8ce461586ed0c9fbda4e50ab181be64ca4062c589005394703791943f4c1"
+  },
+  "figure": {
+    "path": "figures/ev_peak_allocation.png",
+    "sha256": "b23ee33ce106d9dca20fc414ac766b25699a122b991ada465fb940c3f6df522b",
+    "source_run": "ai_nearby_charging_20261207",
+    "source_data": "https://doi.org/10.5281/zenodo.15814263"
+  }
+}
