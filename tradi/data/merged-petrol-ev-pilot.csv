@@ -1,0 +1,4 @@
+country_iso3,country,station_inventory,origin_search_radius_m,sampled_road_origins,both_station_types_in_radius,missing_at_least_one_station_type_in_radius,qualifying_pair_max_100m_apart,both_types_without_pair_max_100m_apart,qualifying_pair_max_250m_apart,both_types_without_pair_max_250m_apart,qualifying_pair_max_1000m_apart,both_types_without_pair_max_1000m_apart
+IND,India,historical_merged,10000,128,30,98,17,13,21,9,28,2
+KHM,Cambodia,historical_merged,10000,128,33,95,23,10,27,6,29,4
+LKA,Sri Lanka,historical_merged,10000,128,49,79,17,32,19,30,36,13

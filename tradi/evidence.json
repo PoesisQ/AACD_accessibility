@@ -1,0 +1,89 @@
+{
+  "updated": "2026-12-11",
+  "source_workspace": "AAACDEIM",
+  "source_paths_are_repo_relative": true,
+  "source_files": [
+    {
+      "path": "pipeline_shared/analysis_runs/traditional_shared_destinations_20261208/PILOT_DESIGN.md",
+      "sha256": "47ae18a607da64dd4b458107652452377dd70c1c3de9a6473242ade77a905379"
+    },
+    {
+      "path": "pipeline_shared/analysis_runs/traditional_shared_destinations_20261208/PILOT_FINDINGS.md",
+      "sha256": "910afbb61509ed9dac60441d8855e30bc52b5629d23e8632fd0582dd7ecaefc4"
+    },
+    {
+      "path": "pipeline_shared/analysis_runs/traditional_shared_destinations_20261208/pilot_results.json",
+      "sha256": "02b824d93525891d831e6c27cbd2e9a94f9badd52a5602d6805197a045e054c6"
+    },
+    {
+      "path": "pipeline_shared/analysis_runs/traditional_shared_destinations_20261208/pilot_qa.json",
+      "sha256": "4e2f87f9da5a52d70f96bc75177ac7143732645df94cc878b84d218768f14adb"
+    },
+    {
+      "path": "pipeline_shared/analysis_runs/traditional_shared_destinations_20261208/local_null_qa.json",
+      "sha256": "d78add45de717eb1318f955d16054fc1e44d457f1c7b2f360ab2de271c9632a2"
+    },
+    {
+      "path": "pipeline_shared/analysis_runs/traditional_reading_route_review_20261207/archive_check.json",
+      "sha256": "4d03b50875259b051a840888ef07cc4488fd203f720d02ae739b46be2d0e068d"
+    },
+    {
+      "path": "Global_Delivery/Traditional_Research_Reading_20261207/九篇论文逐篇精讲.md",
+      "sha256": "1142e590165ac7cc0a344552d832b91c897c3275f92f5b35d9454831a9e83c15"
+    },
+    {
+      "path": "Global_Delivery/Teacher_Brief_Four_Energy_20261203/文献精读与对照.md",
+      "sha256": "eda9273d822bf437ab35543c0d89b0ffeecfc957fe5c7580fd62449862bdc1a7"
+    }
+  ],
+  "aggregation": "Frozen pilot, countries.IND/KHM/LKA, variants.merged. All 128 sampled road origins per country. Count both station types within 10000 m and the nested qualifying pairs with inter-site tolerances of 100, 250, and 1000 m. Figure uses the both-types and 1000 m pair counts.",
+  "literature_derivative": "Four local links in the original guide were replaced with an evidence index or a local-record reference. The guide text and public citations are preserved.",
+  "bilingual_validation": {
+    "status": "reviewed",
+    "paired_files": [
+      "README.md",
+      "CURRENT.md",
+      "AGENTS.md",
+      "literature/nine-paper-guide.md"
+    ],
+    "numeric_checks": "Manually checked current status against the frozen findings and the derived counts. English and Chinese wording reviewed for the same thresholds, denominators, comparators and strength.",
+    "figure_caption": "Chinese alt text and English descriptive figure text accompany the same values, with the CSV as an accessible data alternative."
+  },
+  "published_files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 2235,
+      "sha256": "7df2860735d28c49380be5ae12604dbb87476b0ac212d163a03a2ce8dd1495e5"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1189,
+      "sha256": "d42eb9a8c7e22ce403f1e8aa0b0cc63cf48fd7b7ce2e787ae9bcf7607ed0812d"
+    },
+    {
+      "path": "CURRENT.md",
+      "bytes": 6447,
+      "sha256": "922fd327e12d8c9a387bcacdf3c4ba675d9d3164d8cc94d24173461833d1ac93"
+    },
+    {
+      "path": "literature/nine-paper-guide.md",
+      "bytes": 68390,
+      "sha256": "982d9e72767f1e4327b98bf94461da70b27881724e2a581a80ea497b86e8635d"
+    },
+    {
+      "path": "data/merged-petrol-ev-pilot.csv",
+      "bytes": 557,
+      "sha256": "414bbfc094adf1e2b89dc55ac09aa7d2a3479182486228e275f8a9e9f6c25768"
+    },
+    {
+      "path": "figures/merged-petrol-ev-pilot.png",
+      "bytes": 101633,
+      "sha256": "aadfcb4bd526f8af692cc0669c10d70d1a56ea33e52d0fc0e91d5e72ac2834b9"
+    },
+    {
+      "bytes": 67,
+      "sha256": "5e5b6af85dc0be51aab8c1e33278159e418d60d1e18cec54373dfd48289bc8ba",
+      "path": ".gitattributes"
+    }
+  ]
+}
